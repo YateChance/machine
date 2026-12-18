@@ -1,0 +1,58 @@
+{
+  "schema_version": "mech-rl-rubric/v3.0",
+  "purpose": "Universal Profile-Driven 4-Pillar Mechanical & Hard-Surface RL Verifier Rubric (aligned with mechanical-assembly-cad v4.5 and All-skills/rl-env-building 10/90 formula).",
+  "scoring_rule": {
+    "formula": "Q = 0.10 * G + 0.90 * T = sum(weight * score_points(score))",
+    "layer_weights": { "general": 10, "task": 90 },
+    "score_points_percent": { "0": 0, "1": 25, "2": 50, "3": 90, "4": 100 },
+    "pass_rule": "Q >= 80 AND all required gates PASS",
+    "objective_only_mode": "When running without VLM Judge (--objective-only), Q is normalized over objective-check criteria weight (88 pts -> 0..100) while preserving exact gate semantics."
+  },
+  "gates": [
+    { "id": "G.build_and_webgl_honest", "kind": "invalid_submission_gate", "required": true, "method": "check" },
+    { "id": "G.zero_trust_anti_cheat", "kind": "invalid_submission_gate", "required": true, "method": "check" },
+    { "id": "G.static_zero_severe_penetration", "kind": "acceptance_gate", "required": true, "method": "check" },
+    { "id": "G.zero_floating_parts", "kind": "acceptance_gate", "required": true, "method": "check" },
+    { "id": "G.explode_zero_collision", "kind": "acceptance_gate", "required": true, "method": "check" },
+    { "id": "G.dag_and_topology_integrity", "kind": "acceptance_gate", "required": true, "method": "check" },
+    { "id": "G.material_pbr_and_profile_policy", "kind": "acceptance_gate", "required": true, "method": "check" }
+  ],
+  "pillar_budgets": {
+    "general_presentation": 10,
+    "pillar1_clearance_floating_explode": 24,
+    "pillar2_kinematics_causality_workbench": 22,
+    "pillar3_bom_granularity_and_topology": 16,
+    "pillar4_material_pbr_and_visual_fidelity": 28
+  },
+  "criteria": [
+    { "id": "G.camera_framing", "layer": "general", "pillar": "general_presentation", "weight": 3, "method": "check", "factor": "coverage" },
+    { "id": "G.light_dynamic_range", "layer": "general", "pillar": "general_presentation", "weight": 3, "method": "check", "factor": "lighting_shadow" },
+    { "id": "G.tonality_and_material_contrast", "layer": "general", "pillar": "general_presentation", "weight": 2, "method": "judge", "factor": "lighting_shadow", "anchors": { "0": "Black/broken render.", "1": "Flat unlit viewport.", "2": "Washed-out or muddy contrast.", "3": "Balanced studio lighting with clear material separation.", "4": "Publication-grade studio tonality with crisp highlights and deep shadows." } },
+    { "id": "G.shadows_and_grounding_readability", "layer": "general", "pillar": "general_presentation", "weight": 2, "method": "judge", "factor": "lighting_shadow", "anchors": { "0": "No grounding cues.", "1": "Detached or aliased shadow.", "2": "Basic shadow without contact darkening.", "3": "Clean directional shadow with grounded contact.", "4": "Crisp contact AO and natural studio reflection/grounding." } },
+
+    { "id": "T.static_severe_penetration", "layer": "task", "pillar": "pillar1_clearance_floating_explode", "weight": 5, "method": "check", "factor": "contact_penetration" },
+    { "id": "T.static_minor_seam_cleanliness", "layer": "task", "pillar": "pillar1_clearance_floating_explode", "weight": 3, "method": "check", "factor": "contact_penetration" },
+    { "id": "T.support_connectivity_zero_float", "layer": "task", "pillar": "pillar1_clearance_floating_explode", "weight": 4, "method": "check", "factor": "contact_penetration" },
+    { "id": "T.motion_dynamic_clearance_and_attachment", "layer": "task", "pillar": "pillar1_clearance_floating_explode", "weight": 4, "method": "check", "factor": "contact_penetration" },
+    { "id": "T.explode_final_t1_and_terminal_gap", "layer": "task", "pillar": "pillar1_clearance_floating_explode", "weight": 4, "method": "check", "factor": "spatial_layout" },
+    { "id": "T.explode_mid_sweep_and_roundtrip", "layer": "task", "pillar": "pillar1_clearance_floating_explode", "weight": 4, "method": "check", "factor": "spatial_layout" },
+
+    { "id": "T.dag_acyclic_and_non_trivial", "layer": "task", "pillar": "pillar2_kinematics_causality_workbench", "weight": 5, "method": "check", "factor": "spatial_layout" },
+    { "id": "T.explode_and_standalone_visual_proof", "layer": "task", "pillar": "pillar2_kinematics_causality_workbench", "weight": 5, "method": "check", "factor": "spatial_layout" },
+    { "id": "T.section_and_ortho_workbench_proof", "layer": "task", "pillar": "pillar2_kinematics_causality_workbench", "weight": 4, "method": "check", "factor": "ui_workbench" },
+    { "id": "T.coaxial_and_motion_coverage", "layer": "task", "pillar": "pillar2_kinematics_causality_workbench", "weight": 4, "method": "check", "factor": "spatial_orientation" },
+    { "id": "T.render_style_and_state_restore", "layer": "task", "pillar": "pillar2_kinematics_causality_workbench", "weight": 4, "method": "check", "factor": "ui_workbench" },
+
+    { "id": "T.bom_profile_scale_and_diversity", "layer": "task", "pillar": "pillar3_bom_granularity_and_topology", "weight": 4, "method": "check", "factor": "mesh_detail" },
+    { "id": "T.multiscale_span_and_micro_hardware", "layer": "task", "pillar": "pillar3_bom_granularity_and_topology", "weight": 4, "method": "check", "factor": "mesh_detail" },
+    { "id": "T.watertight_and_closed_manifold", "layer": "task", "pillar": "pillar3_bom_granularity_and_topology", "weight": 4, "method": "check", "factor": "geometry_form" },
+    { "id": "T.zero_degenerate_winding_and_normals", "layer": "task", "pillar": "pillar3_bom_granularity_and_topology", "weight": 4, "method": "check", "factor": "geometry_form" },
+
+    { "id": "T.pbr_6ch_and_optical_policy", "layer": "task", "pillar": "pillar4_material_pbr_and_visual_fidelity", "weight": 6, "method": "check", "factor": "material_response" },
+    { "id": "T.metric_uv0_cleanliness", "layer": "task", "pillar": "pillar4_material_pbr_and_visual_fidelity", "weight": 5, "method": "check", "factor": "uv_mapping" },
+    { "id": "T.draw_call_and_instancing_efficiency", "layer": "task", "pillar": "pillar4_material_pbr_and_visual_fidelity", "weight": 4, "method": "check", "factor": "performance" },
+    { "id": "T.micro_texture_and_specular_richness", "layer": "task", "pillar": "pillar4_material_pbr_and_visual_fidelity", "weight": 5, "method": "check", "factor": "material_response" },
+    { "id": "T.visual_silhouette_and_proportions", "layer": "task", "pillar": "pillar4_material_pbr_and_visual_fidelity", "weight": 4, "method": "judge", "factor": "geometry_form", "anchors": { "0": "Unrecognizable mass.", "1": "Boxy low-poly blocks.", "2": "Recognizable outline but coarse primitives or broken proportions.", "3": "Accurate engineering silhouette and clear subassembly landmarks.", "4": "Industrial CAD / AA hard-surface silhouette with crisp chamfers, seams and proportions." } },
+    { "id": "T.visual_explode_and_workbench_clarity", "layer": "task", "pillar": "pillar4_material_pbr_and_visual_fidelity", "weight": 4, "method": "judge", "factor": "spatial_layout", "anchors": { "0": "No explode or broken UI.", "1": "Clipped or chaotic burst.", "2": "Explode separates but overlaps or lacks CAD views.", "3": "Readable multi-stage explode, section cut and workbench views.", "4": "Publication-grade teardown clarity across hero, explode, section and workbench views." } }
+  ]
+}

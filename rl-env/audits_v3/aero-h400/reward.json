@@ -1,0 +1,19 @@
+{
+  "status": "VALID",
+  "reward": 0.8506,
+  "Q": 85.06,
+  "accepted": false,
+  "training_mask": 1,
+  "failedGates": [
+    "G.zero_floating_parts",
+    "G.dag_and_topology_integrity"
+  ],
+  "profileId": "aircraft-rotorcraft",
+  "mode": "objective_only",
+  "bindings": {
+    "rubric_sha256": "a12cb77eab193ff0bbadd4019cd1c96d9aa62cde503975a2520c8ceaec5b65c7",
+    "artifact_sha256": "4496a8d8fe0df38b4d56381bedc1f7d9b4e7673686c0f1e7d877c81030be36f5",
+    "contact_sheet_sha256": "54e8abba15257bee2f6099ae9de4fff379f3574144e6185dd024bad64934b71b",
+    "judge_model": null
+  }
+}

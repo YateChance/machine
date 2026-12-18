@@ -1,0 +1,22 @@
+{
+  "input": "text",
+  "prompt": "vulcanized_track_rubber",
+  "sizeM": [
+    0.256,
+    0.256
+  ],
+  "seed": 7045,
+  "params": {
+    "family": 5,
+    "red": 0.036,
+    "green": 0.038,
+    "blue": 0.041,
+    "rough": 0.75,
+    "metal": 0.025,
+    "grain": 1.046899897273863,
+    "gain": 0.9802475420641714
+  },
+  "assumptions": [
+    "Studio light, estimated linear reflectance, 256 mm square"
+  ]
+}

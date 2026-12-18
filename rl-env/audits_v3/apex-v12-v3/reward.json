@@ -1,0 +1,14 @@
+{
+  "status": "VALID",
+  "reward": 0.7899,
+  "Q": 78.99,
+  "accepted": false,
+  "training_mask": 1,
+  "failedGates": [
+    "G.static_zero_severe_penetration",
+    "G.zero_floating_parts",
+    "G.dag_and_topology_integrity"
+  ],
+  "profileId": "ground-vehicle",
+  "mode": "objective_only"
+}

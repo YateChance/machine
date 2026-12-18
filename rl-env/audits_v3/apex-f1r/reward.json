@@ -1,0 +1,16 @@
+{
+  "status": "VALID",
+  "reward": 0.8886,
+  "Q": 88.86,
+  "accepted": true,
+  "training_mask": 1,
+  "failedGates": [],
+  "profileId": "ground-vehicle",
+  "mode": "objective_only",
+  "bindings": {
+    "rubric_sha256": "a12cb77eab193ff0bbadd4019cd1c96d9aa62cde503975a2520c8ceaec5b65c7",
+    "artifact_sha256": "6a1c28e800d1be7dfb8b7d99c8405edb6fbd4d4bf4bd6589b893e3ec2db1dcea",
+    "contact_sheet_sha256": "ca1b2cc5fea3dd583095a4b2cb7edf45d70b941685a901ad0335b055986ddc26",
+    "judge_model": null
+  }
+}

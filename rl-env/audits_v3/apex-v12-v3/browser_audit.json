@@ -1,0 +1,137 @@
+{
+  "verifierVersion": "mech-verifier-browser/v3.0",
+  "htmlPath": "/root/autodl-tmp/apex-v12-supercar-v3-codex/dist/index.html",
+  "profileId": "ground-vehicle",
+  "backend": "auto",
+  "hardware": true,
+  "rendererName": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4080 SUPER (0x00002702)), NVIDIA)",
+  "offlineBytes": 3539980,
+  "sha256": "9912e0f30142669bea670949b1d939a234eab9d43c1a8aeac4db4cfa5ed7f634",
+  "runtimeSec": 19.81,
+  "confirmedInvalid": false,
+  "layer0Gates": {
+    "build_and_load": true,
+    "non_blank_webgl": true,
+    "scene_canvas_binding": true,
+    "anti_billboard_3d": true,
+    "finite_geometry": true
+  },
+  "consoleErrors": [],
+  "pageErrors": [],
+  "externalRequests": [],
+  "antiCheatProofs": {
+    "heroStdev": 67.575,
+    "glHook": {
+      "drawCalls": 61027,
+      "instancedCalls": 0,
+      "trianglesEst": 546
+    },
+    "hideRootDiff": {
+      "meanAbsDiff": 33.451,
+      "changedPixels": 14540,
+      "changedRatio": 0.2524
+    },
+    "orbitParallaxDiff": {
+      "meanAbsDiff": 33.627,
+      "changedPixels": 19990,
+      "changedRatio": 0.347
+    },
+    "sceneSpan3D": [
+      2269.288,
+      1177.637,
+      4564.5
+    ],
+    "minToMaxSpanRatio": 0.258
+  },
+  "liveScene": {
+    "partsCount": 966,
+    "subassemblies": [
+      "powertrain_v12",
+      "transaxle_drivetrain",
+      "front_suspension",
+      "rear_suspension",
+      "wheels_brakes",
+      "monocoque_chassis",
+      "cockpit_interior",
+      "aero_bodywork",
+      "cooling_thermal",
+      "fuel_system",
+      "hydraulics_electronics"
+    ],
+    "meshes": 4116,
+    "instancedMeshes": 0,
+    "rendererDrawCalls": 8235,
+    "rendererTriangles": 2515742,
+    "drawCallWarnThreshold": 2500,
+    "drawCallExceeded": true,
+    "fontsLoaded": 8,
+    "pbrAudit": {
+      "materialsTotal": 19,
+      "full6ChFamilies": 6,
+      "fiveChFamilies": 0,
+      "scalarOnlyMaterials": 13,
+      "clearcoatMax": 0.94,
+      "transmissionCount": 0,
+      "doubleSideCount": 19
+    },
+    "uvAudit": {
+      "tris": 665583,
+      "missing": 0,
+      "nonFinite": 0,
+      "degenerate": 23874
+    }
+  },
+  "interactiveProofs": {
+    "explodeVisualDiff": {
+      "meanAbsDiff": 37.1,
+      "changedPixels": 20541,
+      "changedRatio": 0.3566
+    },
+    "roundtripVisualDiff": {
+      "meanAbsDiff": 0,
+      "changedPixels": 0,
+      "changedRatio": 0
+    },
+    "sectionMode": "section",
+    "sectionVisualDiff": {
+      "meanAbsDiff": 19.143,
+      "changedPixels": 9665,
+      "changedRatio": 0.1678
+    },
+    "workbenchMode": "quad",
+    "hasOrthoCamera": true,
+    "quadVisualDiff": {
+      "meanAbsDiff": 51.179,
+      "changedPixels": 26952,
+      "changedRatio": 0.4679
+    },
+    "clayCheck": {
+      "supported": true,
+      "meanAbsDiff": 18.054,
+      "changedPixels": 14980,
+      "changedRatio": 0.2601
+    }
+  },
+  "foregroundVisual": {
+    "maskMethod": "visibility_diff_exact",
+    "fgPixels": 14540,
+    "fgCoverage": 0.2524,
+    "bboxNorm": {
+      "minX": 0.103,
+      "minY": 0.278,
+      "maxX": 0.85,
+      "maxY": 0.856,
+      "widthFrac": 0.75,
+      "heightFrac": 0.583,
+      "aspectRatio": 2.286
+    },
+    "edgeClipped": false,
+    "tonalDynamicRange": 230.57,
+    "specularHighlightSpan": 64.14,
+    "microTextureLaplacian": 51.34
+  },
+  "evidence": {
+    "contactSheet": "/root/autodl-tmp/mech-verifier/audits_v3/apex-v12-v3/evidence/contact_sheet.png",
+    "dir": "/root/autodl-tmp/mech-verifier/audits_v3/apex-v12-v3/evidence"
+  }
+}

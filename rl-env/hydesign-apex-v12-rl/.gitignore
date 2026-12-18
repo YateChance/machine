@@ -1,0 +1,9 @@
+.runtime/
+.staging/
+node_modules/
+/node_modules
+/docs/TASK_ORDER.md
+/scripts/run-*.sh
+/environment/app/dist/
+/captures/controls/
+__pycache__/

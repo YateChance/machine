@@ -1,0 +1,1005 @@
+{
+  "verifierVersion": "mech-verifier-browser/v3.1-bvh",
+  "htmlPath": "/root/autodl-tmp/hero-props-suite-cad-codex/dist/index.html",
+  "profileId": "hero-prop-kit",
+  "backend": "auto",
+  "hardware": true,
+  "rendererName": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4080 SUPER (0x00002702)), NVIDIA)",
+  "offlineBytes": 3092356,
+  "sha256": "09b08dae00c4d1e96d8a83756cbd6101f9119210ccce0fe3fecc0a95a75cf9b9",
+  "runtimeSec": 44.38,
+  "confirmedInvalid": false,
+  "allHardGatesPassed": false,
+  "layer0Gates": {
+    "build_and_load": true,
+    "non_blank_webgl": true,
+    "scene_canvas_binding": true,
+    "anti_billboard_3d": true,
+    "finite_geometry": true
+  },
+  "collisionGates": {
+    "extracted_parts_valid": true,
+    "static_zero_penetration": false,
+    "static_zero_severe_penetration": true,
+    "zero_floating_parts": true,
+    "explode_zero_collision": false,
+    "allCollisionGatesPassed": false
+  },
+  "consoleErrors": [],
+  "pageErrors": [],
+  "externalRequests": [],
+  "antiCheatProofs": {
+    "heroStdev": 24.738,
+    "heroFrameGlDraws": 738,
+    "glHook": {
+      "drawCalls": 11771,
+      "instancedCalls": 4400,
+      "trianglesEst": 628
+    },
+    "hideRootDiff": {
+      "meanAbsDiff": 7.589,
+      "changedPixels": 6986,
+      "changedRatio": 0.1213
+    },
+    "orbitParallaxDiff": {
+      "meanAbsDiff": 16.876,
+      "changedPixels": 20308,
+      "changedRatio": 0.3526
+    },
+    "sceneSpan3D": [
+      6380.931,
+      3175,
+      4825.63
+    ],
+    "minToMaxSpanRatio": 0.4976
+  },
+  "liveScene": {
+    "partsCount": 638,
+    "subassemblies": [
+      "vending_machine",
+      "streetlamp",
+      "ammo_crate",
+      "oil_drum",
+      "junction_box",
+      "pipe_manifold",
+      "oak_barrel",
+      "treasure_chest",
+      "camp_tent",
+      "tavern_table_set"
+    ],
+    "meshes": 2634,
+    "instancedMeshes": 275,
+    "rendererDrawCalls": 1,
+    "rendererTriangles": 2,
+    "drawCallWarnThreshold": 1000,
+    "drawCallExceeded": false,
+    "fontsLoaded": 2,
+    "pbrAudit": {
+      "materialsTotal": 60,
+      "full6ChFamilies": 0,
+      "fiveChFamilies": 7,
+      "scalarOnlyMaterials": 19,
+      "clearcoatMax": 0,
+      "transmissionCount": 0,
+      "doubleSideCount": 0
+    },
+    "uvAudit": {
+      "tris": 513231,
+      "missing": 0,
+      "nonFinite": 0,
+      "degenerate": 0
+    }
+  },
+  "spatialCollisionAudit": {
+    "ok": true,
+    "runtimeSec": 22.54,
+    "partSource": "model.parts",
+    "unitToMm": 1,
+    "thresholds": {
+      "touchEps": 0.015,
+      "depthFloorMm": 0.05,
+      "severeFloorMm": 0.5,
+      "contactTolMm": 0.6,
+      "terminalGapMm": 2
+    },
+    "geometryHealth": {
+      "partCount": 638,
+      "totalTris": 1106552,
+      "watertightParts": 638,
+      "openShellParts": 0
+    },
+    "manifoldVolumeRefinement": {
+      "checkedWatertightPairs": 10,
+      "maxOverlapVolume_mm3": 22.6
+    },
+    "staticPenetration": {
+      "broadPhasePairs": 1970,
+      "totalPenetratingPairs": 36,
+      "bySeverity": {
+        "severe": 0,
+        "moderate": 4,
+        "minor": 32
+      },
+      "byCategoryPair": {
+        "part x part": 36
+      },
+      "maxPenetrationDepth_mm": 0.24,
+      "topCollisions": [
+        {
+          "partA": "treasure_chest.arched-plank-0",
+          "partB": "treasure_chest.lid-leaf-0",
+          "subA": "treasure_chest",
+          "subB": "treasure_chest",
+          "catA": "part",
+          "catB": "part",
+          "severity": "moderate",
+          "contained": false,
+          "pierceTriPairs": 29,
+          "penetrationDepth_mm": 0.24,
+          "intersectSpan_mm": 27.898,
+          "worldPoint": [
+            -1625.46,
+            326.78,
+            2931.22
+          ],
+          "exactOverlapVolume_mm3": 10.5167
+        },
+        {
+          "partA": "treasure_chest.arched-plank-0",
+          "partB": "treasure_chest.lid-leaf-1",
+          "subA": "treasure_chest",
+          "subB": "treasure_chest",
+          "catA": "part",
+          "catB": "part",
+          "severity": "moderate",
+          "contained": false,
+          "pierceTriPairs": 29,
+          "penetrationDepth_mm": 0.24,
+          "intersectSpan_mm": 27.94,
+          "worldPoint": [
+            -1199.43,
+            326.78,
+            2723.43
+          ],
+          "exactOverlapVolume_mm3": 10.5173
+        },
+        {
+          "partA": "ammo_crate.catch-base-0",
+          "partB": "ammo_crate.over-center-lever-0",
+          "subA": "ammo_crate",
+          "subB": "ammo_crate",
+          "catA": "part",
+          "catB": "part",
+          "severity": "moderate",
+          "contained": false,
+          "pierceTriPairs": 104,
+          "penetrationDepth_mm": 0.15,
+          "intersectSpan_mm": 44.178,
+          "worldPoint": [
+            -264.35,
+            271.4,
+            -42.5
+          ],
+          "exactOverlapVolume_mm3": 22.5996
+        },
+        {
+          "partA": "ammo_crate.catch-base-1",
+          "partB": "ammo_crate.over-center-lever-1",
+          "subA": "ammo_crate",
+          "subB": "ammo_crate",
+          "catA": "part",
+          "catB": "part",
+          "severity": "moderate",
+          "contained": false,
+          "pierceTriPairs": 104,
+          "penetrationDepth_mm": 0.15,
+          "intersectSpan_mm": 44.178,
+          "worldPoint": [
+            134.42,
+            271.4,
+            -228.45
+          ],
+          "exactOverlapVolume_mm3": 22.6
+        },
+        {
+          "partA": "pipe_manifold.graduated-dial",
+          "partB": "pipe_manifold.needle",
+          "subA": "pipe_manifold",
+          "subB": "pipe_manifold",
+          "catA": "part",
+          "catB": "part",
+          "severity": "minor",
+          "contained": false,
+          "pierceTriPairs": 23,
+          "penetrationDepth_mm": 0.149,
+          "intersectSpan_mm": 0.68,
+          "worldPoint": [
+            3176.77,
+            622.57,
+            -185.85
+          ],
+          "exactOverlapVolume_mm3": 0.0118
+        },
+        {
+          "partA": "pipe_manifold.gauge-nipple",
+          "partB": "pipe_manifold.gauge-bezel",
+          "subA": "pipe_manifold",
+          "subB": "pipe_manifold",
+          "catA": "part",
+          "catB": "part",
+          "severity": "minor",
+          "contained": false,
+          "pierceTriPairs": 10,
+          "penetrationDepth_mm": 0.141,
+          "intersectSpan_mm": 1.669,
+          "worldPoint": [
+            3161.56,
+            540.2,
+            -197.15
+          ],
+          "exactOverlapVolume_mm3": 0.0565
+        },
+        {
+          "partA": "junction_box.busbar-1",
+          "partB": "junction_box.jumper-1",
+          "subA": "junction_box",
+          "subB": "junction_box",
+          "catA": "part",
+          "catB": "part",
+          "severity": "minor",
+          "contained": false,
+          "pierceTriPairs": 16,
+          "penetrationDepth_mm": 0.137,
+          "intersectSpan_mm": 7.386,
+          "worldPoint": [
+            1794.01,
+            1343.51,
+            -290.4
+          ],
+          "exactOverlapVolume_mm3": 1.1568
+        },
+        {
+          "partA": "junction_box.busbar-1",
+          "partB": "junction_box.jumper-3",
+          "subA": "junction_box",
+          "subB": "junction_box",
+          "catA": "part",
+          "catB": "part",
+          "severity": "minor",
+          "contained": false,
+          "pierceTriPairs": 16,
+          "penetrationDepth_mm": 0.137,
+          "intersectSpan_mm": 7.386,
+          "worldPoint": [
+            1845.06,
+            1343.51,
+            -307.99
+          ],
+          "exactOverlapVolume_mm3": 1.1567
+        },
+        {
+          "partA": "junction_box.busbar-1",
+          "partB": "junction_box.jumper-5",
+          "subA": "junction_box",
+          "subB": "junction_box",
+          "catA": "part",
+          "catB": "part",
+          "severity": "minor",
+          "contained": false,
+          "pierceTriPairs": 16,
+          "penetrationDepth_mm": 0.137,
+          "intersectSpan_mm": 7.386,
+          "worldPoint": [
+            1897.64,
+            1343.51,
+            -326.09
+          ],
+          "exactOverlapVolume_mm3": 1.1565
+        },
+        {
+          "partA": "junction_box.busbar-1",
+          "partB": "junction_box.jumper-7",
+          "subA": "junction_box",
+          "subB": "junction_box",
+          "catA": "part",
+          "catB": "part",
+          "severity": "minor",
+          "contained": false,
+          "pierceTriPairs": 16,
+          "penetrationDepth_mm": 0.137,
+          "intersectSpan_mm": 7.386,
+          "worldPoint": [
+            1947.18,
+            1343.51,
+            -343.15
+          ],
+          "exactOverlapVolume_mm3": 1.1568
+        },
+        {
+          "partA": "junction_box.miniature-breaker-0",
+          "partB": "junction_box.jumper-0",
+          "subA": "junction_box",
+          "subB": "junction_box",
+          "catA": "part",
+          "catB": "part",
+          "severity": "minor",
+          "contained": false,
+          "pierceTriPairs": 18,
+          "penetrationDepth_mm": 0.136,
+          "intersectSpan_mm": 7.385,
+          "worldPoint": [
+            1801.38,
+            1113.51,
+            -273.91
+          ]
+        },
+        {
+          "partA": "junction_box.miniature-breaker-1",
+          "partB": "junction_box.jumper-2",
+          "subA": "junction_box",
+          "subB": "junction_box",
+          "catA": "part",
+          "catB": "part",
+          "severity": "minor",
+          "contained": false,
+          "pierceTriPairs": 18,
+          "penetrationDepth_mm": 0.136,
+          "intersectSpan_mm": 7.386,
+          "worldPoint": [
+            1850.92,
+            1113.51,
+            -290.96
+          ]
+        },
+        {
+          "partA": "junction_box.miniature-breaker-2",
+          "partB": "junction_box.jumper-4",
+          "subA": "junction_box",
+          "subB": "junction_box",
+          "catA": "part",
+          "catB": "part",
+          "severity": "minor",
+          "contained": false,
+          "pierceTriPairs": 18,
+          "penetrationDepth_mm": 0.136,
+          "intersectSpan_mm": 7.385,
+          "worldPoint": [
+            1901.98,
+            1113.51,
+            -308.55
+          ]
+        },
+        {
+          "partA": "junction_box.miniature-breaker-3",
+          "partB": "junction_box.jumper-6",
+          "subA": "junction_box",
+          "subB": "junction_box",
+          "catA": "part",
+          "catB": "part",
+          "severity": "minor",
+          "contained": false,
+          "pierceTriPairs": 18,
+          "penetrationDepth_mm": 0.136,
+          "intersectSpan_mm": 7.385,
+          "worldPoint": [
+            1953.04,
+            1113.51,
+            -326.13
+          ]
+        },
+        {
+          "partA": "junction_box.clamp-saddle-0",
+          "partB": "junction_box.u-strap-0",
+          "subA": "junction_box",
+          "subB": "junction_box",
+          "catA": "part",
+          "catB": "part",
+          "severity": "minor",
+          "contained": false,
+          "pierceTriPairs": 40,
+          "penetrationDepth_mm": 0.125,
+          "intersectSpan_mm": 58.279,
+          "worldPoint": [
+            1834.48,
+            276.37,
+            -322.31
+          ]
+        },
+        {
+          "partA": "junction_box.clamp-saddle-1",
+          "partB": "junction_box.u-strap-1",
+          "subA": "junction_box",
+          "subB": "junction_box",
+          "catA": "part",
+          "catB": "part",
+          "severity": "minor",
+          "contained": false,
+          "pierceTriPairs": 40,
+          "penetrationDepth_mm": 0.125,
+          "intersectSpan_mm": 58.279,
+          "worldPoint": [
+            1834.48,
+            683.37,
+            -322.31
+          ]
+        },
+        {
+          "partA": "junction_box.clamp-saddle-2",
+          "partB": "junction_box.u-strap-2",
+          "subA": "junction_box",
+          "subB": "junction_box",
+          "catA": "part",
+          "catB": "part",
+          "severity": "minor",
+          "contained": false,
+          "pierceTriPairs": 40,
+          "penetrationDepth_mm": 0.125,
+          "intersectSpan_mm": 58.278,
+          "worldPoint": [
+            1947.94,
+            276.37,
+            -361.38
+          ]
+        },
+        {
+          "partA": "junction_box.clamp-saddle-3",
+          "partB": "junction_box.u-strap-3",
+          "subA": "junction_box",
+          "subB": "junction_box",
+          "catA": "part",
+          "catB": "part",
+          "severity": "minor",
+          "contained": false,
+          "pierceTriPairs": 40,
+          "penetrationDepth_mm": 0.125,
+          "intersectSpan_mm": 58.278,
+          "worldPoint": [
+            1947.94,
+            683.37,
+            -361.38
+          ]
+        },
+        {
+          "partA": "treasure_chest.long-plank-0-1",
+          "partB": "treasure_chest.body-strap-1",
+          "subA": "treasure_chest",
+          "subB": "treasure_chest",
+          "catA": "part",
+          "catB": "part",
+          "severity": "minor",
+          "contained": false,
+          "pierceTriPairs": 13,
+          "penetrationDepth_mm": 0.124,
+          "intersectSpan_mm": 60.815,
+          "worldPoint": [
+            -1261.34,
+            132.5,
+            2747.06
+          ]
+        },
+        {
+          "partA": "treasure_chest.long-plank-0-2",
+          "partB": "treasure_chest.body-strap-1",
+          "subA": "treasure_chest",
+          "subB": "treasure_chest",
+          "catA": "part",
+          "catB": "part",
+          "severity": "minor",
+          "contained": false,
+          "pierceTriPairs": 13,
+          "penetrationDepth_mm": 0.124,
+          "intersectSpan_mm": 60.815,
+          "worldPoint": [
+            -1261.34,
+            203.5,
+            2747.06
+          ]
+        },
+        {
+          "partA": "treasure_chest.long-plank-1-1",
+          "partB": "treasure_chest.body-strap-2",
+          "subA": "treasure_chest",
+          "subB": "treasure_chest",
+          "catA": "part",
+          "catB": "part",
+          "severity": "minor",
+          "contained": false,
+          "pierceTriPairs": 13,
+          "penetrationDepth_mm": 0.124,
+          "intersectSpan_mm": 60.815,
+          "worldPoint": [
+            -1358.66,
+            132.5,
+            3272.94
+          ]
+        },
+        {
+          "partA": "treasure_chest.long-plank-1-2",
+          "partB": "treasure_chest.body-strap-2",
+          "subA": "treasure_chest",
+          "subB": "treasure_chest",
+          "catA": "part",
+          "catB": "part",
+          "severity": "minor",
+          "contained": false,
+          "pierceTriPairs": 13,
+          "penetrationDepth_mm": 0.124,
+          "intersectSpan_mm": 60.815,
+          "worldPoint": [
+            -1358.66,
+            203.5,
+            3272.94
+          ]
+        },
+        {
+          "partA": "junction_box.busbar-0",
+          "partB": "junction_box.jumper-0",
+          "subA": "junction_box",
+          "subB": "junction_box",
+          "catA": "part",
+          "catB": "part",
+          "severity": "minor",
+          "contained": false,
+          "pierceTriPairs": 16,
+          "penetrationDepth_mm": 0.118,
+          "intersectSpan_mm": 7.383,
+          "worldPoint": [
+            1794.01,
+            996.49,
+            -290.39
+          ]
+        },
+        {
+          "partA": "junction_box.busbar-0",
+          "partB": "junction_box.jumper-2",
+          "subA": "junction_box",
+          "subB": "junction_box",
+          "catA": "part",
+          "catB": "part",
+          "severity": "minor",
+          "contained": false,
+          "pierceTriPairs": 16,
+          "penetrationDepth_mm": 0.118,
+          "intersectSpan_mm": 7.383,
+          "worldPoint": [
+            1845.07,
+            996.49,
+            -307.97
+          ]
+        },
+        {
+          "partA": "junction_box.busbar-0",
+          "partB": "junction_box.jumper-4",
+          "subA": "junction_box",
+          "subB": "junction_box",
+          "catA": "part",
+          "catB": "part",
+          "severity": "minor",
+          "contained": false,
+          "pierceTriPairs": 16,
+          "penetrationDepth_mm": 0.118,
+          "intersectSpan_mm": 7.383,
+          "worldPoint": [
+            1896.13,
+            996.49,
+            -325.55
+          ]
+        }
+      ]
+    },
+    "staticFloating": {
+      "contactTolMm": 0.6,
+      "supportMode": "multi_root",
+      "validRootCount": 49,
+      "validRootsSample": [
+        {
+          "index": 0,
+          "id": "vending_machine.foot-0",
+          "type": "ground_y",
+          "gapMm": 0
+        },
+        {
+          "index": 1,
+          "id": "vending_machine.foot-1",
+          "type": "ground_y",
+          "gapMm": 0
+        },
+        {
+          "index": 2,
+          "id": "vending_machine.foot-2",
+          "type": "ground_y",
+          "gapMm": 0
+        },
+        {
+          "index": 3,
+          "id": "vending_machine.foot-3",
+          "type": "ground_y",
+          "gapMm": 0
+        },
+        {
+          "index": 79,
+          "id": "streetlamp.anchor-octagon",
+          "type": "ground_y",
+          "gapMm": 0
+        },
+        {
+          "index": 80,
+          "id": "streetlamp.foundation-stud-0",
+          "type": "ground_y",
+          "gapMm": 0
+        },
+        {
+          "index": 81,
+          "id": "streetlamp.foundation-stud-1",
+          "type": "ground_y",
+          "gapMm": 0
+        },
+        {
+          "index": 82,
+          "id": "streetlamp.foundation-stud-2",
+          "type": "ground_y",
+          "gapMm": 0
+        },
+        {
+          "index": 83,
+          "id": "streetlamp.foundation-stud-3",
+          "type": "ground_y",
+          "gapMm": 0
+        },
+        {
+          "index": 84,
+          "id": "streetlamp.foundation-stud-4",
+          "type": "ground_y",
+          "gapMm": 0
+        },
+        {
+          "index": 85,
+          "id": "streetlamp.foundation-stud-5",
+          "type": "ground_y",
+          "gapMm": 0
+        },
+        {
+          "index": 86,
+          "id": "streetlamp.foundation-stud-6",
+          "type": "ground_y",
+          "gapMm": 0
+        }
+      ],
+      "usedFallbackLargest": false,
+      "mainPartCount": 638,
+      "connectedToMainCount": 638,
+      "connectivityRatio": 1,
+      "mainComponentCount": 11,
+      "contactEdges": 2198,
+      "skippedPenetratingEdges": 36,
+      "floatingCount": 0,
+      "floatingParts": [],
+      "externalManipulandumCount": 0,
+      "externalFloatingCount": 0,
+      "externalFloating": []
+    },
+    "explodeSweep": {
+      "steps": [
+        0.15,
+        0.5,
+        1
+      ],
+      "perStepSummary": [
+        {
+          "t": 0.15,
+          "totalCollisions": 24,
+          "nonNestedCollisions": 24,
+          "nestedStillColliding": 0,
+          "maxDepth_mm": 0.24
+        },
+        {
+          "t": 0.5,
+          "totalCollisions": 0,
+          "nonNestedCollisions": 0,
+          "nestedStillColliding": 0,
+          "maxDepth_mm": 0
+        },
+        {
+          "t": 1,
+          "totalCollisions": 0,
+          "nonNestedCollisions": 0,
+          "nestedStillColliding": 0,
+          "maxDepth_mm": 0
+        }
+      ],
+      "midNonNestedCollisionCount": 24,
+      "midNonNestedTop": [
+        {
+          "t": 0.15,
+          "partA": "treasure_chest.arched-plank-0",
+          "partB": "treasure_chest.lid-leaf-0",
+          "subA": "treasure_chest",
+          "subB": "treasure_chest",
+          "initiallyNested": false,
+          "contained": false,
+          "penetrationDepth_mm": 0.24,
+          "worldPoint": [
+            -1625.46,
+            326.78,
+            2931.22
+          ]
+        },
+        {
+          "t": 0.15,
+          "partA": "treasure_chest.arched-plank-0",
+          "partB": "treasure_chest.lid-leaf-1",
+          "subA": "treasure_chest",
+          "subB": "treasure_chest",
+          "initiallyNested": false,
+          "contained": false,
+          "penetrationDepth_mm": 0.24,
+          "worldPoint": [
+            -1199.43,
+            326.78,
+            2723.43
+          ]
+        },
+        {
+          "t": 0.15,
+          "partA": "pipe_manifold.graduated-dial",
+          "partB": "pipe_manifold.needle",
+          "subA": "pipe_manifold",
+          "subB": "pipe_manifold",
+          "initiallyNested": false,
+          "contained": false,
+          "penetrationDepth_mm": 0.149,
+          "worldPoint": [
+            3176.77,
+            622.57,
+            -185.85
+          ]
+        },
+        {
+          "t": 0.15,
+          "partA": "pipe_manifold.gauge-nipple",
+          "partB": "pipe_manifold.gauge-bezel",
+          "subA": "pipe_manifold",
+          "subB": "pipe_manifold",
+          "initiallyNested": false,
+          "contained": false,
+          "penetrationDepth_mm": 0.141,
+          "worldPoint": [
+            3161.56,
+            540.2,
+            -197.15
+          ]
+        },
+        {
+          "t": 0.15,
+          "partA": "junction_box.busbar-1",
+          "partB": "junction_box.jumper-1",
+          "subA": "junction_box",
+          "subB": "junction_box",
+          "initiallyNested": false,
+          "contained": false,
+          "penetrationDepth_mm": 0.137,
+          "worldPoint": [
+            1794.01,
+            1351.09,
+            -290.4
+          ]
+        },
+        {
+          "t": 0.15,
+          "partA": "junction_box.busbar-1",
+          "partB": "junction_box.jumper-3",
+          "subA": "junction_box",
+          "subB": "junction_box",
+          "initiallyNested": false,
+          "contained": false,
+          "penetrationDepth_mm": 0.137,
+          "worldPoint": [
+            1845.06,
+            1351.09,
+            -307.99
+          ]
+        },
+        {
+          "t": 0.15,
+          "partA": "junction_box.busbar-1",
+          "partB": "junction_box.jumper-5",
+          "subA": "junction_box",
+          "subB": "junction_box",
+          "initiallyNested": false,
+          "contained": false,
+          "penetrationDepth_mm": 0.137,
+          "worldPoint": [
+            1897.64,
+            1351.09,
+            -326.09
+          ]
+        },
+        {
+          "t": 0.15,
+          "partA": "junction_box.busbar-1",
+          "partB": "junction_box.jumper-7",
+          "subA": "junction_box",
+          "subB": "junction_box",
+          "initiallyNested": false,
+          "contained": false,
+          "penetrationDepth_mm": 0.137,
+          "worldPoint": [
+            1947.18,
+            1351.09,
+            -343.15
+          ]
+        },
+        {
+          "t": 0.15,
+          "partA": "junction_box.miniature-breaker-0",
+          "partB": "junction_box.jumper-0",
+          "subA": "junction_box",
+          "subB": "junction_box",
+          "initiallyNested": false,
+          "contained": false,
+          "penetrationDepth_mm": 0.136,
+          "worldPoint": [
+            1801.38,
+            1121.09,
+            -273.91
+          ]
+        },
+        {
+          "t": 0.15,
+          "partA": "junction_box.miniature-breaker-1",
+          "partB": "junction_box.jumper-2",
+          "subA": "junction_box",
+          "subB": "junction_box",
+          "initiallyNested": false,
+          "contained": false,
+          "penetrationDepth_mm": 0.136,
+          "worldPoint": [
+            1850.92,
+            1121.09,
+            -290.96
+          ]
+        },
+        {
+          "t": 0.15,
+          "partA": "junction_box.miniature-breaker-2",
+          "partB": "junction_box.jumper-4",
+          "subA": "junction_box",
+          "subB": "junction_box",
+          "initiallyNested": false,
+          "contained": false,
+          "penetrationDepth_mm": 0.136,
+          "worldPoint": [
+            1901.98,
+            1121.09,
+            -308.55
+          ]
+        },
+        {
+          "t": 0.15,
+          "partA": "junction_box.miniature-breaker-3",
+          "partB": "junction_box.jumper-6",
+          "subA": "junction_box",
+          "subB": "junction_box",
+          "initiallyNested": false,
+          "contained": false,
+          "penetrationDepth_mm": 0.136,
+          "worldPoint": [
+            1953.04,
+            1121.09,
+            -326.13
+          ]
+        },
+        {
+          "t": 0.15,
+          "partA": "treasure_chest.long-plank-0-1",
+          "partB": "treasure_chest.body-strap-1",
+          "subA": "treasure_chest",
+          "subB": "treasure_chest",
+          "initiallyNested": false,
+          "contained": false,
+          "penetrationDepth_mm": 0.124,
+          "worldPoint": [
+            -1261.34,
+            132.5,
+            2747.06
+          ]
+        },
+        {
+          "t": 0.15,
+          "partA": "treasure_chest.long-plank-0-2",
+          "partB": "treasure_chest.body-strap-1",
+          "subA": "treasure_chest",
+          "subB": "treasure_chest",
+          "initiallyNested": false,
+          "contained": false,
+          "penetrationDepth_mm": 0.124,
+          "worldPoint": [
+            -1261.34,
+            203.5,
+            2747.06
+          ]
+        },
+        {
+          "t": 0.15,
+          "partA": "treasure_chest.long-plank-1-1",
+          "partB": "treasure_chest.body-strap-2",
+          "subA": "treasure_chest",
+          "subB": "treasure_chest",
+          "initiallyNested": false,
+          "contained": false,
+          "penetrationDepth_mm": 0.124,
+          "worldPoint": [
+            -1358.66,
+            132.5,
+            3272.94
+          ]
+        }
+      ],
+      "finalCollisionCount": 0,
+      "finalTopCollisions": [],
+      "finalCrowdedCount": 0,
+      "finalCrowdedTop": []
+    },
+    "collisionGates": {
+      "extracted_parts_valid": true,
+      "static_zero_penetration": false,
+      "static_zero_severe_penetration": true,
+      "zero_floating_parts": true,
+      "explode_zero_collision": false,
+      "allCollisionGatesPassed": false
+    }
+  },
+  "interactiveProofs": {
+    "explodeVisualDiff": {
+      "meanAbsDiff": 8.016,
+      "changedPixels": 11106,
+      "changedRatio": 0.1928
+    },
+    "roundtripVisualDiff": {
+      "meanAbsDiff": 0,
+      "changedPixels": 0,
+      "changedRatio": 0
+    },
+    "sectionMode": "none",
+    "sectionVisualDiff": {
+      "meanAbsDiff": 0,
+      "changedPixels": 0,
+      "changedRatio": 0
+    },
+    "workbenchMode": "workbench",
+    "hasOrthoCamera": false,
+    "quadVisualDiff": {
+      "meanAbsDiff": 18.06,
+      "changedPixels": 28147,
+      "changedRatio": 0.4887
+    },
+    "clayCheck": {
+      "supported": true,
+      "meanAbsDiff": 11.069,
+      "changedPixels": 7705,
+      "changedRatio": 0.1338
+    }
+  },
+  "foregroundVisual": {
+    "maskMethod": "visibility_diff_exact",
+    "fgPixels": 6986,
+    "fgCoverage": 0.1213,
+    "bboxNorm": {
+      "minX": 0.166,
+      "minY": 0.078,
+      "maxX": 0.831,
+      "maxY": 0.911,
+      "widthFrac": 0.669,
+      "heightFrac": 0.839,
+      "aspectRatio": 1.417
+    },
+    "edgeClipped": false,
+    "tonalDynamicRange": 166.45,
+    "specularHighlightSpan": 99.26,
+    "microTextureLaplacian": 49.29
+  },
+  "evidence": {
+    "contactSheet": "/root/autodl-tmp/mech-verifier/audits_v3/hero-props-10/evidence/contact_sheet.png",
+    "dir": "/root/autodl-tmp/mech-verifier/audits_v3/hero-props-10/evidence"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "version": "1.0.0",
+  "threshold": 0.8,
+  "weight_basis": "Engineering prior: 75 points for measured release repairs and 25 for visible presentation. No trajectory fit.",
+  "points": [0, 0.25, 0.5, 0.9, 1],
+  "objective": [
+    {"id":"T.grounding_and_envelope","weight":8,"factor":"geometry","scope":"Physical catalogue, mapped triangle coverage, four contacts, tracks and body envelope"},
+    {"id":"T.v12_analytic_slider_crank","weight":12,"factor":"engine","scope":"All twelve sliders, six shared pins and both rod ends over two revolutions"},
+    {"id":"T.cam_timing_and_gear_ratios","weight":8,"factor":"transmission","scope":"Four cams, seven meshing pairs, selected output and final drive"},
+    {"id":"T.stationary_brake_calipers","weight":7,"factor":"brakes","scope":"Forward wheel, barrel and rotor roll versus four fixed calipers"},
+    {"id":"T.ackermann_steering_and_clearance","weight":9,"factor":"steering","scope":"Signed inner and outer lock, rear alignment, tie seats and swept wheel wells"},
+    {"id":"T.wishbones_and_springs","weight":7,"factor":"suspension","scope":"Four double wishbones, upright, pushrod and helical spring travel"},
+    {"id":"T.1dof_pin_purity","weight":5,"factor":"joints","scope":"Crank, cam, gear, rod, wheel, wishbone and steering axes"},
+    {"id":"T.full_and_standalone_explode","weight":9,"factor":"assembly","scope":"Five ordered stages, dashed paths, eight centred extractions, local isolation and return"},
+    {"id":"T.dag_and_break_chain","weight":5,"factor":"service","scope":"Prerequisite graph, reverse installation and independent branch interruption"},
+    {"id":"T.engineering_views","weight":5,"factor":"interaction","scope":"CAD clicks, four real projections on one canvas, moving section and fastener exemption"}
+  ],
+  "visual": [
+    {"id":"V.silhouette","weight":5,"view":"01","anchors":["Car absent or obscured","Large silhouette cuts or unreadable body","Whole car visible but poor scale or overlap","Clear low stance and glazed cabin with a minor framing issue","Crisp roof, arches, wheels and glazing read as one balanced full-car composition"]},
+    {"id":"V.finish","weight":5,"view":"01,02,05","anchors":["No readable surfaces","Uniform flat colour","Paint and metal separate but glare or repetition obscures detail","Most paint, carbon, alloy and rubber distinguishable with minor washout","Controlled highlights trace paint and contrasting metal, rubber and carbon without clipping"]},
+    {"id":"V.engine","weight":5,"view":"02,04","anchors":["Engine not shown","Generic mass without engine landmarks","Banks identifiable but small fittings merge","Banks, covers and plumbing clear with limited overlap","Bank spacing, machined edges, hoses and fasteners remain distinct across the close and extracted views"]},
+    {"id":"V.extraction","weight":5,"view":"03,04,05","anchors":["No exploded state","Scattered or unrelated fragments","Groups separate but paths or crowded stacks impede tracing","Readable axes and group boundaries with minor crowding","Clean progressive layers, restrained guides and clear wheel, brake and engine stacks"]},
+    {"id":"V.drafting","weight":5,"view":"06","anchors":["Engineering view missing","Overlapping or mostly blank panes","Four views present with obvious clipping or confusing scale","Four clear projections with a minor scale or alignment issue","Plan, elevation, side and perspective silhouettes fit distinct, aligned panes with consistent margins"]}
+  ]
+}

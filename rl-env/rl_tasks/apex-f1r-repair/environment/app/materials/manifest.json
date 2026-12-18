@@ -1,0 +1,318 @@
+[
+  {
+    "name": "lacquer",
+    "width": 512,
+    "height": 512,
+    "sizeM": [
+      0.064,
+      0.064
+    ],
+    "params": {
+      "family": 0,
+      "red": 0.6866853124353135,
+      "green": 0.7156935005064807,
+      "blue": 0.7454042095403874,
+      "rough": 0.245,
+      "grain": 0.035
+    },
+    "seed": 7053,
+    "files": {
+      "game/basecolor.png": "3c9e6b0717e5f8fe27ab9ce4e3b6aa428697a78a296fbd8cd4af62f68f28c2e7",
+      "master/basecolor.png": "3c9e6b0717e5f8fe27ab9ce4e3b6aa428697a78a296fbd8cd4af62f68f28c2e7",
+      "game/normal.png": "51b651a34ae8b6d9acceb834feccf936df16846c223a6c7f3c86fa75dc9ae0e7",
+      "master/normal.png": "51b651a34ae8b6d9acceb834feccf936df16846c223a6c7f3c86fa75dc9ae0e7",
+      "master/height.png": "7a10f86a074742a0e34ac52b3e417091b411436ad43ed73b61976aeb3f4339ce",
+      "master/ao.png": "1a7c57e620d6744a4e79d6ad4fcfbea10239b1d291e1790b370d28d479b4bbd1",
+      "master/roughness.png": "71760784f1ac5a53d3da97a592b29b2fab7002af7819691e7082f12f184d2b6c",
+      "master/metallic.png": "b700ea9fabbc942bd1444aebee207687a9196e8d524742fa38045c692531c901",
+      "game/orm.png": "5361ef14b5c80d72eae648727f290b8a7bd339e746bf4518465ad3c679336ac0"
+    },
+    "heightEncoding": {
+      "offsetM": -0.000001775870259734802,
+      "spanM": 0.0000035502981745594298,
+      "depth": 16
+    },
+    "normal": "height",
+    "ao": "horizon, 8 directions, 0.035 m",
+    "version": "2.1.0",
+    "rebuildVerified": true
+  },
+  {
+    "name": "carbon-weave",
+    "width": 512,
+    "height": 512,
+    "sizeM": [
+      0.064,
+      0.064
+    ],
+    "params": {
+      "family": 1,
+      "rough": 0.35,
+      "grain": 0.82,
+      "gain": 0.8
+    },
+    "seed": 7054,
+    "files": {
+      "game/basecolor.png": "3cb37831cd483567d0330ef03ec2a579e39aefdf4e45965663f8408cb73fea34",
+      "master/basecolor.png": "3cb37831cd483567d0330ef03ec2a579e39aefdf4e45965663f8408cb73fea34",
+      "game/normal.png": "5578ccbd8272befbf3a5df5e896d5c71b90496223853fb26c3daecd261693a4d",
+      "master/normal.png": "5578ccbd8272befbf3a5df5e896d5c71b90496223853fb26c3daecd261693a4d",
+      "master/height.png": "b7390ee66fcd09b08bf1cceddca3b0fbf15d12d5960a9b63496fdcf5b275ecac",
+      "master/ao.png": "7869e23b7a967bc80f23bce26c163bb2b83c5e222ad74cce90242b277d8b5923",
+      "master/roughness.png": "ced8a6a72ea13b9ef09c3da6cf379727af2245dbf853fdb54668cf9e5d31a003",
+      "master/metallic.png": "b9bc92427c5663521334a2932d37a3b0b25fec68266e0f37214b6322fc7500ec",
+      "game/orm.png": "004c497699f9c0fb5c69c98ae658e77a5fd6119c290f42fd44358f323b72e745"
+    },
+    "heightEncoding": {
+      "offsetM": -0.000001966022864507977,
+      "spanM": 0.00005908619004912907,
+      "depth": 16
+    },
+    "normal": "height",
+    "ao": "horizon, 8 directions, 0.035 m",
+    "version": "2.1.0",
+    "rebuildVerified": true
+  },
+  {
+    "name": "brushed-metal",
+    "width": 512,
+    "height": 512,
+    "sizeM": [
+      0.064,
+      0.064
+    ],
+    "params": {
+      "family": 2
+    },
+    "seed": 7055,
+    "files": {
+      "game/basecolor.png": "1773dfa7b01fa07d5bb38ec9ce851b9cbe870bb5df833f2a185b47892cf06f37",
+      "master/basecolor.png": "1773dfa7b01fa07d5bb38ec9ce851b9cbe870bb5df833f2a185b47892cf06f37",
+      "game/normal.png": "0e0e123b0585b25eddd04993cfb0e07b785dfbb6ddf3c9a82f927bd9ad31ae23",
+      "master/normal.png": "0e0e123b0585b25eddd04993cfb0e07b785dfbb6ddf3c9a82f927bd9ad31ae23",
+      "master/height.png": "16f08c57442b58f71f088b4ace04eb5edd4cc2bdf3aab21e54e8259dc24b4cc3",
+      "master/ao.png": "1dabf498a75727e3b59a898aab5da8dbf026f52a36df43ca894380764d645444",
+      "master/roughness.png": "f83c222250084f64f7c5e06eb11abd62c68b40781120735ab40853bce7496715",
+      "master/metallic.png": "91eafa2d120b3609f58ebac385ed91921686fc663ce6c9604cc7d92449c6544b",
+      "game/orm.png": "5d1044125be53f91cd4f0f93eadc56ef3f6faafd3af54b330d19c21d667d1e50"
+    },
+    "heightEncoding": {
+      "offsetM": -0.0000055307741604337934,
+      "spanM": 0.000011228383755224058,
+      "depth": 16
+    },
+    "normal": "height",
+    "ao": "horizon, 8 directions, 0.035 m",
+    "version": "2.1.0",
+    "rebuildVerified": true
+  },
+  {
+    "name": "anodized",
+    "width": 512,
+    "height": 512,
+    "sizeM": [
+      0.064,
+      0.064
+    ],
+    "params": {
+      "family": 3
+    },
+    "seed": 7056,
+    "files": {
+      "game/basecolor.png": "2f05ec2475f61890dc5ce572acfabfb92edc84503b5614341c7660139e128f93",
+      "master/basecolor.png": "2f05ec2475f61890dc5ce572acfabfb92edc84503b5614341c7660139e128f93",
+      "game/normal.png": "d4e1ce23f0caa629cee384bfea4946f0babea7f53f83d378c20774131b9346ca",
+      "master/normal.png": "d4e1ce23f0caa629cee384bfea4946f0babea7f53f83d378c20774131b9346ca",
+      "master/height.png": "4f774324ad388c6ae12a4d58de88376a16298a6f5178e7df6a131e13a1d6359e",
+      "master/ao.png": "b7873b0f83f0cc52702f0dfa3c219c40d35659f644bbc3c47cec244203795888",
+      "master/roughness.png": "74c1f88455139f605fe5123d42fcafc2cb9e9d9f3b59889623e874005ba94e09",
+      "master/metallic.png": "65cd4e1a7bec6b28b4cefff30535e58d39dbd3e2199ed4d6bf788c9845aad8e8",
+      "game/orm.png": "693e188f6b3ade9631c0a724194a98d9ebc271593f14829fa92684187cd8b91b"
+    },
+    "heightEncoding": {
+      "offsetM": -0.0000013409227221927722,
+      "spanM": 0.00000268699614025536,
+      "depth": 16
+    },
+    "normal": "height",
+    "ao": "horizon, 8 directions, 0.035 m",
+    "version": "2.1.0",
+    "rebuildVerified": true
+  },
+  {
+    "name": "heat-alloy",
+    "width": 512,
+    "height": 512,
+    "sizeM": [
+      0.064,
+      0.064
+    ],
+    "params": {
+      "family": 4
+    },
+    "seed": 7057,
+    "files": {
+      "game/basecolor.png": "af7d9081249df477b7a602735c2bab643b2d6b4aeab23431dca3eb67bd6fda43",
+      "master/basecolor.png": "af7d9081249df477b7a602735c2bab643b2d6b4aeab23431dca3eb67bd6fda43",
+      "game/normal.png": "609a499d125772df2b0d2f68e86c5d0d778874ab22e64374486ae2b39306f2a8",
+      "master/normal.png": "609a499d125772df2b0d2f68e86c5d0d778874ab22e64374486ae2b39306f2a8",
+      "master/height.png": "5dda096d8543e6ac258456e5b06d4449b497fd3942aeaaf3c270224eaa6d41ec",
+      "master/ao.png": "613609df53b77cad2b4e4fc57f175ef359768fb9267ec802b77dbf7c7720fe4f",
+      "master/roughness.png": "a309509c3d196e904472bdff4c6853ffc88c3209fcedef835366b1226b2659e8",
+      "master/metallic.png": "9fb21cd3a819758e0d6d5a81c809e99c086438a9024ad8163a7bcb1545c2b432",
+      "game/orm.png": "cfcca9d24c7a43a51854d782cd38a27bdd85e17a9f959fb702177410544cd6b6"
+    },
+    "heightEncoding": {
+      "offsetM": -0.0000018127412886315142,
+      "spanM": 0.0000036291056630943785,
+      "depth": 16
+    },
+    "normal": "height",
+    "ao": "horizon, 8 directions, 0.035 m",
+    "version": "2.1.0",
+    "rebuildVerified": true
+  },
+  {
+    "name": "matte-rubber",
+    "width": 512,
+    "height": 512,
+    "sizeM": [
+      0.064,
+      0.064
+    ],
+    "params": {
+      "family": 5
+    },
+    "seed": 7058,
+    "files": {
+      "game/basecolor.png": "40f9544a2b179d8c6673db9d71d124461629d1ceb8a30d135695cfa5334c260c",
+      "master/basecolor.png": "40f9544a2b179d8c6673db9d71d124461629d1ceb8a30d135695cfa5334c260c",
+      "game/normal.png": "3464108a0f13f1eb17f4280b9dbbdf0f15f9f79a7470f9ef55d8530ae1724948",
+      "master/normal.png": "3464108a0f13f1eb17f4280b9dbbdf0f15f9f79a7470f9ef55d8530ae1724948",
+      "master/height.png": "3ad318de6c5e726d5c77cdd798eab2b1bbc8d8ac0ca2017e56648905c4d0ae7d",
+      "master/ao.png": "8137eecc98c255c54a2be0a181323095376d2e9ed5496ab6fce3fd8db400eb0a",
+      "master/roughness.png": "5639ca306fa4e3c50d92c6dae09c7e9a9b88e92c86e949df8b2ec8604e4d7a02",
+      "master/metallic.png": "f537125e336f9cae32e46c53344db37b6fda8881e813d0028ad0107c127dddf3",
+      "game/orm.png": "e89c2832a317cdfc32bca821adc82261671d89df46fc6e5f8a5eaf20aa175949"
+    },
+    "heightEncoding": {
+      "offsetM": -0.000014402636224986054,
+      "spanM": 0.000028840655431849882,
+      "depth": 16
+    },
+    "normal": "height",
+    "ao": "horizon, 8 directions, 0.035 m",
+    "version": "2.1.0",
+    "rebuildVerified": true
+  },
+  {
+    "name": "race-red",
+    "width": 512,
+    "height": 512,
+    "sizeM": [
+      0.064,
+      0.064
+    ],
+    "params": {
+      "family": 8,
+      "red": 0.6724431569576875,
+      "green": 0.021219010376003555,
+      "blue": 0.021219010376003555,
+      "rough": 0.207,
+      "grain": 0.045
+    },
+    "seed": 7061,
+    "files": {
+      "game/basecolor.png": "3387980531b9a340b80bd45511d44da505de59d5531183ef709ca3bf1b3885a4",
+      "master/basecolor.png": "3387980531b9a340b80bd45511d44da505de59d5531183ef709ca3bf1b3885a4",
+      "game/normal.png": "88bedc6c964fbdabf18ada659b38926530433502bde4117d7d8b18ac28945610",
+      "master/normal.png": "88bedc6c964fbdabf18ada659b38926530433502bde4117d7d8b18ac28945610",
+      "master/height.png": "f0e1b14ab2350fc0ae45e596f2dcdd4b5f327a471c8005c289dfa29efcade41b",
+      "master/ao.png": "bc85b985aade5e1bac2ae1dc04cc2433e8731cf6b4e5e07b470a575b4dcc267b",
+      "master/roughness.png": "d3db61a9a3cbce69fd6d1f9ebd690e77848d618b1b7eed833b7b081337a4fddb",
+      "master/metallic.png": "f1d47c0c1ba2774f7a5bb7ee578608286fa4719942ba012ec9c8ed69c5f156c4",
+      "game/orm.png": "a15ef67708c3ffbf53950319ab6af74a00969d76e56b9f5d62e677f366d4c633"
+    },
+    "heightEncoding": {
+      "offsetM": -0.0000017761817616701592,
+      "spanM": 0.0000035535374536266318,
+      "depth": 16
+    },
+    "normal": "height",
+    "ao": "horizon, 8 directions, 0.035 m",
+    "version": "2.1.0",
+    "rebuildVerified": true
+  },
+  {
+    "name": "ceramic-disc",
+    "width": 512,
+    "height": 512,
+    "sizeM": [
+      0.064,
+      0.064
+    ],
+    "params": {
+      "family": 9,
+      "red": 0.09305896284668745,
+      "green": 0.08650046203654976,
+      "blue": 0.0822827071298148,
+      "rough": 0.52,
+      "grain": 0.18,
+      "metal": 0.38
+    },
+    "seed": 7062,
+    "files": {
+      "game/basecolor.png": "67f1103dbb734d06415b8a8120190bf11140ab9dad4a019fd6f959b5f4107c43",
+      "master/basecolor.png": "67f1103dbb734d06415b8a8120190bf11140ab9dad4a019fd6f959b5f4107c43",
+      "game/normal.png": "6121ecc181194daeb655117a20509875307056c4b1f5994a60afbdd22fc79d5e",
+      "master/normal.png": "6121ecc181194daeb655117a20509875307056c4b1f5994a60afbdd22fc79d5e",
+      "master/height.png": "d31ba433bc9b174427c67c8d7c97bb9207f1c0515157807a5b050c7475badb03",
+      "master/ao.png": "70888e6e516576ead2f2b6b8c8ab7d3602d645fee4cd2ca1da37e82448bafa80",
+      "master/roughness.png": "bf3a996383fc9187fcae671886e5b30b6a7d6b3c04f8169ec40e1981dfbf6c44",
+      "master/metallic.png": "652aecaad7712e034b690f470758a6c77281c9c6d6873244993613bc795e7fb0",
+      "game/orm.png": "5c1c048614e62e18d740dfd40f37057972db14954bfb91f44c5e821ea02a345e"
+    },
+    "heightEncoding": {
+      "offsetM": -0.000006389854206645396,
+      "spanM": 0.00001278876698052045,
+      "depth": 16
+    },
+    "normal": "height",
+    "ao": "horizon, 8 directions, 0.035 m",
+    "version": "2.1.0",
+    "rebuildVerified": true
+  },
+  {
+    "name": "wood-longitudinal",
+    "width": 512,
+    "height": 512,
+    "sizeM": [
+      0.064,
+      0.064
+    ],
+    "params": {
+      "family": 10
+    },
+    "seed": 7063,
+    "files": {
+      "game/basecolor.png": "42db1cd826afaf9bf8af6436ee8ea2d87636c3391fe2a0c7b99c698790524773",
+      "master/basecolor.png": "42db1cd826afaf9bf8af6436ee8ea2d87636c3391fe2a0c7b99c698790524773",
+      "game/normal.png": "f56b5796c144ea3ffe3a5393e0478335d98a8251bd74654c1ad71d5c87beeca8",
+      "master/normal.png": "f56b5796c144ea3ffe3a5393e0478335d98a8251bd74654c1ad71d5c87beeca8",
+      "master/height.png": "e7f1d629005037fae36fa03d37757a139bc19688992fc0ea433af319dc415bcc",
+      "master/ao.png": "2e9c1d3da42fecb137b0969df4741db57b3a3aa0a61d83b77bb7d8fbeb0f3c76",
+      "master/roughness.png": "723fd337e0afed5d1daa3a3eb174cc86d132aa6d655744f18cd657914212f675",
+      "master/metallic.png": "61a807199908150aa2f085fdeeeb1da4d87e7d095112341a0e91f7708b4f386a",
+      "game/orm.png": "9ece7f8034ecb3de2ba221e71566c6a545bd3e067c7b8a8000e3bda4e5be5e55"
+    },
+    "heightEncoding": {
+      "offsetM": -0.000035264140024082735,
+      "spanM": 0.00007087213452905416,
+      "depth": 16
+    },
+    "normal": "height",
+    "ao": "horizon, 8 directions, 0.035 m",
+    "version": "2.1.0",
+    "rebuildVerified": true
+  }
+]

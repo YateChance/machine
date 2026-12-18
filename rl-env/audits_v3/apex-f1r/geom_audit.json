@@ -1,0 +1,1090 @@
+{
+  "verifierVersion": "mech-verifier/v3.0",
+  "target": "auto",
+  "profileId": "ground-vehicle",
+  "projectDir": "/root/autodl-tmp/apex-f1r-cad-codex",
+  "name": "apex-f1r (ground-vehicle)",
+  "timestamp": "2026-12-18T02:32:04.720Z",
+  "runtimeSec": 22.27,
+  "peakRssMB": 1012.8,
+  "profileThresholds": {
+    "unit": "mm",
+    "unitToMm": 1,
+    "insetMm": 0.35,
+    "contactToleranceMm": 1.5,
+    "terminalGapMm": 3,
+    "groundToleranceMm": 2,
+    "supportMode": "single_component"
+  },
+  "bomStats": {
+    "totalInstances": 557,
+    "uniquePartNumbers": 219,
+    "hasExplicitPartNumbers": true,
+    "subassemblyCount": 14,
+    "subassemblyCounts": {
+      "monocoque": 20,
+      "halo_assembly": 8,
+      "steering_cockpit": 6,
+      "venturi_floor": 32,
+      "powerunit_gearbox": 18,
+      "cooling_cores": 32,
+      "wheel_hubs_base": 12,
+      "wheels_finish": 36,
+      "brakes_uprights": 68,
+      "suspension_front": 44,
+      "suspension_rear": 44,
+      "front_wing": 82,
+      "rear_wing_drs": 38,
+      "bodywork_aero": 117
+    },
+    "microHardwareCount": 141,
+    "microHardwareRatio": 0.2531,
+    "d05_mm": 10.85,
+    "d95_mm": 1078.11,
+    "multiScaleSpan_log10": 1.997,
+    "envelopeMin_mm": [
+      -1000.73,
+      0,
+      -2635.72
+    ],
+    "envelopeMax_mm": [
+      1000.73,
+      1104.72,
+      3068.08
+    ],
+    "envelopeSize_mm": [
+      2001.46,
+      1104.72,
+      5703.8
+    ],
+    "groundMinY_mm": 0
+  },
+  "dagAudit": {
+    "uniquePartIds": 557,
+    "duplicateIds": [],
+    "totalBlockedByEdges": 116,
+    "partsWithBlockers": 80,
+    "hasNonTrivialDAG": true,
+    "missingBlockers": [],
+    "acyclic": true,
+    "cycleNodesCount": 0
+  },
+  "geometryHealth": {
+    "partCount": 557,
+    "totalTris": 866256,
+    "totalNaN": 0,
+    "totalDegenerate": 0,
+    "totalInvalidNormals": 0,
+    "uv": {
+      "total": 866256,
+      "missing": 0,
+      "nonFinite": 0,
+      "degenerate": 0
+    },
+    "watertightParts": 557,
+    "watertightRatio": 1,
+    "closedManifoldParts": 553,
+    "closedManifoldRatio": 0.9928,
+    "openShellParts": 0,
+    "topOpenShells": [],
+    "nonManifoldPartsCount": 4,
+    "topNonManifoldParts": [
+      {
+        "id": "FL-upright",
+        "sub": "brakes_uprights",
+        "nonManifoldEdges": 128
+      },
+      {
+        "id": "FR-upright",
+        "sub": "brakes_uprights",
+        "nonManifoldEdges": 128
+      },
+      {
+        "id": "RL-upright",
+        "sub": "brakes_uprights",
+        "nonManifoldEdges": 128
+      },
+      {
+        "id": "RR-upright",
+        "sub": "brakes_uprights",
+        "nonManifoldEdges": 128
+      }
+    ],
+    "invertedWindingCount": 0,
+    "invertedWindingParts": [],
+    "coaxialInsertPairsCount": 24
+  },
+  "audit1_staticPenetration": {
+    "broadPhasePairs": 1193,
+    "totalPenetratingPairs": 24,
+    "bySeverity": {
+      "severe": 0,
+      "moderate": 5,
+      "minor": 19
+    },
+    "byCategoryPair": {
+      "part x part": 24
+    },
+    "maxPenetrationDepth_mm": 0.486,
+    "topCollisions": [
+      {
+        "partA": "tub-R",
+        "partB": "forward-deck",
+        "subA": "monocoque",
+        "subB": "monocoque",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 10,
+        "penetrationDepth_mm": 0.486,
+        "intersectSpan_mm": 75.44,
+        "worldPoint": [
+          -227.5,
+          548,
+          520
+        ]
+      },
+      {
+        "partA": "tub-L",
+        "partB": "forward-deck",
+        "subA": "monocoque",
+        "subB": "monocoque",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 10,
+        "penetrationDepth_mm": 0.486,
+        "intersectSpan_mm": 75.614,
+        "worldPoint": [
+          227.5,
+          548,
+          520
+        ]
+      },
+      {
+        "partA": "FR-wake-stay",
+        "partB": "FR-wake-lock-2",
+        "subA": "wheels_finish",
+        "subB": "wheels_finish",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 26,
+        "penetrationDepth_mm": 0.376,
+        "intersectSpan_mm": 6.689,
+        "worldPoint": [
+          -626.8,
+          674,
+          1741.5
+        ]
+      },
+      {
+        "partA": "FL-wake-stay",
+        "partB": "FL-wake-lock-2",
+        "subA": "wheels_finish",
+        "subB": "wheels_finish",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 26,
+        "penetrationDepth_mm": 0.376,
+        "intersectSpan_mm": 6.479,
+        "worldPoint": [
+          626.8,
+          674,
+          1741.5
+        ]
+      },
+      {
+        "partA": "nose",
+        "partB": "ogive",
+        "subA": "monocoque",
+        "subB": "bodywork_aero",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 18,
+        "penetrationDepth_mm": 0.249,
+        "intersectSpan_mm": 109.305,
+        "worldPoint": [
+          -52,
+          314.68,
+          2722
+        ]
+      },
+      {
+        "partA": "FW-gap-3-L792",
+        "partB": "FW-gap-3-L792-foot-1",
+        "subA": "front_wing",
+        "subB": "front_wing",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 13,
+        "penetrationDepth_mm": 0.14,
+        "intersectSpan_mm": 1.713,
+        "worldPoint": [
+          790.83,
+          169.31,
+          2594.83
+        ]
+      },
+      {
+        "partA": "FW-gap-3-R792",
+        "partB": "FW-gap-3-R792-foot-1",
+        "subA": "front_wing",
+        "subB": "front_wing",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 13,
+        "penetrationDepth_mm": 0.136,
+        "intersectSpan_mm": 1.696,
+        "worldPoint": [
+          -790.83,
+          169.32,
+          2594.83
+        ]
+      },
+      {
+        "partA": "FW-gap-2-L792-foot-2",
+        "partB": "FW-gap-2-L792-stud-2",
+        "subA": "front_wing",
+        "subB": "front_wing",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 10,
+        "penetrationDepth_mm": 0.106,
+        "intersectSpan_mm": 0.864,
+        "worldPoint": [
+          796.27,
+          144.84,
+          2661.55
+        ]
+      },
+      {
+        "partA": "FW-gap-3-L792-foot-1",
+        "partB": "FW-gap-3-L792-stud-1",
+        "subA": "front_wing",
+        "subB": "front_wing",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 10,
+        "penetrationDepth_mm": 0.105,
+        "intersectSpan_mm": 0.838,
+        "worldPoint": [
+          796.27,
+          165.49,
+          2596.55
+        ]
+      },
+      {
+        "partA": "FW-gap-3-R352-foot-2",
+        "partB": "FW-gap-3-R352-stud-2",
+        "subA": "front_wing",
+        "subB": "front_wing",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 10,
+        "penetrationDepth_mm": 0.103,
+        "intersectSpan_mm": 0.845,
+        "worldPoint": [
+          -347.73,
+          135.57,
+          2585.42
+        ]
+      },
+      {
+        "partA": "FW-gap-3-L792-foot-2",
+        "partB": "FW-gap-3-L792-stud-2",
+        "subA": "front_wing",
+        "subB": "front_wing",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 9,
+        "penetrationDepth_mm": 0.101,
+        "intersectSpan_mm": 0.757,
+        "worldPoint": [
+          796.29,
+          187.65,
+          2545.57
+        ]
+      },
+      {
+        "partA": "steer-bar",
+        "partB": "FR-tie-rod",
+        "subA": "steering_cockpit",
+        "subB": "suspension_front",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 22,
+        "penetrationDepth_mm": 0.1,
+        "intersectSpan_mm": 1.726,
+        "worldPoint": [
+          -320.6,
+          360,
+          1688
+        ]
+      },
+      {
+        "partA": "FW-gap-3-R352-foot-1",
+        "partB": "FW-gap-3-R352-stud-1",
+        "subA": "front_wing",
+        "subB": "front_wing",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 10,
+        "penetrationDepth_mm": 0.1,
+        "intersectSpan_mm": 0.786,
+        "worldPoint": [
+          -347.73,
+          116.89,
+          2636.43
+        ]
+      },
+      {
+        "partA": "steer-bar",
+        "partB": "FL-tie-rod",
+        "subA": "steering_cockpit",
+        "subB": "suspension_front",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 22,
+        "penetrationDepth_mm": 0.1,
+        "intersectSpan_mm": 1.726,
+        "worldPoint": [
+          320.6,
+          360,
+          1688
+        ]
+      },
+      {
+        "partA": "halo-foot-R",
+        "partB": "halo-stud-R-R",
+        "subA": "halo_assembly",
+        "subB": "halo_assembly",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 183,
+        "penetrationDepth_mm": 0.1,
+        "intersectSpan_mm": 33.309,
+        "worldPoint": [
+          -261.82,
+          634.5,
+          -362.77
+        ]
+      },
+      {
+        "partA": "halo-foot-R",
+        "partB": "halo-stud-R-F",
+        "subA": "halo_assembly",
+        "subB": "halo_assembly",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 195,
+        "penetrationDepth_mm": 0.1,
+        "intersectSpan_mm": 33.674,
+        "worldPoint": [
+          -260.1,
+          634.5,
+          -276.1
+        ]
+      },
+      {
+        "partA": "halo-foot-L",
+        "partB": "halo-stud-L-R",
+        "subA": "halo_assembly",
+        "subB": "halo_assembly",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 183,
+        "penetrationDepth_mm": 0.1,
+        "intersectSpan_mm": 33.309,
+        "worldPoint": [
+          270.18,
+          634.5,
+          -362.77
+        ]
+      },
+      {
+        "partA": "halo-foot-L",
+        "partB": "halo-stud-L-F",
+        "subA": "halo_assembly",
+        "subB": "halo_assembly",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 195,
+        "penetrationDepth_mm": 0.1,
+        "intersectSpan_mm": 33.674,
+        "worldPoint": [
+          271.9,
+          634.5,
+          -276.1
+        ]
+      },
+      {
+        "partA": "FW-gap-2-R352-foot-2",
+        "partB": "FW-gap-2-R352-stud-2",
+        "subA": "front_wing",
+        "subB": "front_wing",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 10,
+        "penetrationDepth_mm": 0.087,
+        "intersectSpan_mm": 0.736,
+        "worldPoint": [
+          -347.73,
+          104.35,
+          2701.41
+        ]
+      },
+      {
+        "partA": "front-cowl",
+        "partB": "steer-bar",
+        "subA": "monocoque",
+        "subB": "steering_cockpit",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 52,
+        "penetrationDepth_mm": 0.086,
+        "intersectSpan_mm": 404.361,
+        "worldPoint": [
+          199.99,
+          369.83,
+          1688.7
+        ]
+      },
+      {
+        "partA": "FW-gap-1-L792-foot-2",
+        "partB": "FW-gap-1-L792-stud-2",
+        "subA": "front_wing",
+        "subB": "front_wing",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 10,
+        "penetrationDepth_mm": 0.084,
+        "intersectSpan_mm": 0.715,
+        "worldPoint": [
+          796.27,
+          107.19,
+          2785.54
+        ]
+      },
+      {
+        "partA": "FW-gap-2-L792-foot-1",
+        "partB": "FW-gap-2-L792-stud-1",
+        "subA": "front_wing",
+        "subB": "front_wing",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 10,
+        "penetrationDepth_mm": 0.081,
+        "intersectSpan_mm": 0.665,
+        "worldPoint": [
+          796.27,
+          120.28,
+          2712.55
+        ]
+      },
+      {
+        "partA": "FW-gap-2-R352-foot-1",
+        "partB": "FW-gap-2-R352-stud-1",
+        "subA": "front_wing",
+        "subB": "front_wing",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 10,
+        "penetrationDepth_mm": 0.075,
+        "intersectSpan_mm": 0.602,
+        "worldPoint": [
+          -347.73,
+          87.18,
+          2752.43
+        ]
+      },
+      {
+        "partA": "FW-gap-1-R352-foot-2",
+        "partB": "FW-gap-1-R352-stud-2",
+        "subA": "front_wing",
+        "subB": "front_wing",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 10,
+        "penetrationDepth_mm": 0.06,
+        "intersectSpan_mm": 0.53,
+        "worldPoint": [
+          -347.73,
+          78.36,
+          2825.42
+        ]
+      }
+    ]
+  },
+  "audit2_supportNonPenetrating": {
+    "contactTolMm": 1.5,
+    "supportMode": "single_component",
+    "validRootCount": 4,
+    "validRootsSample": [
+      {
+        "index": 116,
+        "id": "FL-slick",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 169,
+        "id": "FR-slick",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 222,
+        "id": "RL-slick",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 271,
+        "id": "RR-slick",
+        "type": "ground_y",
+        "gapMm": 0
+      }
+    ],
+    "usedFallbackLargest": false,
+    "mainPartCount": 557,
+    "connectedToMainCount": 557,
+    "connectivityRatio": 1,
+    "mainComponentCount": 1,
+    "contactEdges": 1379,
+    "skippedPenetratingEdges": 24,
+    "floatingCount": 0,
+    "floatingParts": [],
+    "externalManipulandumCount": 0,
+    "externalFloatingCount": 0,
+    "externalFloating": []
+  },
+  "audit2b_supportRaw": {
+    "contactTolMm": 1.5,
+    "supportMode": "single_component",
+    "validRootCount": 4,
+    "validRootsSample": [
+      {
+        "index": 116,
+        "id": "FL-slick",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 169,
+        "id": "FR-slick",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 222,
+        "id": "RL-slick",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 271,
+        "id": "RR-slick",
+        "type": "ground_y",
+        "gapMm": 0
+      }
+    ],
+    "usedFallbackLargest": false,
+    "mainPartCount": 557,
+    "connectedToMainCount": 557,
+    "connectivityRatio": 1,
+    "mainComponentCount": 1,
+    "contactEdges": 1403,
+    "skippedPenetratingEdges": 0,
+    "floatingCount": 0,
+    "floatingParts": [],
+    "externalManipulandumCount": 0,
+    "externalFloatingCount": 0,
+    "externalFloating": []
+  },
+  "audit3_motionSweep": [
+    {
+      "pose": "motion_mid",
+      "totalPenetratingPairs": 24,
+      "bySeverity": {
+        "severe": 0,
+        "moderate": 5,
+        "minor": 19
+      },
+      "maxPenetrationDepth_mm": 0.486,
+      "newDynamicCollisionsCount": 0,
+      "newDynamicCollisionsTop10": [],
+      "floatingCount": 0,
+      "floatingDeltaVsStatic": 0
+    },
+    {
+      "pose": "motion_extreme",
+      "totalPenetratingPairs": 24,
+      "bySeverity": {
+        "severe": 0,
+        "moderate": 5,
+        "minor": 19
+      },
+      "maxPenetrationDepth_mm": 0.486,
+      "newDynamicCollisionsCount": 0,
+      "newDynamicCollisionsTop10": [],
+      "floatingCount": 0,
+      "floatingDeltaVsStatic": 0
+    }
+  ],
+  "audit4_explodedView": {
+    "perStepSummary": [
+      {
+        "t": 0.1,
+        "totalCollisions": 21,
+        "nonNestedCollisions": 21,
+        "nestedStillColliding": 0,
+        "maxDepth_mm": 0.486
+      },
+      {
+        "t": 0.35,
+        "totalCollisions": 21,
+        "nonNestedCollisions": 21,
+        "nestedStillColliding": 0,
+        "maxDepth_mm": 0.486
+      },
+      {
+        "t": 0.65,
+        "totalCollisions": 13,
+        "nonNestedCollisions": 13,
+        "nestedStillColliding": 0,
+        "maxDepth_mm": 0.376
+      },
+      {
+        "t": 1,
+        "totalCollisions": 0,
+        "nonNestedCollisions": 0,
+        "nestedStillColliding": 0,
+        "maxDepth_mm": 0
+      }
+    ],
+    "roundtripZeroDrift_mm": 0,
+    "finalState_t1": {
+      "totalCollisions": 0,
+      "nonNestedCollisions": 0,
+      "nestedStillColliding": 0,
+      "crowdedUnderMinSepCount": 0,
+      "minFinalSepMm": 3,
+      "topFinalCollisions": [],
+      "topCrowdedPairs": []
+    },
+    "midSweep_nonNestedCollisionsCount": 21,
+    "topMidNonNestedCollisions": [
+      {
+        "t": 0.1,
+        "partA": "tub-R",
+        "partB": "forward-deck",
+        "subA": "monocoque",
+        "subB": "monocoque",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.486,
+        "pierceTriPairs": 10,
+        "worldPoint": [
+          -227.5,
+          548,
+          520
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "tub-L",
+        "partB": "forward-deck",
+        "subA": "monocoque",
+        "subB": "monocoque",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.486,
+        "pierceTriPairs": 10,
+        "worldPoint": [
+          227.5,
+          548,
+          520
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "FR-wake-stay",
+        "partB": "FR-wake-lock-2",
+        "subA": "wheels_finish",
+        "subB": "wheels_finish",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.376,
+        "pierceTriPairs": 26,
+        "worldPoint": [
+          -532.8,
+          756.29,
+          1741.5
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "FL-wake-stay",
+        "partB": "FL-wake-lock-2",
+        "subA": "wheels_finish",
+        "subB": "wheels_finish",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.376,
+        "pierceTriPairs": 26,
+        "worldPoint": [
+          532.8,
+          756.29,
+          1741.5
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "FW-gap-3-L792",
+        "partB": "FW-gap-3-L792-foot-1",
+        "subA": "front_wing",
+        "subB": "front_wing",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.14,
+        "pierceTriPairs": 13,
+        "worldPoint": [
+          790.83,
+          12.83,
+          2594.83
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "FW-gap-3-R792",
+        "partB": "FW-gap-3-R792-foot-1",
+        "subA": "front_wing",
+        "subB": "front_wing",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.136,
+        "pierceTriPairs": 13,
+        "worldPoint": [
+          -790.83,
+          12.83,
+          2594.83
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "FW-gap-2-L792-foot-2",
+        "partB": "FW-gap-2-L792-stud-2",
+        "subA": "front_wing",
+        "subB": "front_wing",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.106,
+        "pierceTriPairs": 10,
+        "worldPoint": [
+          796.27,
+          -11.64,
+          2661.55
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "FW-gap-3-L792-foot-1",
+        "partB": "FW-gap-3-L792-stud-1",
+        "subA": "front_wing",
+        "subB": "front_wing",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.105,
+        "pierceTriPairs": 10,
+        "worldPoint": [
+          796.27,
+          9.01,
+          2596.55
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "FW-gap-3-R352-foot-2",
+        "partB": "FW-gap-3-R352-stud-2",
+        "subA": "front_wing",
+        "subB": "front_wing",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.103,
+        "pierceTriPairs": 10,
+        "worldPoint": [
+          -347.73,
+          -20.91,
+          2585.42
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "FW-gap-3-L792-foot-2",
+        "partB": "FW-gap-3-L792-stud-2",
+        "subA": "front_wing",
+        "subB": "front_wing",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.101,
+        "pierceTriPairs": 9,
+        "worldPoint": [
+          796.29,
+          31.17,
+          2545.57
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "steer-bar",
+        "partB": "FR-tie-rod",
+        "subA": "steering_cockpit",
+        "subB": "suspension_front",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.1,
+        "pierceTriPairs": 22,
+        "worldPoint": [
+          -320.6,
+          360,
+          1688
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "FW-gap-3-R352-foot-1",
+        "partB": "FW-gap-3-R352-stud-1",
+        "subA": "front_wing",
+        "subB": "front_wing",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.1,
+        "pierceTriPairs": 10,
+        "worldPoint": [
+          -347.73,
+          -39.59,
+          2636.43
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "steer-bar",
+        "partB": "FL-tie-rod",
+        "subA": "steering_cockpit",
+        "subB": "suspension_front",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.1,
+        "pierceTriPairs": 22,
+        "worldPoint": [
+          320.6,
+          360,
+          1688
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "halo-foot-R",
+        "partB": "halo-stud-R-R",
+        "subA": "halo_assembly",
+        "subB": "halo_assembly",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.1,
+        "pierceTriPairs": 183,
+        "worldPoint": [
+          -261.82,
+          634.5,
+          -362.77
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "halo-foot-R",
+        "partB": "halo-stud-R-F",
+        "subA": "halo_assembly",
+        "subB": "halo_assembly",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.1,
+        "pierceTriPairs": 195,
+        "worldPoint": [
+          -260.1,
+          634.5,
+          -276.1
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "halo-foot-L",
+        "partB": "halo-stud-L-R",
+        "subA": "halo_assembly",
+        "subB": "halo_assembly",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.1,
+        "pierceTriPairs": 183,
+        "worldPoint": [
+          270.18,
+          634.5,
+          -362.77
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "halo-foot-L",
+        "partB": "halo-stud-L-F",
+        "subA": "halo_assembly",
+        "subB": "halo_assembly",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.1,
+        "pierceTriPairs": 195,
+        "worldPoint": [
+          271.9,
+          634.5,
+          -276.1
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "FW-gap-2-R352-foot-2",
+        "partB": "FW-gap-2-R352-stud-2",
+        "subA": "front_wing",
+        "subB": "front_wing",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.087,
+        "pierceTriPairs": 10,
+        "worldPoint": [
+          -347.73,
+          -52.14,
+          2701.41
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "front-cowl",
+        "partB": "steer-bar",
+        "subA": "monocoque",
+        "subB": "steering_cockpit",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.086,
+        "pierceTriPairs": 52,
+        "worldPoint": [
+          199.99,
+          369.83,
+          1688.7
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "FW-gap-1-L792-foot-2",
+        "partB": "FW-gap-1-L792-stud-2",
+        "subA": "front_wing",
+        "subB": "front_wing",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.084,
+        "pierceTriPairs": 10,
+        "worldPoint": [
+          796.27,
+          -49.29,
+          2785.54
+        ]
+      }
+    ],
+    "midSweep_nestedCollisionsCount": 0,
+    "topMidNestedCollisions": [],
+    "standaloneAudits": [
+      {
+        "scope": "monocoque",
+        "partCount": 20,
+        "finalCollisions": 0,
+        "maxDepth_mm": 0,
+        "topCollisions": []
+      },
+      {
+        "scope": "halo_assembly",
+        "partCount": 8,
+        "finalCollisions": 0,
+        "maxDepth_mm": 0,
+        "topCollisions": []
+      },
+      {
+        "scope": "steering_cockpit",
+        "partCount": 6,
+        "finalCollisions": 0,
+        "maxDepth_mm": 0,
+        "topCollisions": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,321 @@
+{
+  "verifierVersion": "mech-verifier/v3.0",
+  "target": "auto",
+  "profileId": "spacecraft-starship",
+  "projectDir": "/root/autodl-tmp/hyperion-bc09-cad-codex",
+  "name": "hyperion-bc09 (spacecraft-starship)",
+  "timestamp": "2026-12-18T02:24:09.926Z",
+  "runtimeSec": 29.95,
+  "peakRssMB": 1106.4,
+  "profileThresholds": {
+    "unit": "m",
+    "unitToMm": 1000,
+    "insetMm": 0.5,
+    "contactToleranceMm": 2,
+    "terminalGapMm": 5,
+    "groundToleranceMm": 0,
+    "supportMode": "multi_root"
+  },
+  "bomStats": {
+    "totalInstances": 561,
+    "uniquePartNumbers": 268,
+    "hasExplicitPartNumbers": true,
+    "subassemblyCount": 11,
+    "subassemblyCounts": {
+      "keel_spine": 33,
+      "hull_core": 64,
+      "trench_greeble": 60,
+      "reactor_core": 16,
+      "thruster_cluster": 122,
+      "bridge_mast": 11,
+      "superstructure_finish": 44,
+      "hangar_bay": 9,
+      "railgun_turrets": 54,
+      "quiet_armor_plates": 63,
+      "escort_fleet": 85
+    },
+    "microHardwareCount": 112,
+    "microHardwareRatio": 0.1996,
+    "d05_mm": 1590.91,
+    "d95_mm": 34692.21,
+    "multiScaleSpan_log10": 1.339,
+    "envelopeMin_mm": [
+      -90000,
+      -14000,
+      -76850
+    ],
+    "envelopeMax_mm": [
+      90000,
+      26310,
+      79210
+    ],
+    "envelopeSize_mm": [
+      180000,
+      40310,
+      156060
+    ],
+    "groundMinY_mm": -14000
+  },
+  "dagAudit": {
+    "uniquePartIds": 561,
+    "duplicateIds": [],
+    "totalBlockedByEdges": 48,
+    "partsWithBlockers": 4,
+    "hasNonTrivialDAG": true,
+    "missingBlockers": [],
+    "acyclic": true,
+    "cycleNodesCount": 0
+  },
+  "geometryHealth": {
+    "partCount": 561,
+    "totalTris": 953624,
+    "totalNaN": 0,
+    "totalDegenerate": 0,
+    "totalInvalidNormals": 0,
+    "uv": {
+      "total": 953624,
+      "missing": 0,
+      "nonFinite": 0,
+      "degenerate": 0
+    },
+    "watertightParts": 561,
+    "watertightRatio": 1,
+    "closedManifoldParts": 555,
+    "closedManifoldRatio": 0.9893,
+    "openShellParts": 0,
+    "topOpenShells": [],
+    "nonManifoldPartsCount": 6,
+    "topNonManifoldParts": [
+      {
+        "id": "FF04.barrel.P",
+        "sub": "escort_fleet",
+        "nonManifoldEdges": 32
+      },
+      {
+        "id": "FF04.barrel.S",
+        "sub": "escort_fleet",
+        "nonManifoldEdges": 32
+      },
+      {
+        "id": "IC02-A.wing.P",
+        "sub": "escort_fleet",
+        "nonManifoldEdges": 23
+      },
+      {
+        "id": "IC02-A.wing.S",
+        "sub": "escort_fleet",
+        "nonManifoldEdges": 23
+      },
+      {
+        "id": "IC02-B.wing.P",
+        "sub": "escort_fleet",
+        "nonManifoldEdges": 23
+      },
+      {
+        "id": "IC02-B.wing.S",
+        "sub": "escort_fleet",
+        "nonManifoldEdges": 23
+      }
+    ],
+    "invertedWindingCount": 0,
+    "invertedWindingParts": [],
+    "coaxialInsertPairsCount": 48
+  },
+  "audit1_staticPenetration": {
+    "broadPhasePairs": 484,
+    "totalPenetratingPairs": 0,
+    "bySeverity": {
+      "severe": 0,
+      "moderate": 0,
+      "minor": 0
+    },
+    "byCategoryPair": {},
+    "maxPenetrationDepth_mm": 0,
+    "topCollisions": []
+  },
+  "audit2_supportNonPenetrating": {
+    "contactTolMm": 2,
+    "supportMode": "multi_root",
+    "validRootCount": 4,
+    "validRootsSample": [
+      {
+        "index": 0,
+        "id": "BC09.keel",
+        "type": "anchor_tag",
+        "gapMm": 0
+      },
+      {
+        "index": 476,
+        "id": "FF04.keel",
+        "type": "anchor_tag",
+        "gapMm": 0
+      },
+      {
+        "index": 521,
+        "id": "IC02-A.keel",
+        "type": "anchor_tag",
+        "gapMm": 0
+      },
+      {
+        "index": 541,
+        "id": "IC02-B.keel",
+        "type": "anchor_tag",
+        "gapMm": 0
+      }
+    ],
+    "usedFallbackLargest": false,
+    "mainPartCount": 561,
+    "connectedToMainCount": 561,
+    "connectivityRatio": 1,
+    "mainComponentCount": 4,
+    "contactEdges": 938,
+    "skippedPenetratingEdges": 0,
+    "floatingCount": 0,
+    "floatingParts": [],
+    "externalManipulandumCount": 0,
+    "externalFloatingCount": 0,
+    "externalFloating": []
+  },
+  "audit2b_supportRaw": {
+    "contactTolMm": 2,
+    "supportMode": "multi_root",
+    "validRootCount": 4,
+    "validRootsSample": [
+      {
+        "index": 0,
+        "id": "BC09.keel",
+        "type": "anchor_tag",
+        "gapMm": 0
+      },
+      {
+        "index": 476,
+        "id": "FF04.keel",
+        "type": "anchor_tag",
+        "gapMm": 0
+      },
+      {
+        "index": 521,
+        "id": "IC02-A.keel",
+        "type": "anchor_tag",
+        "gapMm": 0
+      },
+      {
+        "index": 541,
+        "id": "IC02-B.keel",
+        "type": "anchor_tag",
+        "gapMm": 0
+      }
+    ],
+    "usedFallbackLargest": false,
+    "mainPartCount": 561,
+    "connectedToMainCount": 561,
+    "connectivityRatio": 1,
+    "mainComponentCount": 4,
+    "contactEdges": 938,
+    "skippedPenetratingEdges": 0,
+    "floatingCount": 0,
+    "floatingParts": [],
+    "externalManipulandumCount": 0,
+    "externalFloatingCount": 0,
+    "externalFloating": []
+  },
+  "audit3_motionSweep": [
+    {
+      "pose": "motion_mid",
+      "totalPenetratingPairs": 0,
+      "bySeverity": {
+        "severe": 0,
+        "moderate": 0,
+        "minor": 0
+      },
+      "maxPenetrationDepth_mm": 0,
+      "newDynamicCollisionsCount": 0,
+      "newDynamicCollisionsTop10": [],
+      "floatingCount": 0,
+      "floatingDeltaVsStatic": 0
+    },
+    {
+      "pose": "motion_extreme",
+      "totalPenetratingPairs": 0,
+      "bySeverity": {
+        "severe": 0,
+        "moderate": 0,
+        "minor": 0
+      },
+      "maxPenetrationDepth_mm": 0,
+      "newDynamicCollisionsCount": 0,
+      "newDynamicCollisionsTop10": [],
+      "floatingCount": 0,
+      "floatingDeltaVsStatic": 0
+    }
+  ],
+  "audit4_explodedView": {
+    "perStepSummary": [
+      {
+        "t": 0.1,
+        "totalCollisions": 0,
+        "nonNestedCollisions": 0,
+        "nestedStillColliding": 0,
+        "maxDepth_mm": 0
+      },
+      {
+        "t": 0.35,
+        "totalCollisions": 0,
+        "nonNestedCollisions": 0,
+        "nestedStillColliding": 0,
+        "maxDepth_mm": 0
+      },
+      {
+        "t": 0.65,
+        "totalCollisions": 0,
+        "nonNestedCollisions": 0,
+        "nestedStillColliding": 0,
+        "maxDepth_mm": 0
+      },
+      {
+        "t": 1,
+        "totalCollisions": 0,
+        "nonNestedCollisions": 0,
+        "nestedStillColliding": 0,
+        "maxDepth_mm": 0
+      }
+    ],
+    "roundtripZeroDrift_mm": 0,
+    "finalState_t1": {
+      "totalCollisions": 0,
+      "nonNestedCollisions": 0,
+      "nestedStillColliding": 0,
+      "crowdedUnderMinSepCount": 0,
+      "minFinalSepMm": 5,
+      "topFinalCollisions": [],
+      "topCrowdedPairs": []
+    },
+    "midSweep_nonNestedCollisionsCount": 0,
+    "topMidNonNestedCollisions": [],
+    "midSweep_nestedCollisionsCount": 0,
+    "topMidNestedCollisions": [],
+    "standaloneAudits": [
+      {
+        "scope": "keel_spine",
+        "partCount": 33,
+        "finalCollisions": 0,
+        "maxDepth_mm": 0,
+        "topCollisions": []
+      },
+      {
+        "scope": "hull_core",
+        "partCount": 64,
+        "finalCollisions": 0,
+        "maxDepth_mm": 0,
+        "topCollisions": []
+      },
+      {
+        "scope": "trench_greeble",
+        "partCount": 60,
+        "finalCollisions": 0,
+        "maxDepth_mm": 0,
+        "topCollisions": []
+      }
+    ]
+  }
+}

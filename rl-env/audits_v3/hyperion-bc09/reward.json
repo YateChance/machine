@@ -1,0 +1,16 @@
+{
+  "status": "VALID",
+  "reward": 0.9456,
+  "Q": 94.56,
+  "accepted": true,
+  "training_mask": 1,
+  "failedGates": [],
+  "profileId": "spacecraft-starship",
+  "mode": "objective_only",
+  "bindings": {
+    "rubric_sha256": "a12cb77eab193ff0bbadd4019cd1c96d9aa62cde503975a2520c8ceaec5b65c7",
+    "artifact_sha256": "ee0677a5a462e2ba8ddb431177c8c0b13f529a549564eb2af8f9c1e559ab0c2e",
+    "contact_sheet_sha256": "2f65267fa970f9aad097757bda99ecca2c8f3d4440fb64e03753e861b4b06d99",
+    "judge_model": null
+  }
+}

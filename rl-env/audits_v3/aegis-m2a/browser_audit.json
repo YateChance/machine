@@ -1,0 +1,139 @@
+{
+  "verifierVersion": "mech-verifier-browser/v3.1-bvh",
+  "htmlPath": "/root/autodl-tmp/aegis-m2a-cad-codex/dist/index.html",
+  "profileId": "ground-vehicle",
+  "backend": "auto",
+  "hardware": true,
+  "rendererName": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4080 SUPER (0x00002702)), NVIDIA)",
+  "offlineBytes": 3334022,
+  "sha256": "82afdfef34fc04c9873b6cba88c49368b1d8e971611a5aaebe504224ff62c6ef",
+  "runtimeSec": 20.04,
+  "confirmedInvalid": false,
+  "allHardGatesPassed": true,
+  "layer0Gates": {
+    "build_and_load": true,
+    "non_blank_webgl": true,
+    "scene_canvas_binding": true,
+    "anti_billboard_3d": true,
+    "finite_geometry": true
+  },
+  "collisionGates": null,
+  "consoleErrors": [],
+  "pageErrors": [],
+  "externalRequests": [],
+  "antiCheatProofs": {
+    "heroStdev": 33.686,
+    "heroFrameGlDraws": 1957,
+    "glHook": {
+      "drawCalls": 10803,
+      "instancedCalls": 1067,
+      "trianglesEst": 554
+    },
+    "hideRootDiff": {
+      "meanAbsDiff": 11.94,
+      "changedPixels": 13161,
+      "changedRatio": 0.2285
+    },
+    "orbitParallaxDiff": {
+      "meanAbsDiff": 15.977,
+      "changedPixels": 19048,
+      "changedRatio": 0.3307
+    },
+    "sceneSpan3D": [
+      4160,
+      3774,
+      10308.5
+    ],
+    "minToMaxSpanRatio": 0.3661
+  },
+  "liveScene": {
+    "partsCount": 904,
+    "subassemblies": [
+      "hull_tub",
+      "torsion_suspension",
+      "tracks_drives",
+      "turret_ring",
+      "main_gun_recoil",
+      "powerpack_v12",
+      "turret_bustle_ammo",
+      "armor_turret_shell",
+      "optics_crew_hatches"
+    ],
+    "meshes": 2341,
+    "instancedMeshes": 0,
+    "rendererDrawCalls": 1957,
+    "rendererTriangles": 2730626,
+    "drawCallWarnThreshold": 2500,
+    "drawCallExceeded": false,
+    "fontsLoaded": 7,
+    "pbrAudit": {
+      "materialsTotal": 6,
+      "full6ChFamilies": 6,
+      "fiveChFamilies": 0,
+      "scalarOnlyMaterials": 0,
+      "clearcoatMax": 0.52,
+      "transmissionCount": 0,
+      "doubleSideCount": 6
+    },
+    "uvAudit": {
+      "tris": 454255,
+      "missing": 0,
+      "nonFinite": 0,
+      "degenerate": 84250
+    }
+  },
+  "spatialCollisionAudit": null,
+  "interactiveProofs": {
+    "explodeVisualDiff": {
+      "meanAbsDiff": 14.749,
+      "changedPixels": 18232,
+      "changedRatio": 0.3165
+    },
+    "roundtripVisualDiff": {
+      "meanAbsDiff": 0,
+      "changedPixels": 0,
+      "changedRatio": 0
+    },
+    "sectionMode": "section",
+    "sectionVisualDiff": {
+      "meanAbsDiff": 8.812,
+      "changedPixels": 10777,
+      "changedRatio": 0.1871
+    },
+    "workbenchMode": "quad",
+    "hasOrthoCamera": false,
+    "quadVisualDiff": {
+      "meanAbsDiff": 27.302,
+      "changedPixels": 38555,
+      "changedRatio": 0.6694
+    },
+    "clayCheck": {
+      "supported": true,
+      "meanAbsDiff": 0,
+      "changedPixels": 0,
+      "changedRatio": 0
+    }
+  },
+  "foregroundVisual": {
+    "maskMethod": "visibility_diff_exact",
+    "fgPixels": 13161,
+    "fgCoverage": 0.2285,
+    "bboxNorm": {
+      "minX": 0.05,
+      "minY": 0.167,
+      "maxX": 0.859,
+      "maxY": 0.883,
+      "widthFrac": 0.813,
+      "heightFrac": 0.722,
+      "aspectRatio": 2
+    },
+    "edgeClipped": false,
+    "tonalDynamicRange": 138.13,
+    "specularHighlightSpan": 69.49,
+    "microTextureLaplacian": 51.2
+  },
+  "evidence": {
+    "contactSheet": "/root/autodl-tmp/mech-verifier/audits_v3/aegis-m2a/evidence/contact_sheet.png",
+    "dir": "/root/autodl-tmp/mech-verifier/audits_v3/aegis-m2a/evidence"
+  }
+}

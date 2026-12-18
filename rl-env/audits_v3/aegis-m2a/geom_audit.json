@@ -1,0 +1,1070 @@
+{
+  "verifierVersion": "mech-verifier/v3.0",
+  "target": "auto",
+  "profileId": "ground-vehicle",
+  "projectDir": "/root/autodl-tmp/aegis-m2a-cad-codex",
+  "name": "aegis-m2a-cad (ground-vehicle)",
+  "timestamp": "2026-12-18T07:21:07.525Z",
+  "runtimeSec": 16.07,
+  "peakRssMB": 1569.6,
+  "profileThresholds": {
+    "unit": "mm",
+    "unitToMm": 1,
+    "insetMm": 0.35,
+    "contactToleranceMm": 1.5,
+    "terminalGapMm": 3,
+    "groundToleranceMm": 2,
+    "supportMode": "single_component"
+  },
+  "bomStats": {
+    "totalInstances": 904,
+    "uniquePartNumbers": 308,
+    "hasExplicitPartNumbers": true,
+    "subassemblyCount": 9,
+    "subassemblyCounts": {
+      "hull_tub": 54,
+      "torsion_suspension": 110,
+      "tracks_drives": 324,
+      "turret_ring": 60,
+      "main_gun_recoil": 58,
+      "powerpack_v12": 58,
+      "turret_bustle_ammo": 39,
+      "armor_turret_shell": 136,
+      "optics_crew_hatches": 65
+    },
+    "microHardwareCount": 154,
+    "microHardwareRatio": 0.1704,
+    "d05_mm": 179.82,
+    "d95_mm": 1638.88,
+    "multiScaleSpan_log10": 0.96,
+    "envelopeMin_mm": [
+      -2080,
+      0,
+      -4218.5
+    ],
+    "envelopeMax_mm": [
+      2080,
+      3774,
+      6090
+    ],
+    "envelopeSize_mm": [
+      4160,
+      3774,
+      10308.5
+    ],
+    "groundMinY_mm": 0
+  },
+  "dagAudit": {
+    "uniquePartIds": 904,
+    "duplicateIds": [],
+    "totalBlockedByEdges": 306,
+    "partsWithBlockers": 193,
+    "hasNonTrivialDAG": true,
+    "missingBlockers": [],
+    "acyclic": true,
+    "cycleNodesCount": 0
+  },
+  "geometryHealth": {
+    "partCount": 904,
+    "totalTris": 1160356,
+    "totalNaN": 0,
+    "totalDegenerate": 204952,
+    "totalCoincident": 204952,
+    "totalSliver": 0,
+    "totalInvalidNormals": 614856,
+    "uv": {
+      "total": 1160356,
+      "missing": 0,
+      "nonFinite": 0,
+      "degenerate": 0
+    },
+    "watertightParts": 897,
+    "watertightRatio": 0.9923,
+    "closedManifoldParts": 739,
+    "closedManifoldRatio": 0.8175,
+    "openShellParts": 7,
+    "topOpenShells": [
+      {
+        "id": "door-blast",
+        "sub": "turret_bustle_ammo",
+        "openBoundaryEdges": 16,
+        "tris": 232
+      },
+      {
+        "id": "crew-back-L",
+        "sub": "optics_crew_hatches",
+        "openBoundaryEdges": 8,
+        "tris": 116
+      },
+      {
+        "id": "crew-stick-bed-L",
+        "sub": "optics_crew_hatches",
+        "openBoundaryEdges": 8,
+        "tris": 560
+      },
+      {
+        "id": "crew-back-R",
+        "sub": "optics_crew_hatches",
+        "openBoundaryEdges": 8,
+        "tris": 116
+      },
+      {
+        "id": "crew-stick-bed-R",
+        "sub": "optics_crew_hatches",
+        "openBoundaryEdges": 8,
+        "tris": 560
+      },
+      {
+        "id": "emes-door-L",
+        "sub": "optics_crew_hatches",
+        "openBoundaryEdges": 8,
+        "tris": 368
+      },
+      {
+        "id": "emes-door-R",
+        "sub": "optics_crew_hatches",
+        "openBoundaryEdges": 8,
+        "tris": 368
+      }
+    ],
+    "nonManifoldPartsCount": 158,
+    "topNonManifoldParts": [
+      {
+        "id": "engine-block",
+        "sub": "powerpack_v12",
+        "nonManifoldEdges": 128
+      },
+      {
+        "id": "gun-support-L",
+        "sub": "main_gun_recoil",
+        "nonManifoldEdges": 80
+      },
+      {
+        "id": "gun-support-R",
+        "sub": "main_gun_recoil",
+        "nonManifoldEdges": 80
+      },
+      {
+        "id": "anchor-L1",
+        "sub": "hull_tub",
+        "nonManifoldEdges": 64
+      },
+      {
+        "id": "anchor-L2",
+        "sub": "hull_tub",
+        "nonManifoldEdges": 64
+      },
+      {
+        "id": "anchor-L3",
+        "sub": "hull_tub",
+        "nonManifoldEdges": 64
+      },
+      {
+        "id": "anchor-L4",
+        "sub": "hull_tub",
+        "nonManifoldEdges": 64
+      },
+      {
+        "id": "anchor-L5",
+        "sub": "hull_tub",
+        "nonManifoldEdges": 64
+      },
+      {
+        "id": "anchor-L6",
+        "sub": "hull_tub",
+        "nonManifoldEdges": 64
+      },
+      {
+        "id": "anchor-L7",
+        "sub": "hull_tub",
+        "nonManifoldEdges": 64
+      },
+      {
+        "id": "anchor-R1",
+        "sub": "hull_tub",
+        "nonManifoldEdges": 64
+      },
+      {
+        "id": "anchor-R2",
+        "sub": "hull_tub",
+        "nonManifoldEdges": 64
+      },
+      {
+        "id": "anchor-R3",
+        "sub": "hull_tub",
+        "nonManifoldEdges": 64
+      },
+      {
+        "id": "anchor-R4",
+        "sub": "hull_tub",
+        "nonManifoldEdges": 64
+      },
+      {
+        "id": "anchor-R5",
+        "sub": "hull_tub",
+        "nonManifoldEdges": 64
+      }
+    ],
+    "invertedWindingCount": 0,
+    "invertedWindingParts": [],
+    "coaxialInsertPairsCount": 123
+  },
+  "audit1_staticPenetration": {
+    "broadPhasePairs": 1276,
+    "totalPenetratingPairs": 16,
+    "bySeverity": {
+      "severe": 0,
+      "moderate": 16,
+      "minor": 0
+    },
+    "byCategoryPair": {
+      "part x part": 16
+    },
+    "maxPenetrationDepth_mm": 0.5,
+    "topCollisions": [
+      {
+        "partA": "hatch-ring-R",
+        "partB": "hatch-R",
+        "subA": "armor_turret_shell",
+        "subB": "armor_turret_shell",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 14,
+        "penetrationDepth_mm": 0.5,
+        "intersectSpan_mm": 17.534,
+        "worldPoint": [
+          -836,
+          2725.5,
+          -603
+        ]
+      },
+      {
+        "partA": "hatch-ring-L",
+        "partB": "hatch-L",
+        "subA": "armor_turret_shell",
+        "subB": "armor_turret_shell",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 14,
+        "penetrationDepth_mm": 0.5,
+        "intersectSpan_mm": 17.534,
+        "worldPoint": [
+          836,
+          2725.5,
+          -603
+        ]
+      },
+      {
+        "partA": "gun-jacket-3L",
+        "partB": "gun-band-3L",
+        "subA": "main_gun_recoil",
+        "subB": "main_gun_recoil",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 22,
+        "penetrationDepth_mm": 0.434,
+        "intersectSpan_mm": 391.432,
+        "worldPoint": [
+          -194.5,
+          2242.42,
+          3788.5
+        ]
+      },
+      {
+        "partA": "gun-jacket-0L",
+        "partB": "gun-band-0L",
+        "subA": "main_gun_recoil",
+        "subB": "main_gun_recoil",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 28,
+        "penetrationDepth_mm": 0.421,
+        "intersectSpan_mm": 291.795,
+        "worldPoint": [
+          144.5,
+          2242.42,
+          1640.5
+        ]
+      },
+      {
+        "partA": "gun-jacket-0R",
+        "partB": "gun-band-0R",
+        "subA": "main_gun_recoil",
+        "subB": "main_gun_recoil",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 28,
+        "penetrationDepth_mm": 0.421,
+        "intersectSpan_mm": 291.795,
+        "worldPoint": [
+          144.5,
+          2237.58,
+          1640.5
+        ]
+      },
+      {
+        "partA": "gun-jacket-1L",
+        "partB": "gun-band-1L",
+        "subA": "main_gun_recoil",
+        "subB": "main_gun_recoil",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 26,
+        "penetrationDepth_mm": 0.421,
+        "intersectSpan_mm": 287.818,
+        "worldPoint": [
+          142.5,
+          2242.42,
+          2268.5
+        ]
+      },
+      {
+        "partA": "gun-jacket-1R",
+        "partB": "gun-band-1R",
+        "subA": "main_gun_recoil",
+        "subB": "main_gun_recoil",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 26,
+        "penetrationDepth_mm": 0.421,
+        "intersectSpan_mm": 287.818,
+        "worldPoint": [
+          142.5,
+          2237.58,
+          2268.5
+        ]
+      },
+      {
+        "partA": "gun-jacket-2L",
+        "partB": "gun-band-2L",
+        "subA": "main_gun_recoil",
+        "subB": "main_gun_recoil",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 26,
+        "penetrationDepth_mm": 0.421,
+        "intersectSpan_mm": 287.818,
+        "worldPoint": [
+          142.5,
+          2242.42,
+          3028.5
+        ]
+      },
+      {
+        "partA": "gun-jacket-2R",
+        "partB": "gun-band-2R",
+        "subA": "main_gun_recoil",
+        "subB": "main_gun_recoil",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 26,
+        "penetrationDepth_mm": 0.421,
+        "intersectSpan_mm": 287.818,
+        "worldPoint": [
+          142.5,
+          2237.58,
+          3028.5
+        ]
+      },
+      {
+        "partA": "gun-jacket-4L",
+        "partB": "gun-band-4L",
+        "subA": "main_gun_recoil",
+        "subB": "main_gun_recoil",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 26,
+        "penetrationDepth_mm": 0.421,
+        "intersectSpan_mm": 271.916,
+        "worldPoint": [
+          134.5,
+          2242.42,
+          4428.5
+        ]
+      },
+      {
+        "partA": "gun-jacket-4R",
+        "partB": "gun-band-4R",
+        "subA": "main_gun_recoil",
+        "subB": "main_gun_recoil",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 26,
+        "penetrationDepth_mm": 0.421,
+        "intersectSpan_mm": 271.916,
+        "worldPoint": [
+          134.5,
+          2237.58,
+          4428.5
+        ]
+      },
+      {
+        "partA": "gun-jacket-5L",
+        "partB": "gun-band-5L",
+        "subA": "main_gun_recoil",
+        "subB": "main_gun_recoil",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 26,
+        "penetrationDepth_mm": 0.421,
+        "intersectSpan_mm": 263.971,
+        "worldPoint": [
+          130.5,
+          2242.42,
+          5238.5
+        ]
+      },
+      {
+        "partA": "gun-jacket-5R",
+        "partB": "gun-band-5R",
+        "subA": "main_gun_recoil",
+        "subB": "main_gun_recoil",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 26,
+        "penetrationDepth_mm": 0.421,
+        "intersectSpan_mm": 263.971,
+        "worldPoint": [
+          130.5,
+          2237.58,
+          5238.5
+        ]
+      },
+      {
+        "partA": "gun-jacket-3R",
+        "partB": "gun-band-3R",
+        "subA": "main_gun_recoil",
+        "subB": "main_gun_recoil",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 22,
+        "penetrationDepth_mm": 0.403,
+        "intersectSpan_mm": 391.237,
+        "worldPoint": [
+          194.5,
+          2237.58,
+          3788.5
+        ]
+      },
+      {
+        "partA": "gun-cylinder-R",
+        "partB": "gun-fluid-R",
+        "subA": "main_gun_recoil",
+        "subB": "main_gun_recoil",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 31,
+        "penetrationDepth_mm": 0.2,
+        "intersectSpan_mm": 767.81,
+        "worldPoint": [
+          -274,
+          2400.2,
+          350.5
+        ]
+      },
+      {
+        "partA": "gun-cylinder-L",
+        "partB": "gun-fluid-L",
+        "subA": "main_gun_recoil",
+        "subB": "main_gun_recoil",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 31,
+        "penetrationDepth_mm": 0.2,
+        "intersectSpan_mm": 767.81,
+        "worldPoint": [
+          274,
+          2400.2,
+          350.5
+        ]
+      }
+    ]
+  },
+  "audit2_supportNonPenetrating": {
+    "contactTolMm": 1.5,
+    "supportMode": "single_component",
+    "validRootCount": 42,
+    "validRootsSample": [
+      {
+        "index": 165,
+        "id": "pad-L01",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 168,
+        "id": "pad-L02",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 171,
+        "id": "pad-L03",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 174,
+        "id": "pad-L04",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 177,
+        "id": "pad-L05",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 180,
+        "id": "pad-L06",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 183,
+        "id": "pad-L07",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 186,
+        "id": "pad-L08",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 189,
+        "id": "pad-L09",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 192,
+        "id": "pad-L10",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 195,
+        "id": "pad-L11",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 198,
+        "id": "pad-L12",
+        "type": "ground_y",
+        "gapMm": 0
+      }
+    ],
+    "usedFallbackLargest": false,
+    "mainPartCount": 904,
+    "connectedToMainCount": 904,
+    "connectivityRatio": 1,
+    "mainComponentCount": 1,
+    "contactEdges": 1858,
+    "skippedPenetratingEdges": 16,
+    "floatingCount": 0,
+    "floatingParts": [],
+    "externalManipulandumCount": 0,
+    "externalFloatingCount": 0,
+    "externalFloating": []
+  },
+  "audit2b_supportRaw": {
+    "contactTolMm": 1.5,
+    "supportMode": "single_component",
+    "validRootCount": 42,
+    "validRootsSample": [
+      {
+        "index": 165,
+        "id": "pad-L01",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 168,
+        "id": "pad-L02",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 171,
+        "id": "pad-L03",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 174,
+        "id": "pad-L04",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 177,
+        "id": "pad-L05",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 180,
+        "id": "pad-L06",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 183,
+        "id": "pad-L07",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 186,
+        "id": "pad-L08",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 189,
+        "id": "pad-L09",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 192,
+        "id": "pad-L10",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 195,
+        "id": "pad-L11",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 198,
+        "id": "pad-L12",
+        "type": "ground_y",
+        "gapMm": 0
+      }
+    ],
+    "usedFallbackLargest": false,
+    "mainPartCount": 904,
+    "connectedToMainCount": 904,
+    "connectivityRatio": 1,
+    "mainComponentCount": 1,
+    "contactEdges": 1874,
+    "skippedPenetratingEdges": 0,
+    "floatingCount": 0,
+    "floatingParts": [],
+    "externalManipulandumCount": 0,
+    "externalFloatingCount": 0,
+    "externalFloating": []
+  },
+  "audit3_motionSweep": [
+    {
+      "pose": "motion_mid",
+      "totalPenetratingPairs": 16,
+      "bySeverity": {
+        "severe": 0,
+        "moderate": 16,
+        "minor": 0
+      },
+      "maxPenetrationDepth_mm": 0.5,
+      "newDynamicCollisionsCount": 0,
+      "newDynamicCollisionsTop10": [],
+      "floatingCount": 0,
+      "floatingDeltaVsStatic": 0
+    },
+    {
+      "pose": "motion_extreme",
+      "totalPenetratingPairs": 16,
+      "bySeverity": {
+        "severe": 0,
+        "moderate": 16,
+        "minor": 0
+      },
+      "maxPenetrationDepth_mm": 0.5,
+      "newDynamicCollisionsCount": 0,
+      "newDynamicCollisionsTop10": [],
+      "floatingCount": 0,
+      "floatingDeltaVsStatic": 0
+    }
+  ],
+  "audit4_explodedView": {
+    "perStepSummary": [
+      {
+        "t": 0.1,
+        "totalCollisions": 16,
+        "nonNestedCollisions": 2,
+        "nestedStillColliding": 14,
+        "maxDepth_mm": 0.5
+      },
+      {
+        "t": 0.35,
+        "totalCollisions": 14,
+        "nonNestedCollisions": 2,
+        "nestedStillColliding": 12,
+        "maxDepth_mm": 0.434
+      },
+      {
+        "t": 0.65,
+        "totalCollisions": 14,
+        "nonNestedCollisions": 2,
+        "nestedStillColliding": 12,
+        "maxDepth_mm": 0.434
+      },
+      {
+        "t": 1,
+        "totalCollisions": 0,
+        "nonNestedCollisions": 0,
+        "nestedStillColliding": 0,
+        "maxDepth_mm": 0
+      }
+    ],
+    "roundtripZeroDrift_mm": 0,
+    "finalState_t1": {
+      "totalCollisions": 0,
+      "nonNestedCollisions": 0,
+      "nestedStillColliding": 0,
+      "crowdedUnderMinSepCount": 0,
+      "minFinalSepMm": 3,
+      "topFinalCollisions": [],
+      "topCrowdedPairs": []
+    },
+    "midSweep_nonNestedCollisionsCount": 2,
+    "topMidNonNestedCollisions": [
+      {
+        "t": 0.1,
+        "partA": "gun-cylinder-R",
+        "partB": "gun-fluid-R",
+        "subA": "main_gun_recoil",
+        "subB": "main_gun_recoil",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.2,
+        "pierceTriPairs": 31,
+        "worldPoint": [
+          -274,
+          2400.2,
+          350.5
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "gun-cylinder-L",
+        "partB": "gun-fluid-L",
+        "subA": "main_gun_recoil",
+        "subB": "main_gun_recoil",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.2,
+        "pierceTriPairs": 31,
+        "worldPoint": [
+          274,
+          2400.2,
+          350.5
+        ]
+      }
+    ],
+    "midSweep_nestedCollisionsCount": 14,
+    "topMidNestedCollisions": [
+      {
+        "t": 0.1,
+        "partA": "hatch-ring-R",
+        "partB": "hatch-R",
+        "subA": "armor_turret_shell",
+        "subB": "armor_turret_shell",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": true,
+        "penetrationDepth_mm": 0.5,
+        "pierceTriPairs": 14,
+        "worldPoint": [
+          -836,
+          2973.08,
+          -603
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "hatch-ring-L",
+        "partB": "hatch-L",
+        "subA": "armor_turret_shell",
+        "subB": "armor_turret_shell",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": true,
+        "penetrationDepth_mm": 0.5,
+        "pierceTriPairs": 14,
+        "worldPoint": [
+          836,
+          2973.08,
+          -603
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "gun-jacket-3L",
+        "partB": "gun-band-3L",
+        "subA": "main_gun_recoil",
+        "subB": "main_gun_recoil",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": true,
+        "penetrationDepth_mm": 0.434,
+        "pierceTriPairs": 22,
+        "worldPoint": [
+          -194.5,
+          2242.42,
+          3788.5
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "gun-jacket-0L",
+        "partB": "gun-band-0L",
+        "subA": "main_gun_recoil",
+        "subB": "main_gun_recoil",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": true,
+        "penetrationDepth_mm": 0.421,
+        "pierceTriPairs": 28,
+        "worldPoint": [
+          144.5,
+          2242.42,
+          1640.5
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "gun-jacket-0R",
+        "partB": "gun-band-0R",
+        "subA": "main_gun_recoil",
+        "subB": "main_gun_recoil",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": true,
+        "penetrationDepth_mm": 0.421,
+        "pierceTriPairs": 28,
+        "worldPoint": [
+          144.5,
+          2237.58,
+          1640.5
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "gun-jacket-1L",
+        "partB": "gun-band-1L",
+        "subA": "main_gun_recoil",
+        "subB": "main_gun_recoil",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": true,
+        "penetrationDepth_mm": 0.421,
+        "pierceTriPairs": 26,
+        "worldPoint": [
+          142.5,
+          2242.42,
+          2268.5
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "gun-jacket-1R",
+        "partB": "gun-band-1R",
+        "subA": "main_gun_recoil",
+        "subB": "main_gun_recoil",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": true,
+        "penetrationDepth_mm": 0.421,
+        "pierceTriPairs": 26,
+        "worldPoint": [
+          142.5,
+          2237.58,
+          2268.5
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "gun-jacket-2L",
+        "partB": "gun-band-2L",
+        "subA": "main_gun_recoil",
+        "subB": "main_gun_recoil",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": true,
+        "penetrationDepth_mm": 0.421,
+        "pierceTriPairs": 26,
+        "worldPoint": [
+          142.5,
+          2242.42,
+          3028.5
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "gun-jacket-2R",
+        "partB": "gun-band-2R",
+        "subA": "main_gun_recoil",
+        "subB": "main_gun_recoil",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": true,
+        "penetrationDepth_mm": 0.421,
+        "pierceTriPairs": 26,
+        "worldPoint": [
+          142.5,
+          2237.58,
+          3028.5
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "gun-jacket-4L",
+        "partB": "gun-band-4L",
+        "subA": "main_gun_recoil",
+        "subB": "main_gun_recoil",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": true,
+        "penetrationDepth_mm": 0.421,
+        "pierceTriPairs": 26,
+        "worldPoint": [
+          134.5,
+          2242.42,
+          4428.5
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "gun-jacket-4R",
+        "partB": "gun-band-4R",
+        "subA": "main_gun_recoil",
+        "subB": "main_gun_recoil",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": true,
+        "penetrationDepth_mm": 0.421,
+        "pierceTriPairs": 26,
+        "worldPoint": [
+          134.5,
+          2237.58,
+          4428.5
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "gun-jacket-5L",
+        "partB": "gun-band-5L",
+        "subA": "main_gun_recoil",
+        "subB": "main_gun_recoil",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": true,
+        "penetrationDepth_mm": 0.421,
+        "pierceTriPairs": 26,
+        "worldPoint": [
+          130.5,
+          2242.42,
+          5238.5
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "gun-jacket-5R",
+        "partB": "gun-band-5R",
+        "subA": "main_gun_recoil",
+        "subB": "main_gun_recoil",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": true,
+        "penetrationDepth_mm": 0.421,
+        "pierceTriPairs": 26,
+        "worldPoint": [
+          130.5,
+          2237.58,
+          5238.5
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "gun-jacket-3R",
+        "partB": "gun-band-3R",
+        "subA": "main_gun_recoil",
+        "subB": "main_gun_recoil",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": true,
+        "penetrationDepth_mm": 0.403,
+        "pierceTriPairs": 22,
+        "worldPoint": [
+          194.5,
+          2237.58,
+          3788.5
+        ]
+      }
+    ],
+    "standaloneAudits": [
+      {
+        "scope": "hull_tub",
+        "partCount": 54,
+        "finalCollisions": 0,
+        "maxDepth_mm": 0,
+        "topCollisions": []
+      },
+      {
+        "scope": "torsion_suspension",
+        "partCount": 110,
+        "finalCollisions": 0,
+        "maxDepth_mm": 0,
+        "topCollisions": []
+      },
+      {
+        "scope": "tracks_drives",
+        "partCount": 324,
+        "finalCollisions": 0,
+        "maxDepth_mm": 0,
+        "topCollisions": []
+      }
+    ]
+  }
+}

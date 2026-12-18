@@ -1,0 +1,486 @@
+{
+  "verifierVersion": "mech-verifier/v3.0",
+  "target": "auto",
+  "profileId": "appliance-thermal",
+  "projectDir": "/root/autodl-tmp/cryo-pro-720-cad-codex",
+  "name": "cryo-pro-720-cad (appliance-thermal)",
+  "timestamp": "2026-12-18T02:30:20.347Z",
+  "runtimeSec": 2.73,
+  "peakRssMB": 365.3,
+  "profileThresholds": {
+    "unit": "mm",
+    "unitToMm": 1,
+    "insetMm": 0.15,
+    "contactToleranceMm": 0.7,
+    "terminalGapMm": 2,
+    "groundToleranceMm": 1,
+    "supportMode": "single_component"
+  },
+  "bomStats": {
+    "totalInstances": 405,
+    "uniquePartNumbers": 239,
+    "hasExplicitPartNumbers": true,
+    "subassemblyCount": 8,
+    "subassemblyCounts": {
+      "cabinet_shell": 64,
+      "compressor_bay": 70,
+      "evaporators_piping": 61,
+      "french_doors": 80,
+      "freezer_drawer": 38,
+      "interior_shelving": 39,
+      "ice_water_system": 20,
+      "electronics_controls": 33
+    },
+    "microHardwareCount": 74,
+    "microHardwareRatio": 0.1827,
+    "d05_mm": 11.77,
+    "d95_mm": 1083.09,
+    "multiScaleSpan_log10": 1.964,
+    "envelopeMin_mm": [
+      -456,
+      0,
+      -330
+    ],
+    "envelopeMax_mm": [
+      456,
+      1785,
+      430
+    ],
+    "envelopeSize_mm": [
+      912,
+      1785,
+      760
+    ],
+    "groundMinY_mm": 0
+  },
+  "dagAudit": {
+    "uniquePartIds": 405,
+    "duplicateIds": [],
+    "totalBlockedByEdges": 22,
+    "partsWithBlockers": 15,
+    "hasNonTrivialDAG": true,
+    "missingBlockers": [],
+    "acyclic": true,
+    "cycleNodesCount": 0
+  },
+  "geometryHealth": {
+    "partCount": 405,
+    "totalTris": 188934,
+    "totalNaN": 0,
+    "totalDegenerate": 8,
+    "totalInvalidNormals": 24,
+    "uv": {
+      "total": 188934,
+      "missing": 0,
+      "nonFinite": 0,
+      "degenerate": 0
+    },
+    "watertightParts": 401,
+    "watertightRatio": 0.9901,
+    "closedManifoldParts": 376,
+    "closedManifoldRatio": 0.9284,
+    "openShellParts": 4,
+    "topOpenShells": [
+      {
+        "id": "L.Top.pin",
+        "sub": "french_doors",
+        "openBoundaryEdges": 6,
+        "tris": 382
+      },
+      {
+        "id": "L.Bottom.pin",
+        "sub": "french_doors",
+        "openBoundaryEdges": 6,
+        "tris": 382
+      },
+      {
+        "id": "R.Top.pin",
+        "sub": "french_doors",
+        "openBoundaryEdges": 6,
+        "tris": 382
+      },
+      {
+        "id": "R.Bottom.pin",
+        "sub": "french_doors",
+        "openBoundaryEdges": 6,
+        "tris": 382
+      }
+    ],
+    "nonManifoldPartsCount": 25,
+    "topNonManifoldParts": [
+      {
+        "id": "plant.filter",
+        "sub": "compressor_bay",
+        "nonManifoldEdges": 128
+      },
+      {
+        "id": "plant.accumulator",
+        "sub": "compressor_bay",
+        "nonManifoldEdges": 128
+      },
+      {
+        "id": "water.filter",
+        "sub": "ice_water_system",
+        "nonManifoldEdges": 96
+      },
+      {
+        "id": "cond.air.shroud",
+        "sub": "compressor_bay",
+        "nonManifoldEdges": 72
+      },
+      {
+        "id": "frozen.air.shroud",
+        "sub": "evaporators_piping",
+        "nonManifoldEdges": 72
+      },
+      {
+        "id": "L.well",
+        "sub": "french_doors",
+        "nonManifoldEdges": 54
+      },
+      {
+        "id": "R.well",
+        "sub": "french_doors",
+        "nonManifoldEdges": 54
+      },
+      {
+        "id": "L.Top.cover",
+        "sub": "french_doors",
+        "nonManifoldEdges": 16
+      },
+      {
+        "id": "R.Top.cover",
+        "sub": "french_doors",
+        "nonManifoldEdges": 16
+      },
+      {
+        "id": "plant.tray",
+        "sub": "compressor_bay",
+        "nonManifoldEdges": 4
+      },
+      {
+        "id": "L.bin0",
+        "sub": "french_doors",
+        "nonManifoldEdges": 4
+      },
+      {
+        "id": "L.bin1",
+        "sub": "french_doors",
+        "nonManifoldEdges": 4
+      },
+      {
+        "id": "L.bin2",
+        "sub": "french_doors",
+        "nonManifoldEdges": 4
+      },
+      {
+        "id": "R.bin0",
+        "sub": "french_doors",
+        "nonManifoldEdges": 4
+      },
+      {
+        "id": "R.bin1",
+        "sub": "french_doors",
+        "nonManifoldEdges": 4
+      }
+    ],
+    "invertedWindingCount": 0,
+    "invertedWindingParts": [],
+    "coaxialInsertPairsCount": 11
+  },
+  "audit1_staticPenetration": {
+    "broadPhasePairs": 423,
+    "totalPenetratingPairs": 2,
+    "bySeverity": {
+      "severe": 0,
+      "moderate": 2,
+      "minor": 0
+    },
+    "byCategoryPair": {
+      "part x part": 2
+    },
+    "maxPenetrationDepth_mm": 0.219,
+    "topCollisions": [
+      {
+        "partA": "fresh.heater",
+        "partB": "fresh.gutter",
+        "subA": "evaporators_piping",
+        "subB": "evaporators_piping",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 17,
+        "penetrationDepth_mm": 0.219,
+        "intersectSpan_mm": 376.832,
+        "worldPoint": [
+          0.06,
+          811.78,
+          -201.05
+        ]
+      },
+      {
+        "partA": "frozen.heater",
+        "partB": "frozen.gutter",
+        "subA": "evaporators_piping",
+        "subB": "evaporators_piping",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 17,
+        "penetrationDepth_mm": 0.219,
+        "intersectSpan_mm": 376.832,
+        "worldPoint": [
+          0.06,
+          381.78,
+          -201.05
+        ]
+      }
+    ]
+  },
+  "audit2_supportNonPenetrating": {
+    "contactTolMm": 0.7,
+    "supportMode": "single_component",
+    "validRootCount": 6,
+    "validRootsSample": [
+      {
+        "index": 1,
+        "id": "case.shoe.L.B",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 3,
+        "id": "case.shoe.L.F",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 5,
+        "id": "case.wheel.L",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 22,
+        "id": "case.shoe.R.B",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 24,
+        "id": "case.shoe.R.F",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 26,
+        "id": "case.wheel.R",
+        "type": "ground_y",
+        "gapMm": 0
+      }
+    ],
+    "usedFallbackLargest": false,
+    "mainPartCount": 405,
+    "connectedToMainCount": 405,
+    "connectivityRatio": 1,
+    "mainComponentCount": 1,
+    "contactEdges": 906,
+    "skippedPenetratingEdges": 2,
+    "floatingCount": 0,
+    "floatingParts": [],
+    "externalManipulandumCount": 0,
+    "externalFloatingCount": 0,
+    "externalFloating": []
+  },
+  "audit2b_supportRaw": {
+    "contactTolMm": 0.7,
+    "supportMode": "single_component",
+    "validRootCount": 6,
+    "validRootsSample": [
+      {
+        "index": 1,
+        "id": "case.shoe.L.B",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 3,
+        "id": "case.shoe.L.F",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 5,
+        "id": "case.wheel.L",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 22,
+        "id": "case.shoe.R.B",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 24,
+        "id": "case.shoe.R.F",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 26,
+        "id": "case.wheel.R",
+        "type": "ground_y",
+        "gapMm": 0
+      }
+    ],
+    "usedFallbackLargest": false,
+    "mainPartCount": 405,
+    "connectedToMainCount": 405,
+    "connectivityRatio": 1,
+    "mainComponentCount": 1,
+    "contactEdges": 908,
+    "skippedPenetratingEdges": 0,
+    "floatingCount": 0,
+    "floatingParts": [],
+    "externalManipulandumCount": 0,
+    "externalFloatingCount": 0,
+    "externalFloating": []
+  },
+  "audit3_motionSweep": [
+    {
+      "pose": "motion_mid",
+      "totalPenetratingPairs": 2,
+      "bySeverity": {
+        "severe": 0,
+        "moderate": 2,
+        "minor": 0
+      },
+      "maxPenetrationDepth_mm": 0.219,
+      "newDynamicCollisionsCount": 0,
+      "newDynamicCollisionsTop10": [],
+      "floatingCount": 0,
+      "floatingDeltaVsStatic": 0
+    },
+    {
+      "pose": "motion_extreme",
+      "totalPenetratingPairs": 2,
+      "bySeverity": {
+        "severe": 0,
+        "moderate": 2,
+        "minor": 0
+      },
+      "maxPenetrationDepth_mm": 0.219,
+      "newDynamicCollisionsCount": 0,
+      "newDynamicCollisionsTop10": [],
+      "floatingCount": 0,
+      "floatingDeltaVsStatic": 0
+    }
+  ],
+  "audit4_explodedView": {
+    "perStepSummary": [
+      {
+        "t": 0.1,
+        "totalCollisions": 2,
+        "nonNestedCollisions": 2,
+        "nestedStillColliding": 0,
+        "maxDepth_mm": 0.219
+      },
+      {
+        "t": 0.35,
+        "totalCollisions": 2,
+        "nonNestedCollisions": 2,
+        "nestedStillColliding": 0,
+        "maxDepth_mm": 0.219
+      },
+      {
+        "t": 0.65,
+        "totalCollisions": 2,
+        "nonNestedCollisions": 2,
+        "nestedStillColliding": 0,
+        "maxDepth_mm": 0.219
+      },
+      {
+        "t": 1,
+        "totalCollisions": 0,
+        "nonNestedCollisions": 0,
+        "nestedStillColliding": 0,
+        "maxDepth_mm": 0
+      }
+    ],
+    "roundtripZeroDrift_mm": 0,
+    "finalState_t1": {
+      "totalCollisions": 0,
+      "nonNestedCollisions": 0,
+      "nestedStillColliding": 0,
+      "crowdedUnderMinSepCount": 0,
+      "minFinalSepMm": 2,
+      "topFinalCollisions": [],
+      "topCrowdedPairs": []
+    },
+    "midSweep_nonNestedCollisionsCount": 2,
+    "topMidNonNestedCollisions": [
+      {
+        "t": 0.1,
+        "partA": "fresh.heater",
+        "partB": "fresh.gutter",
+        "subA": "evaporators_piping",
+        "subB": "evaporators_piping",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.219,
+        "pierceTriPairs": 17,
+        "worldPoint": [
+          0.06,
+          811.78,
+          -201.05
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "frozen.heater",
+        "partB": "frozen.gutter",
+        "subA": "evaporators_piping",
+        "subB": "evaporators_piping",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.219,
+        "pierceTriPairs": 17,
+        "worldPoint": [
+          0.06,
+          381.78,
+          -201.05
+        ]
+      }
+    ],
+    "midSweep_nestedCollisionsCount": 0,
+    "topMidNestedCollisions": [],
+    "standaloneAudits": [
+      {
+        "scope": "cabinet_shell",
+        "partCount": 64,
+        "finalCollisions": 0,
+        "maxDepth_mm": 0,
+        "topCollisions": []
+      },
+      {
+        "scope": "compressor_bay",
+        "partCount": 70,
+        "finalCollisions": 0,
+        "maxDepth_mm": 0,
+        "topCollisions": []
+      },
+      {
+        "scope": "evaporators_piping",
+        "partCount": 61,
+        "finalCollisions": 0,
+        "maxDepth_mm": 0,
+        "topCollisions": []
+      }
+    ]
+  }
+}

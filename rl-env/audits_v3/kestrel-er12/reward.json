@@ -1,0 +1,16 @@
+{
+  "status": "VALID",
+  "reward": 0.9169,
+  "Q": 91.69,
+  "accepted": true,
+  "training_mask": 1,
+  "failedGates": [],
+  "profileId": "mech-weapon-gear",
+  "mode": "objective_only",
+  "bindings": {
+    "rubric_sha256": "a12cb77eab193ff0bbadd4019cd1c96d9aa62cde503975a2520c8ceaec5b65c7",
+    "artifact_sha256": "47689e6abd5d753a5dbdff04827248bd4d532def62d8fd2cee6f826a9fdc1922",
+    "contact_sheet_sha256": "28f851eaa6c5cd96ae764997c20abd9698a7d1e5a6d9a525be6a9ff979e85808",
+    "judge_model": null
+  }
+}

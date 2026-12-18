@@ -1,0 +1,1293 @@
+{
+  "verifierVersion": "mech-verifier/v3.0",
+  "target": "auto",
+  "profileId": "aircraft-rotorcraft",
+  "projectDir": "/root/autodl-tmp/aero-h400-cad-codex",
+  "name": "aero-h400-cad (aircraft-rotorcraft)",
+  "timestamp": "2026-12-18T02:21:10.512Z",
+  "runtimeSec": 19.24,
+  "peakRssMB": 892.8,
+  "profileThresholds": {
+    "unit": "mm",
+    "unitToMm": 1,
+    "insetMm": 0.4,
+    "contactToleranceMm": 1.8,
+    "terminalGapMm": 4,
+    "groundToleranceMm": 2,
+    "supportMode": "single_component"
+  },
+  "bomStats": {
+    "totalInstances": 693,
+    "uniquePartNumbers": 354,
+    "hasExplicitPartNumbers": true,
+    "subassemblyCount": 9,
+    "subassemblyCounts": {
+      "main_rotor_hub": 77,
+      "swashplate_controls": 88,
+      "main_gearbox": 75,
+      "turboshaft_engine": 74,
+      "tail_drive_rotor": 59,
+      "landing_skids_fuel": 50,
+      "airframe_keel": 61,
+      "fuselage_cowlings": 146,
+      "cockpit_interior": 63
+    },
+    "microHardwareCount": 131,
+    "microHardwareRatio": 0.189,
+    "d05_mm": 23.22,
+    "d95_mm": 2252.93,
+    "multiScaleSpan_log10": 1.987,
+    "envelopeMin_mm": [
+      -5400,
+      0,
+      -7822
+    ],
+    "envelopeMax_mm": [
+      5400,
+      3180,
+      5400
+    ],
+    "envelopeSize_mm": [
+      10800,
+      3180,
+      13222
+    ],
+    "groundMinY_mm": 0
+  },
+  "dagAudit": {
+    "uniquePartIds": 693,
+    "duplicateIds": [],
+    "totalBlockedByEdges": 50,
+    "partsWithBlockers": 27,
+    "hasNonTrivialDAG": true,
+    "missingBlockers": [],
+    "acyclic": true,
+    "cycleNodesCount": 0
+  },
+  "geometryHealth": {
+    "partCount": 693,
+    "totalTris": 669368,
+    "totalNaN": 0,
+    "totalDegenerate": 120,
+    "totalInvalidNormals": 360,
+    "uv": {
+      "total": 669368,
+      "missing": 0,
+      "nonFinite": 0,
+      "degenerate": 0
+    },
+    "watertightParts": 691,
+    "watertightRatio": 0.9971,
+    "closedManifoldParts": 649,
+    "closedManifoldRatio": 0.9365,
+    "openShellParts": 2,
+    "topOpenShells": [
+      {
+        "id": "keel--1",
+        "sub": "airframe_keel",
+        "openBoundaryEdges": 180,
+        "tris": 2028
+      },
+      {
+        "id": "keel-1",
+        "sub": "airframe_keel",
+        "openBoundaryEdges": 180,
+        "tris": 2028
+      }
+    ],
+    "nonManifoldPartsCount": 42,
+    "topNonManifoldParts": [
+      {
+        "id": "stabilator-right--1",
+        "sub": "fuselage_cowlings",
+        "nonManifoldEdges": 158
+      },
+      {
+        "id": "stabilator-right-1",
+        "sub": "fuselage_cowlings",
+        "nonManifoldEdges": 158
+      },
+      {
+        "id": "stabilator-left--1",
+        "sub": "fuselage_cowlings",
+        "nonManifoldEdges": 158
+      },
+      {
+        "id": "stabilator-left-1",
+        "sub": "fuselage_cowlings",
+        "nonManifoldEdges": 158
+      },
+      {
+        "id": "mgb-midcase",
+        "sub": "main_gearbox",
+        "nonManifoldEdges": 112
+      },
+      {
+        "id": "bulkhead-0",
+        "sub": "airframe_keel",
+        "nonManifoldEdges": 88
+      },
+      {
+        "id": "bulkhead-1",
+        "sub": "airframe_keel",
+        "nonManifoldEdges": 88
+      },
+      {
+        "id": "bulkhead-2",
+        "sub": "airframe_keel",
+        "nonManifoldEdges": 88
+      },
+      {
+        "id": "bulkhead-3",
+        "sub": "airframe_keel",
+        "nonManifoldEdges": 88
+      },
+      {
+        "id": "bulkhead-4",
+        "sub": "airframe_keel",
+        "nonManifoldEdges": 88
+      },
+      {
+        "id": "bulkhead-5",
+        "sub": "airframe_keel",
+        "nonManifoldEdges": 88
+      },
+      {
+        "id": "bulkhead-6",
+        "sub": "airframe_keel",
+        "nonManifoldEdges": 88
+      },
+      {
+        "id": "bulkhead-7",
+        "sub": "airframe_keel",
+        "nonManifoldEdges": 88
+      },
+      {
+        "id": "engine-case-0--1",
+        "sub": "turboshaft_engine",
+        "nonManifoldEdges": 80
+      },
+      {
+        "id": "engine-case-0-1",
+        "sub": "turboshaft_engine",
+        "nonManifoldEdges": 80
+      }
+    ],
+    "invertedWindingCount": 1,
+    "invertedWindingParts": [
+      "bus-harness"
+    ],
+    "coaxialInsertPairsCount": 22
+  },
+  "audit1_staticPenetration": {
+    "broadPhasePairs": 1285,
+    "totalPenetratingPairs": 29,
+    "bySeverity": {
+      "severe": 0,
+      "moderate": 18,
+      "minor": 11
+    },
+    "byCategoryPair": {
+      "part x part": 29
+    },
+    "maxPenetrationDepth_mm": 0.716,
+    "topCollisions": [
+      {
+        "partA": "passenger-cushion-right",
+        "partB": "passenger-backrest-right",
+        "subA": "cockpit_interior",
+        "subB": "cockpit_interior",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 26,
+        "penetrationDepth_mm": 0.716,
+        "intersectSpan_mm": 334.666,
+        "worldPoint": [
+          -256,
+          824.82,
+          -20.82
+        ]
+      },
+      {
+        "partA": "pilot-cushion-right",
+        "partB": "pilot-backrest-right",
+        "subA": "cockpit_interior",
+        "subB": "cockpit_interior",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 26,
+        "penetrationDepth_mm": 0.716,
+        "intersectSpan_mm": 334.666,
+        "worldPoint": [
+          -256,
+          824.82,
+          906.18
+        ]
+      },
+      {
+        "partA": "passenger-cushion-left",
+        "partB": "passenger-backrest-left",
+        "subA": "cockpit_interior",
+        "subB": "cockpit_interior",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 26,
+        "penetrationDepth_mm": 0.716,
+        "intersectSpan_mm": 334.666,
+        "worldPoint": [
+          586,
+          824.82,
+          -20.82
+        ]
+      },
+      {
+        "partA": "pilot-cushion-left",
+        "partB": "pilot-backrest-left",
+        "subA": "cockpit_interior",
+        "subB": "cockpit_interior",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 26,
+        "penetrationDepth_mm": 0.716,
+        "intersectSpan_mm": 334.666,
+        "worldPoint": [
+          586,
+          824.82,
+          906.18
+        ]
+      },
+      {
+        "partA": "boom-ring-4",
+        "partB": "boom-side--1",
+        "subA": "airframe_keel",
+        "subB": "airframe_keel",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 5,
+        "penetrationDepth_mm": 0.556,
+        "intersectSpan_mm": 1.111,
+        "worldPoint": [
+          -206.82,
+          1391.5,
+          -4237.2
+        ]
+      },
+      {
+        "partA": "passenger-cradle-right",
+        "partB": "passenger-backrest-right",
+        "subA": "cockpit_interior",
+        "subB": "cockpit_interior",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 32,
+        "penetrationDepth_mm": 0.5,
+        "intersectSpan_mm": 326.922,
+        "worldPoint": [
+          -260,
+          729.5,
+          -46.5
+        ]
+      },
+      {
+        "partA": "pilot-cradle-right",
+        "partB": "pilot-backrest-right",
+        "subA": "cockpit_interior",
+        "subB": "cockpit_interior",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 32,
+        "penetrationDepth_mm": 0.5,
+        "intersectSpan_mm": 326.922,
+        "worldPoint": [
+          -260,
+          729.5,
+          880.5
+        ]
+      },
+      {
+        "partA": "passenger-cradle-left",
+        "partB": "passenger-backrest-left",
+        "subA": "cockpit_interior",
+        "subB": "cockpit_interior",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 32,
+        "penetrationDepth_mm": 0.5,
+        "intersectSpan_mm": 326.922,
+        "worldPoint": [
+          582,
+          729.5,
+          -46.5
+        ]
+      },
+      {
+        "partA": "pilot-cradle-left",
+        "partB": "pilot-backrest-left",
+        "subA": "cockpit_interior",
+        "subB": "cockpit_interior",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 32,
+        "penetrationDepth_mm": 0.5,
+        "intersectSpan_mm": 326.922,
+        "worldPoint": [
+          582,
+          729.5,
+          880.5
+        ]
+      },
+      {
+        "partA": "boom-ring-4",
+        "partB": "boom-side-1",
+        "subA": "airframe_keel",
+        "subB": "airframe_keel",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 5,
+        "penetrationDepth_mm": 0.458,
+        "intersectSpan_mm": 0.915,
+        "worldPoint": [
+          206.82,
+          1391.5,
+          -4237.2
+        ]
+      },
+      {
+        "partA": "pilot-door-right",
+        "partB": "latch-right",
+        "subA": "fuselage_cowlings",
+        "subB": "fuselage_cowlings",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 19,
+        "penetrationDepth_mm": 0.433,
+        "intersectSpan_mm": 49.601,
+        "worldPoint": [
+          -948.31,
+          992,
+          1247.5
+        ]
+      },
+      {
+        "partA": "pilot-door-left",
+        "partB": "latch-left",
+        "subA": "fuselage_cowlings",
+        "subB": "fuselage_cowlings",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 20,
+        "penetrationDepth_mm": 0.433,
+        "intersectSpan_mm": 49.602,
+        "worldPoint": [
+          948.31,
+          992,
+          1247.5
+        ]
+      },
+      {
+        "partA": "sill--1",
+        "partB": "door-post-right",
+        "subA": "airframe_keel",
+        "subB": "fuselage_cowlings",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 12,
+        "penetrationDepth_mm": 0.2,
+        "intersectSpan_mm": 19.126,
+        "worldPoint": [
+          -849,
+          1008,
+          1140
+        ]
+      },
+      {
+        "partA": "sill-1",
+        "partB": "door-post-left",
+        "subA": "airframe_keel",
+        "subB": "fuselage_cowlings",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 14,
+        "penetrationDepth_mm": 0.2,
+        "intersectSpan_mm": 19.126,
+        "worldPoint": [
+          849,
+          1008,
+          1140
+        ]
+      },
+      {
+        "partA": "boom-ring-0",
+        "partB": "boom-side--1",
+        "subA": "airframe_keel",
+        "subB": "airframe_keel",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 18,
+        "penetrationDepth_mm": 0.182,
+        "intersectSpan_mm": 7.021,
+        "worldPoint": [
+          -368,
+          1276,
+          -2377
+        ]
+      },
+      {
+        "partA": "boom-ring-0",
+        "partB": "boom-side-1",
+        "subA": "airframe_keel",
+        "subB": "airframe_keel",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 16,
+        "penetrationDepth_mm": 0.182,
+        "intersectSpan_mm": 7.029,
+        "worldPoint": [
+          368,
+          1276,
+          -2377
+        ]
+      },
+      {
+        "partA": "sliding-door-right",
+        "partB": "slider-lock-right",
+        "subA": "fuselage_cowlings",
+        "subB": "fuselage_cowlings",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 14,
+        "penetrationDepth_mm": 0.161,
+        "intersectSpan_mm": 131.671,
+        "worldPoint": [
+          -943.46,
+          927.5,
+          907.5
+        ]
+      },
+      {
+        "partA": "sliding-door-left",
+        "partB": "slider-lock-left",
+        "subA": "fuselage_cowlings",
+        "subB": "fuselage_cowlings",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 14,
+        "penetrationDepth_mm": 0.161,
+        "intersectSpan_mm": 131.671,
+        "worldPoint": [
+          943.46,
+          927.5,
+          1038.5
+        ]
+      },
+      {
+        "partA": "boom-ring-1",
+        "partB": "boom-side--1",
+        "subA": "airframe_keel",
+        "subB": "airframe_keel",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 10,
+        "penetrationDepth_mm": 0.137,
+        "intersectSpan_mm": 5.013,
+        "worldPoint": [
+          -344.9,
+          1299.1,
+          -2845.8
+        ]
+      },
+      {
+        "partA": "boom-ring-1",
+        "partB": "boom-side-1",
+        "subA": "airframe_keel",
+        "subB": "airframe_keel",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 10,
+        "penetrationDepth_mm": 0.137,
+        "intersectSpan_mm": 5.046,
+        "worldPoint": [
+          344.9,
+          1299.1,
+          -2845.8
+        ]
+      },
+      {
+        "partA": "damper-mount--1-0",
+        "partB": "cross-tube-0",
+        "subA": "landing_skids_fuel",
+        "subB": "landing_skids_fuel",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 20,
+        "penetrationDepth_mm": 0.117,
+        "intersectSpan_mm": 133.335,
+        "worldPoint": [
+          -397.02,
+          380.12,
+          -1160
+        ]
+      },
+      {
+        "partA": "damper-mount-1-0",
+        "partB": "cross-tube-0",
+        "subA": "landing_skids_fuel",
+        "subB": "landing_skids_fuel",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 20,
+        "penetrationDepth_mm": 0.117,
+        "intersectSpan_mm": 133.335,
+        "worldPoint": [
+          397.02,
+          380.12,
+          -1160
+        ]
+      },
+      {
+        "partA": "damper-mount--1-1",
+        "partB": "cross-tube-1",
+        "subA": "landing_skids_fuel",
+        "subB": "landing_skids_fuel",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 20,
+        "penetrationDepth_mm": 0.117,
+        "intersectSpan_mm": 133.335,
+        "worldPoint": [
+          -397.02,
+          380.12,
+          1150
+        ]
+      },
+      {
+        "partA": "damper-mount-1-1",
+        "partB": "cross-tube-1",
+        "subA": "landing_skids_fuel",
+        "subB": "landing_skids_fuel",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 20,
+        "penetrationDepth_mm": 0.117,
+        "intersectSpan_mm": 133.335,
+        "worldPoint": [
+          397.02,
+          380.12,
+          1150
+        ]
+      },
+      {
+        "partA": "boom-ring-2",
+        "partB": "boom-side--1",
+        "subA": "airframe_keel",
+        "subB": "airframe_keel",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 10,
+        "penetrationDepth_mm": 0.091,
+        "intersectSpan_mm": 3.701,
+        "worldPoint": [
+          -321.8,
+          1322.2,
+          -3314.6
+        ]
+      }
+    ]
+  },
+  "audit2_supportNonPenetrating": {
+    "contactTolMm": 1.8,
+    "supportMode": "single_component",
+    "validRootCount": 8,
+    "validRootsSample": [
+      {
+        "index": 374,
+        "id": "wear-shoe--1-0",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 375,
+        "id": "wear-shoe--1-1",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 376,
+        "id": "wear-shoe--1-2",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 377,
+        "id": "wear-shoe--1-3",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 390,
+        "id": "wear-shoe-1-0",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 391,
+        "id": "wear-shoe-1-1",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 392,
+        "id": "wear-shoe-1-2",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 393,
+        "id": "wear-shoe-1-3",
+        "type": "ground_y",
+        "gapMm": 0
+      }
+    ],
+    "usedFallbackLargest": false,
+    "mainPartCount": 693,
+    "connectedToMainCount": 689,
+    "connectivityRatio": 0.9942,
+    "mainComponentCount": 5,
+    "contactEdges": 2007,
+    "skippedPenetratingEdges": 29,
+    "floatingCount": 4,
+    "floatingParts": [
+      {
+        "partId": "slider-lock-right",
+        "subassemblyId": "fuselage_cowlings",
+        "category": "part",
+        "componentSize": 1,
+        "localContactDegree": 0,
+        "nearestMainPartId": "sliding-door-right",
+        "nearestGap_mm": 0.013
+      },
+      {
+        "partId": "slider-lock-left",
+        "subassemblyId": "fuselage_cowlings",
+        "category": "part",
+        "componentSize": 1,
+        "localContactDegree": 0,
+        "nearestMainPartId": "sliding-door-left",
+        "nearestGap_mm": 0.009
+      },
+      {
+        "partId": "latch-right",
+        "subassemblyId": "fuselage_cowlings",
+        "category": "part",
+        "componentSize": 1,
+        "localContactDegree": 0,
+        "nearestMainPartId": "pilot-door-right",
+        "nearestGap_mm": 0.003
+      },
+      {
+        "partId": "latch-left",
+        "subassemblyId": "fuselage_cowlings",
+        "category": "part",
+        "componentSize": 1,
+        "localContactDegree": 0,
+        "nearestMainPartId": "pilot-door-left",
+        "nearestGap_mm": 0.001
+      }
+    ],
+    "externalManipulandumCount": 0,
+    "externalFloatingCount": 0,
+    "externalFloating": []
+  },
+  "audit2b_supportRaw": {
+    "contactTolMm": 1.8,
+    "supportMode": "single_component",
+    "validRootCount": 8,
+    "validRootsSample": [
+      {
+        "index": 374,
+        "id": "wear-shoe--1-0",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 375,
+        "id": "wear-shoe--1-1",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 376,
+        "id": "wear-shoe--1-2",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 377,
+        "id": "wear-shoe--1-3",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 390,
+        "id": "wear-shoe-1-0",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 391,
+        "id": "wear-shoe-1-1",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 392,
+        "id": "wear-shoe-1-2",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 393,
+        "id": "wear-shoe-1-3",
+        "type": "ground_y",
+        "gapMm": 0
+      }
+    ],
+    "usedFallbackLargest": false,
+    "mainPartCount": 693,
+    "connectedToMainCount": 693,
+    "connectivityRatio": 1,
+    "mainComponentCount": 1,
+    "contactEdges": 2036,
+    "skippedPenetratingEdges": 0,
+    "floatingCount": 0,
+    "floatingParts": [],
+    "externalManipulandumCount": 0,
+    "externalFloatingCount": 0,
+    "externalFloating": []
+  },
+  "audit3_motionSweep": [
+    {
+      "pose": "motion_mid",
+      "totalPenetratingPairs": 29,
+      "bySeverity": {
+        "severe": 0,
+        "moderate": 18,
+        "minor": 11
+      },
+      "maxPenetrationDepth_mm": 0.716,
+      "newDynamicCollisionsCount": 0,
+      "newDynamicCollisionsTop10": [],
+      "floatingCount": 0,
+      "floatingDeltaVsStatic": 0
+    },
+    {
+      "pose": "motion_extreme",
+      "totalPenetratingPairs": 29,
+      "bySeverity": {
+        "severe": 0,
+        "moderate": 18,
+        "minor": 11
+      },
+      "maxPenetrationDepth_mm": 0.716,
+      "newDynamicCollisionsCount": 0,
+      "newDynamicCollisionsTop10": [],
+      "floatingCount": 0,
+      "floatingDeltaVsStatic": 0
+    }
+  ],
+  "audit4_explodedView": {
+    "perStepSummary": [
+      {
+        "t": 0.1,
+        "totalCollisions": 24,
+        "nonNestedCollisions": 22,
+        "nestedStillColliding": 2,
+        "maxDepth_mm": 0.716
+      },
+      {
+        "t": 0.35,
+        "totalCollisions": 24,
+        "nonNestedCollisions": 22,
+        "nestedStillColliding": 2,
+        "maxDepth_mm": 0.716
+      },
+      {
+        "t": 0.65,
+        "totalCollisions": 0,
+        "nonNestedCollisions": 0,
+        "nestedStillColliding": 0,
+        "maxDepth_mm": 0
+      },
+      {
+        "t": 1,
+        "totalCollisions": 0,
+        "nonNestedCollisions": 0,
+        "nestedStillColliding": 0,
+        "maxDepth_mm": 0
+      }
+    ],
+    "roundtripZeroDrift_mm": 0,
+    "finalState_t1": {
+      "totalCollisions": 0,
+      "nonNestedCollisions": 0,
+      "nestedStillColliding": 0,
+      "crowdedUnderMinSepCount": 0,
+      "minFinalSepMm": 4,
+      "topFinalCollisions": [],
+      "topCrowdedPairs": []
+    },
+    "midSweep_nonNestedCollisionsCount": 22,
+    "topMidNonNestedCollisions": [
+      {
+        "t": 0.1,
+        "partA": "passenger-cushion-right",
+        "partB": "passenger-backrest-right",
+        "subA": "cockpit_interior",
+        "subB": "cockpit_interior",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.716,
+        "pierceTriPairs": 26,
+        "worldPoint": [
+          -256,
+          824.82,
+          -20.82
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "pilot-cushion-right",
+        "partB": "pilot-backrest-right",
+        "subA": "cockpit_interior",
+        "subB": "cockpit_interior",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.716,
+        "pierceTriPairs": 26,
+        "worldPoint": [
+          -256,
+          824.82,
+          906.18
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "passenger-cushion-left",
+        "partB": "passenger-backrest-left",
+        "subA": "cockpit_interior",
+        "subB": "cockpit_interior",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.716,
+        "pierceTriPairs": 26,
+        "worldPoint": [
+          586,
+          824.82,
+          -20.82
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "pilot-cushion-left",
+        "partB": "pilot-backrest-left",
+        "subA": "cockpit_interior",
+        "subB": "cockpit_interior",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.716,
+        "pierceTriPairs": 26,
+        "worldPoint": [
+          586,
+          824.82,
+          906.18
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "boom-ring-4",
+        "partB": "boom-side--1",
+        "subA": "airframe_keel",
+        "subB": "airframe_keel",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.556,
+        "pierceTriPairs": 5,
+        "worldPoint": [
+          -206.82,
+          1391.5,
+          -4237.2
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "passenger-cradle-right",
+        "partB": "passenger-backrest-right",
+        "subA": "cockpit_interior",
+        "subB": "cockpit_interior",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.5,
+        "pierceTriPairs": 32,
+        "worldPoint": [
+          -260,
+          729.5,
+          -46.5
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "pilot-cradle-right",
+        "partB": "pilot-backrest-right",
+        "subA": "cockpit_interior",
+        "subB": "cockpit_interior",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.5,
+        "pierceTriPairs": 32,
+        "worldPoint": [
+          -260,
+          729.5,
+          880.5
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "passenger-cradle-left",
+        "partB": "passenger-backrest-left",
+        "subA": "cockpit_interior",
+        "subB": "cockpit_interior",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.5,
+        "pierceTriPairs": 32,
+        "worldPoint": [
+          582,
+          729.5,
+          -46.5
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "pilot-cradle-left",
+        "partB": "pilot-backrest-left",
+        "subA": "cockpit_interior",
+        "subB": "cockpit_interior",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.5,
+        "pierceTriPairs": 32,
+        "worldPoint": [
+          582,
+          729.5,
+          880.5
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "boom-ring-4",
+        "partB": "boom-side-1",
+        "subA": "airframe_keel",
+        "subB": "airframe_keel",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.458,
+        "pierceTriPairs": 5,
+        "worldPoint": [
+          206.82,
+          1391.5,
+          -4237.2
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "boom-ring-0",
+        "partB": "boom-side--1",
+        "subA": "airframe_keel",
+        "subB": "airframe_keel",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.182,
+        "pierceTriPairs": 18,
+        "worldPoint": [
+          -368,
+          1276,
+          -2377
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "boom-ring-0",
+        "partB": "boom-side-1",
+        "subA": "airframe_keel",
+        "subB": "airframe_keel",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.182,
+        "pierceTriPairs": 16,
+        "worldPoint": [
+          368,
+          1276,
+          -2377
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "sliding-door-right",
+        "partB": "slider-lock-right",
+        "subA": "fuselage_cowlings",
+        "subB": "fuselage_cowlings",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.161,
+        "pierceTriPairs": 14,
+        "worldPoint": [
+          -3379.31,
+          927.5,
+          1038.5
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "sliding-door-left",
+        "partB": "slider-lock-left",
+        "subA": "fuselage_cowlings",
+        "subB": "fuselage_cowlings",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.161,
+        "pierceTriPairs": 14,
+        "worldPoint": [
+          3379.31,
+          927.5,
+          1038.5
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "boom-ring-1",
+        "partB": "boom-side--1",
+        "subA": "airframe_keel",
+        "subB": "airframe_keel",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.137,
+        "pierceTriPairs": 10,
+        "worldPoint": [
+          -344.9,
+          1299.1,
+          -2845.8
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "boom-ring-1",
+        "partB": "boom-side-1",
+        "subA": "airframe_keel",
+        "subB": "airframe_keel",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.137,
+        "pierceTriPairs": 10,
+        "worldPoint": [
+          344.9,
+          1299.1,
+          -2845.8
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "damper-mount--1-0",
+        "partB": "cross-tube-0",
+        "subA": "landing_skids_fuel",
+        "subB": "landing_skids_fuel",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.117,
+        "pierceTriPairs": 20,
+        "worldPoint": [
+          -397.02,
+          380.12,
+          -1160
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "damper-mount-1-0",
+        "partB": "cross-tube-0",
+        "subA": "landing_skids_fuel",
+        "subB": "landing_skids_fuel",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.117,
+        "pierceTriPairs": 20,
+        "worldPoint": [
+          397.02,
+          380.12,
+          -1160
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "damper-mount--1-1",
+        "partB": "cross-tube-1",
+        "subA": "landing_skids_fuel",
+        "subB": "landing_skids_fuel",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.117,
+        "pierceTriPairs": 20,
+        "worldPoint": [
+          -397.02,
+          380.12,
+          1150
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "damper-mount-1-1",
+        "partB": "cross-tube-1",
+        "subA": "landing_skids_fuel",
+        "subB": "landing_skids_fuel",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.117,
+        "pierceTriPairs": 20,
+        "worldPoint": [
+          397.02,
+          380.12,
+          1150
+        ]
+      }
+    ],
+    "midSweep_nestedCollisionsCount": 2,
+    "topMidNestedCollisions": [
+      {
+        "t": 0.1,
+        "partA": "pilot-door-right",
+        "partB": "latch-right",
+        "subA": "fuselage_cowlings",
+        "subB": "fuselage_cowlings",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": true,
+        "penetrationDepth_mm": 0.433,
+        "pierceTriPairs": 19,
+        "worldPoint": [
+          -3384.16,
+          992,
+          1247.5
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "pilot-door-left",
+        "partB": "latch-left",
+        "subA": "fuselage_cowlings",
+        "subB": "fuselage_cowlings",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": true,
+        "penetrationDepth_mm": 0.433,
+        "pierceTriPairs": 20,
+        "worldPoint": [
+          3384.16,
+          992,
+          1247.5
+        ]
+      }
+    ],
+    "standaloneAudits": [
+      {
+        "scope": "main_rotor_hub",
+        "partCount": 77,
+        "finalCollisions": 0,
+        "maxDepth_mm": 0,
+        "topCollisions": []
+      },
+      {
+        "scope": "swashplate_controls",
+        "partCount": 88,
+        "finalCollisions": 0,
+        "maxDepth_mm": 0,
+        "topCollisions": []
+      },
+      {
+        "scope": "main_gearbox",
+        "partCount": 75,
+        "finalCollisions": 0,
+        "maxDepth_mm": 0,
+        "topCollisions": []
+      }
+    ]
+  }
+}

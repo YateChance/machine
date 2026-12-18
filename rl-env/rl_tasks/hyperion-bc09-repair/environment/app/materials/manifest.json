@@ -1,0 +1,168 @@
+{
+  "version": "2.1.0",
+  "node": "v24.22.1",
+  "size": 512,
+  "materials": {
+    "armor": {
+      "input": "text",
+      "prompt": "armor",
+      "seed": 4209,
+      "sizeM": [
+        7.2,
+        7.2
+      ],
+      "params": {
+        "family": 0,
+        "red": 0.6444796819705821,
+        "green": 0.6724431569576875,
+        "blue": 0.7156935005064807,
+        "rough": 0.43,
+        "metal": 0.19,
+        "grain": 0.062
+      },
+      "color": "d2d6dc",
+      "hashes": {
+        "basecolor": "190d27883a9b208e3659cf5097bcbfca1cf2eb696b600034da9b3f043a7bf452",
+        "normal": "c6f56fa0f844d0b9ec655f753e9bddfea6ebea949ff63776e11ba90a5117a901",
+        "roughness": "f9453b3eb3ec6cb2397317c31fc616aa5c9ef48506414e6457d8ee8e3943f4d4",
+        "metallic": "e5e7cf6fccd7491ad71dbd0d9b6043b3ea2efa90c37e41bcbaae3b279f7acbaa",
+        "ao": "4f7148c50ccfe1d289d70624cf4b452284d1150f684fe253d41d71d9926c39e8",
+        "height": "ad0c29d89244308244e8fa5933114cd3876fa4e6bd461dcd9a19f3b6e2ae480e"
+      },
+      "heightEncoding": {
+        "offsetM": -0.0019082811195403337,
+        "spanM": 0.0020183153319521807,
+        "depth": 16
+      }
+    },
+    "oxide": {
+      "input": "text",
+      "prompt": "oxide",
+      "seed": 4210,
+      "sizeM": [
+        1.8,
+        1.8
+      ],
+      "params": {
+        "family": 8,
+        "red": 0.5775804404296506,
+        "green": 0.10224173308810132,
+        "blue": 0.021219010376003555,
+        "rough": 0.41,
+        "metal": 0.17,
+        "grain": 0.08
+      },
+      "color": "c85a28",
+      "hashes": {
+        "basecolor": "a216a2077f4a755f8a6a11ec3b2dccf497b3d43e029a36e5784241576d338388",
+        "normal": "97e0ed5f3a67f1c654973992a8567c52457e2aa37181c3d17b5b07d499a1acf9",
+        "roughness": "1bfecc429633adfbcef3f121cf768767cab6f917291715f2ff4b4c5241e4418b",
+        "metallic": "a60388aeb801847ef1754c66a95f4ca2972e10a9f3405bdc36550bad1b3c7ad3",
+        "ao": "7173bc09ee46f04897beed4b5124feea6dea270b14d2e52c0d354a49236962a2",
+        "height": "a3aa76beb13ce9fdac3ba788009d9f91017e4181016fae9b2ff58a5fe40fc6aa"
+      },
+      "heightEncoding": {
+        "offsetM": -0.000001774483394001436,
+        "spanM": 0.0000035512563272277475,
+        "depth": 16
+      }
+    },
+    "trench": {
+      "input": "text",
+      "prompt": "trench",
+      "seed": 4211,
+      "sizeM": [
+        1.2,
+        1.2
+      ],
+      "params": {
+        "family": 2,
+        "red": 0.08650046203654976,
+        "green": 0.12743768043564743,
+        "blue": 0.18782077230067787,
+        "rough": 0.44,
+        "metal": 0.74,
+        "grain": 0.24
+      },
+      "color": "536478",
+      "hashes": {
+        "basecolor": "e046d3191eaf8b54e1850bc390692abfe25eb333de7b8d60ecc1466dc3d0b750",
+        "normal": "452f9edf9fdda7eb2da47242662eaba84322a2d0bb2f481c254c9f5f491c7d29",
+        "roughness": "90f775d08803fb673ef8480c2efcdf1146054ee3f45acf7735c0a8b978c044cc",
+        "metallic": "1970a12eb86afc0e80eedbddeca958e0f7157d3883551001bc3779eaa3386a1f",
+        "ao": "12035e727390885c8343c0c242bee80d8308ee6d9d638b272402c8357ab70a85",
+        "height": "0e8dadf2244e72a55acb316fba951d9572d9eb1723351e0edd694d60adc85482"
+      },
+      "heightEncoding": {
+        "offsetM": -0.00020070736354682595,
+        "spanM": 0.0004000922344857827,
+        "depth": 16
+      }
+    },
+    "char": {
+      "input": "text",
+      "prompt": "char",
+      "seed": 4212,
+      "sizeM": [
+        1.6,
+        1.6
+      ],
+      "params": {
+        "family": 4,
+        "red": 0.04091519690685319,
+        "green": 0.03954623527673284,
+        "blue": 0.05126945837404324,
+        "rough": 0.57,
+        "metal": 0.47,
+        "grain": 0.24
+      },
+      "color": "393840",
+      "hashes": {
+        "basecolor": "4d42dbfac9ec1d86074cb13e35393abbc4970c74e26f31d3d70cdb57e13f08ea",
+        "normal": "8dde3b1c73e7362e94bdf2f3a12a7685eace906c65de4873323b30164a13dc2a",
+        "roughness": "fd533b5a82316b2de5457e84c68c1448f0b0e133f10349a1830eaba729bf3755",
+        "metallic": "7e09e3d982bcb301f1c484f9330ee16089156bb82652229d5ed65b645f5b5b02",
+        "ao": "cb4efa7751ae7244aad662089fe28c813a93b901c721baa504fb2b481b444609",
+        "height": "b0616abc79356a432016e0caa3dff510f4f9f53e26828a47e4edbef87709d36e"
+      },
+      "heightEncoding": {
+        "offsetM": -0.00006818458496127278,
+        "spanM": 0.0001362703478662297,
+        "depth": 16
+      }
+    },
+    "copper": {
+      "input": "text",
+      "prompt": "copper",
+      "seed": 4213,
+      "sizeM": [
+        0.72,
+        0.72
+      ],
+      "params": {
+        "family": 6,
+        "red": 0.5972017883637634,
+        "green": 0.21586050011389926,
+        "blue": 0.08650046203654976,
+        "rough": 0.35,
+        "metal": 0.83,
+        "grain": 0.28
+      },
+      "color": "cb8053",
+      "hashes": {
+        "basecolor": "9d0bb593eb0cf7a1a2b83ef3fee4d650a42db6e6c670dfa85bb1757a6114a053",
+        "normal": "43f7a06c8f8dc34ca70aa67d8c5a6b81848bf2901d6819795b2dd95f01a407ec",
+        "roughness": "6e53a791c5f284b4cbf9991ce12fb424b3b88df968f9c66b35797393f9f00bbb",
+        "metallic": "cd5c0335895bf0baf1c3a701776385cbb3b946a01b900a47a4056e7d4d508993",
+        "ao": "e3837a0424428592c1b5eeec978e6286e749a3bfd37fbd39cda70ca60a2431db",
+        "height": "34061c25a7a12ec15338fb3f9944c2d73ac97464dca0715c8aa6e4703feb0a1d"
+      },
+      "heightEncoding": {
+        "offsetM": -0.00007420445763273165,
+        "spanM": 0.00014920976536814123,
+        "depth": 16
+      }
+    }
+  },
+  "pbrRebuildDeterministic": true
+}

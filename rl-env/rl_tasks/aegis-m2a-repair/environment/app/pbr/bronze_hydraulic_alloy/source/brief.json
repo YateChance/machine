@@ -1,0 +1,22 @@
+{
+  "input": "text",
+  "prompt": "bronze_hydraulic_alloy",
+  "sizeM": [
+    0.256,
+    0.256
+  ],
+  "seed": 7043,
+  "params": {
+    "family": 7,
+    "red": 0.69,
+    "green": 0.434,
+    "blue": 0.215,
+    "rough": 0.31,
+    "metal": 0.82,
+    "grain": 0.524310798839273,
+    "gain": 1.1
+  },
+  "assumptions": [
+    "Studio light, estimated linear reflectance, 256 mm square"
+  ]
+}

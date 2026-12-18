@@ -1,0 +1,426 @@
+{
+  "schemaVersion": "mech-rl-result/v3.0",
+  "name": "cryo-pro-720-cad (appliance-thermal)",
+  "profileId": "appliance-thermal",
+  "mode": "objective_only",
+  "status": "VALID",
+  "summary": {
+    "Q": 86,
+    "reward": 0.86,
+    "G_100": 95,
+    "T_100": 85,
+    "checkScore": "75.4 / 88",
+    "judgeScore": "N/A (objective-only)",
+    "gatesPassed": "7 / 7",
+    "failedGates": [],
+    "accepted": true,
+    "training_mask": 1
+  },
+  "channelReport": [
+    {
+      "channel": "geometry_form",
+      "ptsLost": 4
+    },
+    {
+      "channel": "spatial_layout",
+      "ptsLost": 3.4
+    },
+    {
+      "channel": "ui_workbench",
+      "ptsLost": 3
+    },
+    {
+      "channel": "contact_penetration",
+      "ptsLost": 1.5
+    },
+    {
+      "channel": "performance",
+      "ptsLost": 0.4
+    },
+    {
+      "channel": "coverage",
+      "ptsLost": 0.3
+    }
+  ],
+  "pillarBreakdown": {
+    "general_presentation": {
+      "earned": 5.7,
+      "max": 6
+    },
+    "pillar1_clearance_floating_explode": {
+      "earned": 22.1,
+      "max": 24
+    },
+    "pillar2_kinematics_causality_workbench": {
+      "earned": 16,
+      "max": 22
+    },
+    "pillar3_bom_granularity_and_topology": {
+      "earned": 12,
+      "max": 16
+    },
+    "pillar4_material_pbr_and_visual_fidelity": {
+      "earned": 19.6,
+      "max": 20
+    }
+  },
+  "gates": [
+    {
+      "id": "G.build_and_webgl_honest",
+      "kind": "invalid_submission_gate",
+      "required": true,
+      "status": "PASS",
+      "measured": "bytes=2327694, extReq=0, errs=0, glDraws=11859, stdev=49.12"
+    },
+    {
+      "id": "G.zero_trust_anti_cheat",
+      "kind": "invalid_submission_gate",
+      "required": true,
+      "status": "PASS",
+      "measured": "hideDiff=22.152, parallaxDiff=16.237, minMaxSpanRatio=0.5871, nanVerts=0"
+    },
+    {
+      "id": "G.static_zero_severe_penetration",
+      "kind": "acceptance_gate",
+      "required": true,
+      "status": "PASS",
+      "measured": "total=2 (severe=0, mod=2, minor=0), maxDepth=0.219 mm"
+    },
+    {
+      "id": "G.zero_floating_parts",
+      "kind": "acceptance_gate",
+      "required": true,
+      "status": "PASS",
+      "measured": "roots=6 (single_component), nonPenFloating=0, rawFloating=0"
+    },
+    {
+      "id": "G.explode_zero_collision",
+      "kind": "acceptance_gate",
+      "required": true,
+      "status": "PASS",
+      "measured": "t=1 collisions=0, crowded=0, midNonNested=2, drift=0 mm"
+    },
+    {
+      "id": "G.dag_and_topology_integrity",
+      "kind": "acceptance_gate",
+      "required": true,
+      "status": "PASS",
+      "measured": "dagAcyclic=true, dagEdges=22, invertedWinding=0, degTris=8 (0%), NaN=0, uvBad=0"
+    },
+    {
+      "id": "G.material_pbr_and_profile_policy",
+      "kind": "acceptance_gate",
+      "required": true,
+      "status": "PASS",
+      "measured": "pbrFamilies=6/5 (6ch=6, 5ch=0), clearcoatMax=0 (req=no), clayReq=false"
+    }
+  ],
+  "rows": [
+    {
+      "id": "G.camera_framing",
+      "layer": "general",
+      "pillar": "general_presentation",
+      "method": "check",
+      "factor": "coverage",
+      "weight": 3,
+      "score": 3,
+      "earned": 2.7,
+      "lost": 0.3,
+      "evidence": "visDiffCoverage=20.9%, edgeClipped=false, bbox={\"minX\":0.353,\"minY\":0.1,\"maxX\":0.659,\"maxY\":0.917,\"widthFrac\":0.309,\"heightFrac\":0.822,\"aspectRatio\":0.669}"
+    },
+    {
+      "id": "G.light_dynamic_range",
+      "layer": "general",
+      "pillar": "general_presentation",
+      "method": "check",
+      "factor": "lighting_shadow",
+      "weight": 3,
+      "score": 4,
+      "earned": 3,
+      "lost": 0,
+      "evidence": "tonalDynamicRange(P98-P02)=231.93, specularSpan(P99-P50)=104.69"
+    },
+    {
+      "id": "G.tonality_and_material_contrast",
+      "layer": "general",
+      "pillar": "general_presentation",
+      "method": "judge",
+      "factor": "lighting_shadow",
+      "weight": 2,
+      "score": null,
+      "earned": null,
+      "lost": null,
+      "evidence": "Skipped (--objective-only mode)"
+    },
+    {
+      "id": "G.shadows_and_grounding_readability",
+      "layer": "general",
+      "pillar": "general_presentation",
+      "method": "judge",
+      "factor": "lighting_shadow",
+      "weight": 2,
+      "score": null,
+      "earned": null,
+      "lost": null,
+      "evidence": "Skipped (--objective-only mode)"
+    },
+    {
+      "id": "T.static_severe_penetration",
+      "layer": "task",
+      "pillar": "pillar1_clearance_floating_explode",
+      "method": "check",
+      "factor": "contact_penetration",
+      "weight": 5,
+      "score": 4,
+      "earned": 5,
+      "lost": 0,
+      "evidence": "severe=0, maxDepth=0.219 mm"
+    },
+    {
+      "id": "T.static_minor_seam_cleanliness",
+      "layer": "task",
+      "pillar": "pillar1_clearance_floating_explode",
+      "method": "check",
+      "factor": "contact_penetration",
+      "weight": 3,
+      "score": 2,
+      "earned": 1.5,
+      "lost": 1.5,
+      "evidence": "totalPen=2 (mod=2, minor=0)"
+    },
+    {
+      "id": "T.support_connectivity_zero_float",
+      "layer": "task",
+      "pillar": "pillar1_clearance_floating_explode",
+      "method": "check",
+      "factor": "contact_penetration",
+      "weight": 4,
+      "score": 4,
+      "earned": 4,
+      "lost": 0,
+      "evidence": "roots=6, nonPenFloating=0, rawFloating=0"
+    },
+    {
+      "id": "T.motion_dynamic_clearance_and_attachment",
+      "layer": "task",
+      "pillar": "pillar1_clearance_floating_explode",
+      "method": "check",
+      "factor": "contact_penetration",
+      "weight": 4,
+      "score": 4,
+      "earned": 4,
+      "lost": 0,
+      "evidence": "poses=2, newDynamicCollisions=0, maxFloatDelta=0"
+    },
+    {
+      "id": "T.explode_final_t1_and_terminal_gap",
+      "layer": "task",
+      "pillar": "pillar1_clearance_floating_explode",
+      "method": "check",
+      "factor": "spatial_layout",
+      "weight": 4,
+      "score": 4,
+      "earned": 4,
+      "lost": 0,
+      "evidence": "t=1 col=0, crowded=0, standaloneFails=0/3"
+    },
+    {
+      "id": "T.explode_mid_sweep_and_roundtrip",
+      "layer": "task",
+      "pillar": "pillar1_clearance_floating_explode",
+      "method": "check",
+      "factor": "spatial_layout",
+      "weight": 4,
+      "score": 3,
+      "earned": 3.6,
+      "lost": 0.4,
+      "evidence": "midNonNested=2, roundtripDrift=0 mm"
+    },
+    {
+      "id": "T.dag_acyclic_and_non_trivial",
+      "layer": "task",
+      "pillar": "pillar2_kinematics_causality_workbench",
+      "method": "check",
+      "factor": "spatial_layout",
+      "weight": 5,
+      "score": 3,
+      "earned": 4.5,
+      "lost": 0.5,
+      "evidence": "acyclic=true, edges=22, partsWithBlockers=15/405"
+    },
+    {
+      "id": "T.explode_and_standalone_visual_proof",
+      "layer": "task",
+      "pillar": "pillar2_kinematics_causality_workbench",
+      "method": "check",
+      "factor": "spatial_layout",
+      "weight": 5,
+      "score": 2,
+      "earned": 2.5,
+      "lost": 2.5,
+      "evidence": "explodeDiff=16.829, roundtripVisualDiff=9.919, standaloneTested=3"
+    },
+    {
+      "id": "T.section_and_ortho_workbench_proof",
+      "layer": "task",
+      "pillar": "pillar2_kinematics_causality_workbench",
+      "method": "check",
+      "factor": "ui_workbench",
+      "weight": 4,
+      "score": 4,
+      "earned": 4,
+      "lost": 0,
+      "evidence": "sectionMode=section(Δ=17.213), workbenchMode=quad(Δ=39.824), hasOrthoCamera=true"
+    },
+    {
+      "id": "T.coaxial_and_motion_coverage",
+      "layer": "task",
+      "pillar": "pillar2_kinematics_causality_workbench",
+      "method": "check",
+      "factor": "spatial_orientation",
+      "weight": 4,
+      "score": 4,
+      "earned": 4,
+      "lost": 0,
+      "evidence": "coaxialInsertPairs=11, motionPosesAudited=2"
+    },
+    {
+      "id": "T.render_style_and_state_restore",
+      "layer": "task",
+      "pillar": "pillar2_kinematics_causality_workbench",
+      "method": "check",
+      "factor": "ui_workbench",
+      "weight": 4,
+      "score": 1,
+      "earned": 1,
+      "lost": 3,
+      "evidence": "claySupported=true(Δ=9.518), clayReq=false, roundtripDiff=9.919, fonts=7"
+    },
+    {
+      "id": "T.bom_profile_scale_and_diversity",
+      "layer": "task",
+      "pillar": "pillar3_bom_granularity_and_topology",
+      "method": "check",
+      "factor": "mesh_detail",
+      "weight": 4,
+      "score": 4,
+      "earned": 4,
+      "lost": 0,
+      "evidence": "parts=405 (profile std>=80, flagship>=220), uniquePNs=239, subs=8"
+    },
+    {
+      "id": "T.multiscale_span_and_micro_hardware",
+      "layer": "task",
+      "pillar": "pillar3_bom_granularity_and_topology",
+      "method": "check",
+      "factor": "mesh_detail",
+      "weight": 4,
+      "score": 4,
+      "earned": 4,
+      "lost": 0,
+      "evidence": "log10(D95/D05)=1.964 (D05=11.77mm, D95=1083.09mm), microHardware=18.3%"
+    },
+    {
+      "id": "T.watertight_and_closed_manifold",
+      "layer": "task",
+      "pillar": "pillar3_bom_granularity_and_topology",
+      "method": "check",
+      "factor": "geometry_form",
+      "weight": 4,
+      "score": 2,
+      "earned": 2,
+      "lost": 2,
+      "evidence": "watertight=401/405 (99%), nonManifoldParts=25"
+    },
+    {
+      "id": "T.zero_degenerate_winding_and_normals",
+      "layer": "task",
+      "pillar": "pillar3_bom_granularity_and_topology",
+      "method": "check",
+      "factor": "geometry_form",
+      "weight": 4,
+      "score": 2,
+      "earned": 2,
+      "lost": 2,
+      "evidence": "degenerateTris=8, invertedWinding=0, invalidNormals=24"
+    },
+    {
+      "id": "T.pbr_6ch_and_optical_policy",
+      "layer": "task",
+      "pillar": "pillar4_material_pbr_and_visual_fidelity",
+      "method": "check",
+      "factor": "material_response",
+      "weight": 6,
+      "score": 4,
+      "earned": 6,
+      "lost": 0,
+      "evidence": "pbrFamilies=6/5 (6ch=6, 5ch=0), scalarOnly=22, clearcoatMax=0, transmission=2"
+    },
+    {
+      "id": "T.metric_uv0_cleanliness",
+      "layer": "task",
+      "pillar": "pillar4_material_pbr_and_visual_fidelity",
+      "method": "check",
+      "factor": "uv_mapping",
+      "weight": 5,
+      "score": 4,
+      "earned": 5,
+      "lost": 0,
+      "evidence": "uvTotal=188934, missing=0, nonFinite=0, degenerate=0 (0%)"
+    },
+    {
+      "id": "T.draw_call_and_instancing_efficiency",
+      "layer": "task",
+      "pillar": "pillar4_material_pbr_and_visual_fidelity",
+      "method": "check",
+      "factor": "performance",
+      "weight": 4,
+      "score": 3,
+      "earned": 3.6,
+      "lost": 0.4,
+      "evidence": "drawCalls=1364 (warn=1400), instancedMeshes=27, tris=383814"
+    },
+    {
+      "id": "T.micro_texture_and_specular_richness",
+      "layer": "task",
+      "pillar": "pillar4_material_pbr_and_visual_fidelity",
+      "method": "check",
+      "factor": "material_response",
+      "weight": 5,
+      "score": 4,
+      "earned": 5,
+      "lost": 0,
+      "evidence": "fgLaplacianEnergy=35.22, specularSpan=104.69"
+    },
+    {
+      "id": "T.visual_silhouette_and_proportions",
+      "layer": "task",
+      "pillar": "pillar4_material_pbr_and_visual_fidelity",
+      "method": "judge",
+      "factor": "geometry_form",
+      "weight": 4,
+      "score": null,
+      "earned": null,
+      "lost": null,
+      "evidence": "Skipped (--objective-only mode)"
+    },
+    {
+      "id": "T.visual_explode_and_workbench_clarity",
+      "layer": "task",
+      "pillar": "pillar4_material_pbr_and_visual_fidelity",
+      "method": "judge",
+      "factor": "spatial_layout",
+      "weight": 4,
+      "score": null,
+      "earned": null,
+      "lost": null,
+      "evidence": "Skipped (--objective-only mode)"
+    }
+  ],
+  "bindings": {
+    "rubric_sha256": "a12cb77eab193ff0bbadd4019cd1c96d9aa62cde503975a2520c8ceaec5b65c7",
+    "artifact_sha256": "fb37bd0126bb96669369b2a5a1b33921abff2d8e27bd93cc9b53e7a5b30053c6",
+    "contact_sheet_sha256": "8d19693cd436e4cfd6fc1c6e8951df876df506da1a0b51dbada8d07f58c135ef",
+    "judge_model": null
+  }
+}

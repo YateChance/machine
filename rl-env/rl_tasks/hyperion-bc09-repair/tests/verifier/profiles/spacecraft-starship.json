@@ -1,0 +1,98 @@
+{
+  "id": "spacecraft-starship",
+  "version": "4.5",
+  "displayName": "太空战舰、护航编队与悬浮飞行器",
+  "unit": "m",
+  "unitToMm": 1000,
+  "typicalScaleMm": [
+    2000,
+    2000000
+  ],
+  "partCountRange": {
+    "compact": [
+      20,
+      100
+    ],
+    "standard": [
+      100,
+      450
+    ],
+    "flagship": [
+      450,
+      2400
+    ]
+  },
+  "stagedSculpting": {
+    "autoTwoStageAboveParts": 250,
+    "defaultStages": 2
+  },
+  "spatialAudit": {
+    "insetMm": 0.5,
+    "adaptiveInsetThicknessRatio": 0.25,
+    "minInsetMm": 0.01,
+    "contactToleranceMm": 2,
+    "terminalGapMm": 5,
+    "groundToleranceMm": 0,
+    "coaxialGapRangeMm": [
+      0.1,
+      1
+    ],
+    "supportMode": "multi_root",
+    "rootAnchors": [
+      {
+        "type": "anchor_tag",
+        "tag": "keel"
+      }
+    ],
+    "sweepStepsDev": 100,
+    "sweepStepsRL": 15,
+    "maxGapSearchMm": 200
+  },
+  "explodeMode": "axial_5stage",
+  "motionPrimitives": [
+    "rigid_body",
+    "revolute_1dof",
+    "prismatic",
+    "piecewise_latch"
+  ],
+  "uvPolicy": {
+    "defaultMode": "triplanar",
+    "directionalCategories": [
+      "brushed",
+      "radiator"
+    ],
+    "defaultTileMm": 1000
+  },
+  "visualPolicy": {
+    "defaultTheme": "dark_lab",
+    "foregroundMaskMode": "id_mask_or_none",
+    "requireClearcoat": false,
+    "clearcoatMin": 0,
+    "pbrFamiliesMin": 3,
+    "drawCallWarn": 800,
+    "requireClayDualState": true,
+    "closeupDistanceMm": [
+      100,
+      300
+    ],
+    "flatPanelDistortionMaxDeg": 1
+  },
+  "defaultTraits": [
+    "starship-greeble-field",
+    "turret-gimbal",
+    "electronics-harness"
+  ],
+  "requiredSubsystems": [
+    "keel",
+    "loft-shell",
+    "armor-trenches",
+    "propulsion",
+    "hardpoints"
+  ],
+  "requiredFaultInjections": [
+    "missing-keel",
+    "floating-plate",
+    "quiet-zone-leak",
+    "gimbal-interference"
+  ]
+}

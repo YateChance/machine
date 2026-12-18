@@ -1,0 +1,134 @@
+{
+  "verifierVersion": "mech-verifier-browser/v3.0",
+  "htmlPath": "/root/autodl-tmp/pyro-600-cad-codex/dist/index.html",
+  "profileId": "appliance-thermal",
+  "backend": "auto",
+  "hardware": true,
+  "rendererName": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4080 SUPER (0x00002702)), NVIDIA)",
+  "offlineBytes": 2442771,
+  "sha256": "3e69811df7b6a3878cf66677db6df928ff4b479cb0f1a20446c84911cf330c9d",
+  "runtimeSec": 29.14,
+  "confirmedInvalid": false,
+  "layer0Gates": {
+    "build_and_load": true,
+    "non_blank_webgl": true,
+    "scene_canvas_binding": true,
+    "anti_billboard_3d": true,
+    "finite_geometry": true
+  },
+  "consoleErrors": [],
+  "pageErrors": [],
+  "externalRequests": [],
+  "antiCheatProofs": {
+    "heroStdev": 60.986,
+    "glHook": {
+      "drawCalls": 9345,
+      "instancedCalls": 0,
+      "trianglesEst": 554
+    },
+    "hideRootDiff": {
+      "meanAbsDiff": 32.513,
+      "changedPixels": 22142,
+      "changedRatio": 0.3844
+    },
+    "orbitParallaxDiff": {
+      "meanAbsDiff": 45.851,
+      "changedPixels": 28549,
+      "changedRatio": 0.4956
+    },
+    "sceneSpan3D": [
+      595,
+      595,
+      865.726
+    ],
+    "minToMaxSpanRatio": 0.6873
+  },
+  "liveScene": {
+    "partsCount": 384,
+    "subassemblies": [
+      "enameled_cavity",
+      "heating_elements",
+      "convection_drive",
+      "cooling_exhaust",
+      "oven_door_hinges",
+      "racks_controls",
+      "insulation_blanket",
+      "outer_chassis"
+    ],
+    "meshes": 558,
+    "instancedMeshes": 0,
+    "rendererDrawCalls": 1093,
+    "rendererTriangles": 467167,
+    "drawCallWarnThreshold": 1400,
+    "drawCallExceeded": false,
+    "fontsLoaded": 7,
+    "pbrAudit": {
+      "materialsTotal": 28,
+      "full6ChFamilies": 6,
+      "fiveChFamilies": 0,
+      "scalarOnlyMaterials": 2,
+      "clearcoatMax": 0,
+      "transmissionCount": 0,
+      "doubleSideCount": 6
+    },
+    "uvAudit": {
+      "tris": 98840,
+      "missing": 0,
+      "nonFinite": 0,
+      "degenerate": 16
+    }
+  },
+  "interactiveProofs": {
+    "explodeVisualDiff": {
+      "meanAbsDiff": 33.446,
+      "changedPixels": 24129,
+      "changedRatio": 0.4189
+    },
+    "roundtripVisualDiff": {
+      "meanAbsDiff": 0,
+      "changedPixels": 0,
+      "changedRatio": 0
+    },
+    "sectionMode": "section",
+    "sectionVisualDiff": {
+      "meanAbsDiff": 25.424,
+      "changedPixels": 15543,
+      "changedRatio": 0.2698
+    },
+    "workbenchMode": "quad",
+    "hasOrthoCamera": false,
+    "quadVisualDiff": {
+      "meanAbsDiff": 42.751,
+      "changedPixels": 36925,
+      "changedRatio": 0.6411
+    },
+    "clayCheck": {
+      "supported": true,
+      "meanAbsDiff": 27.799,
+      "changedPixels": 23230,
+      "changedRatio": 0.4033
+    }
+  },
+  "foregroundVisual": {
+    "maskMethod": "visibility_diff_exact",
+    "fgPixels": 22142,
+    "fgCoverage": 0.3844,
+    "bboxNorm": {
+      "minX": 0.141,
+      "minY": 0.056,
+      "maxX": 0.806,
+      "maxY": 0.967,
+      "widthFrac": 0.669,
+      "heightFrac": 0.917,
+      "aspectRatio": 1.297
+    },
+    "edgeClipped": false,
+    "tonalDynamicRange": 219.83,
+    "specularHighlightSpan": 126.73,
+    "microTextureLaplacian": 59.85
+  },
+  "evidence": {
+    "contactSheet": "/root/autodl-tmp/mech-verifier/audits_v3/pyro-600/evidence/contact_sheet.png",
+    "dir": "/root/autodl-tmp/mech-verifier/audits_v3/pyro-600/evidence"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "input": "text",
+  "prompt": "Twill on exposed composite endplate",
+  "sizeM": [
+    0.064,
+    0.064
+  ],
+  "seed": 7054,
+  "params": {
+    "family": 1,
+    "rough": 0.35303930412745105,
+    "grain": 0.81560384422075,
+    "gain": 0.6467763651441784
+  }
+}

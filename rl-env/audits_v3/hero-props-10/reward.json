@@ -1,0 +1,18 @@
+{
+  "status": "VALID",
+  "reward": 0.8482,
+  "Q": 84.82,
+  "accepted": false,
+  "training_mask": 1,
+  "failedGates": [
+    "G.dag_and_topology_integrity"
+  ],
+  "profileId": "hero-prop-kit",
+  "mode": "objective_only",
+  "bindings": {
+    "rubric_sha256": "a12cb77eab193ff0bbadd4019cd1c96d9aa62cde503975a2520c8ceaec5b65c7",
+    "artifact_sha256": "09b08dae00c4d1e96d8a83756cbd6101f9119210ccce0fe3fecc0a95a75cf9b9",
+    "contact_sheet_sha256": "9cbe7c48dc1fb953f3d0348a6246414c9b72e62e5202a27db5e19a3051334543",
+    "judge_model": null
+  }
+}

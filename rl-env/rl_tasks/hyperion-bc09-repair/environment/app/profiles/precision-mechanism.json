@@ -1,0 +1,62 @@
+{
+  "id": "precision-mechanism",
+  "version": "4.0",
+  "displayName": "精密机构与机器人",
+  "unit": "mm",
+  "unitToMm": 1,
+  "typicalScaleMm": [2, 5000],
+  "partCountRange": {
+    "compact": [8, 60],
+    "standard": [60, 250],
+    "flagship": [250, 1200]
+  },
+  "stagedSculpting": {
+    "autoTwoStageAboveParts": 250,
+    "defaultStages": 1
+  },
+  "spatialAudit": {
+    "insetMm": 0.04,
+    "adaptiveInsetThicknessRatio": 0.25,
+    "minInsetMm": 0.001,
+    "contactToleranceMm": 0.08,
+    "terminalGapMm": 0.4,
+    "groundToleranceMm": 0.05,
+    "coaxialGapRangeMm": [0.003, 0.08],
+    "supportMode": "single_component",
+    "rootAnchors": [
+      {
+        "type": "part_ids",
+        "ids": ["base", "fixture"]
+      },
+      {
+        "type": "ground_y",
+        "y": 0,
+        "tolMm": 0.05
+      }
+    ],
+    "sweepStepsDev": 100,
+    "sweepStepsRL": 20,
+    "maxGapSearchMm": 5
+  },
+  "explodeMode": "axial_5stage",
+  "motionPrimitives": ["revolute_1dof", "prismatic", "screw", "four_bar", "slider_crank", "spherical", "piecewise_latch", "tendon_wrap"],
+  "uvPolicy": {
+    "defaultMode": "principal_axis",
+    "directionalCategories": ["brushed", "belt", "woven"],
+    "defaultTileMm": 20
+  },
+  "visualPolicy": {
+    "requireClayDualState": false,
+    "closeupDistanceMm": [100, 300],
+    "flatPanelDistortionMaxDeg": 2,
+    "defaultTheme": "dark_lab",
+    "foregroundMaskMode": "border_median",
+    "requireClearcoat": false,
+    "clearcoatMin": 0,
+    "pbrFamiliesMin": 4,
+    "drawCallWarn": 1000
+  },
+  "defaultTraits": ["gear-train", "joinery-fastener"],
+  "requiredSubsystems": ["frame", "joints", "drive", "transmission", "stops", "feedback"],
+  "requiredFaultInjections": ["off-axis", "eccentric-pin", "broken-link", "wrong-ratio", "deep-bore"]
+}

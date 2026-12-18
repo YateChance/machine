@@ -1,0 +1,12 @@
+{
+  "offlineBytes": 3009177,
+  "sha256": "abfdf58489f7792831b91570316cc737073823c2e6534f3c0325e424ebc02870",
+  "coverage": {
+    "ok": true,
+    "requiredCount": 265,
+    "missingCodePoints": [],
+    "missingChars": []
+  },
+  "pbrRebuildDeterministic": true,
+  "modelSourceHash": "98d073a376b3be6c459308e2fbd6ef8779d0901f6a4337556fe590f6d6dd3134"
+}

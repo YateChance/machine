@@ -1,0 +1,1233 @@
+{
+  "verifierVersion": "mech-verifier/v3.0",
+  "target": "auto",
+  "profileId": "ground-vehicle",
+  "projectDir": "/root/autodl-tmp/apex-v12-supercar-v3-codex",
+  "name": "apex-v12-supercar-cad (ground-vehicle)",
+  "timestamp": "2026-12-18T07:21:40.363Z",
+  "runtimeSec": 32.57,
+  "peakRssMB": 1514.7,
+  "profileThresholds": {
+    "unit": "mm",
+    "unitToMm": 1,
+    "insetMm": 0.35,
+    "contactToleranceMm": 1.5,
+    "terminalGapMm": 3,
+    "groundToleranceMm": 2,
+    "supportMode": "single_component"
+  },
+  "bomStats": {
+    "totalInstances": 966,
+    "uniquePartNumbers": 370,
+    "hasExplicitPartNumbers": true,
+    "subassemblyCount": 11,
+    "subassemblyCounts": {
+      "powertrain_v12": 238,
+      "transaxle_drivetrain": 102,
+      "front_suspension": 75,
+      "rear_suspension": 67,
+      "wheels_brakes": 104,
+      "monocoque_chassis": 68,
+      "cockpit_interior": 66,
+      "aero_bodywork": 101,
+      "cooling_thermal": 62,
+      "fuel_system": 31,
+      "hydraulics_electronics": 52
+    },
+    "microHardwareCount": 165,
+    "microHardwareRatio": 0.1708,
+    "d05_mm": 28.23,
+    "d95_mm": 1026.6,
+    "multiScaleSpan_log10": 1.561,
+    "envelopeMin_mm": [
+      -1134.64,
+      -0.43,
+      -2279.5
+    ],
+    "envelopeMax_mm": [
+      1134.64,
+      1177.21,
+      2285
+    ],
+    "envelopeSize_mm": [
+      2269.29,
+      1177.64,
+      4564.5
+    ],
+    "groundMinY_mm": -0.432
+  },
+  "dagAudit": {
+    "uniquePartIds": 966,
+    "duplicateIds": [],
+    "totalBlockedByEdges": 680,
+    "partsWithBlockers": 404,
+    "hasNonTrivialDAG": true,
+    "missingBlockers": [],
+    "acyclic": true,
+    "cycleNodesCount": 0
+  },
+  "geometryHealth": {
+    "partCount": 966,
+    "totalTris": 1233184,
+    "totalNaN": 0,
+    "totalDegenerate": 24684,
+    "totalCoincident": 24636,
+    "totalSliver": 48,
+    "totalInvalidNormals": 144,
+    "uv": {
+      "total": 1233184,
+      "missing": 0,
+      "nonFinite": 0,
+      "degenerate": 0
+    },
+    "watertightParts": 965,
+    "watertightRatio": 0.999,
+    "closedManifoldParts": 950,
+    "closedManifoldRatio": 0.9834,
+    "openShellParts": 1,
+    "topOpenShells": [
+      {
+        "id": "splitter",
+        "sub": "aero_bodywork",
+        "openBoundaryEdges": 52,
+        "tris": 4744
+      }
+    ],
+    "nonManifoldPartsCount": 16,
+    "topNonManifoldParts": [
+      {
+        "id": "nose",
+        "sub": "aero_bodywork",
+        "nonManifoldEdges": 219
+      },
+      {
+        "id": "engineGlass",
+        "sub": "aero_bodywork",
+        "nonManifoldEdges": 137
+      },
+      {
+        "id": "hoodYoke",
+        "sub": "aero_bodywork",
+        "nonManifoldEdges": 97
+      },
+      {
+        "id": "hoodBow",
+        "sub": "aero_bodywork",
+        "nonManifoldEdges": 97
+      },
+      {
+        "id": "tail",
+        "sub": "aero_bodywork",
+        "nonManifoldEdges": 53
+      },
+      {
+        "id": "fascia",
+        "sub": "aero_bodywork",
+        "nonManifoldEdges": 49
+      },
+      {
+        "id": "splitter",
+        "sub": "aero_bodywork",
+        "nonManifoldEdges": 49
+      },
+      {
+        "id": "engineFrame",
+        "sub": "aero_bodywork",
+        "nonManifoldEdges": 34
+      },
+      {
+        "id": "seat-1",
+        "sub": "cockpit_interior",
+        "nonManifoldEdges": 6
+      },
+      {
+        "id": "seat1",
+        "sub": "cockpit_interior",
+        "nonManifoldEdges": 6
+      },
+      {
+        "id": "frontFender-1",
+        "sub": "aero_bodywork",
+        "nonManifoldEdges": 2
+      },
+      {
+        "id": "rearFender-1",
+        "sub": "aero_bodywork",
+        "nonManifoldEdges": 2
+      },
+      {
+        "id": "frontFender1",
+        "sub": "aero_bodywork",
+        "nonManifoldEdges": 2
+      },
+      {
+        "id": "rearFender1",
+        "sub": "aero_bodywork",
+        "nonManifoldEdges": 2
+      },
+      {
+        "id": "lightStay-1",
+        "sub": "hydraulics_electronics",
+        "nonManifoldEdges": 2
+      }
+    ],
+    "invertedWindingCount": 21,
+    "invertedWindingParts": [
+      "intake0_L",
+      "intake1_L",
+      "intake2_L",
+      "intake3_L",
+      "intake4_L",
+      "intake5_L",
+      "intake0_R",
+      "intake1_R",
+      "intake2_R",
+      "intake3_R",
+      "intake4_R",
+      "intake5_R",
+      "brakeLine_FL",
+      "brakeLine_FR",
+      "brakeLine_RL",
+      "brakeFlex_RL",
+      "brakeLine_RR",
+      "brakeFlex_RR",
+      "doorPull-1",
+      "doorPull1"
+    ],
+    "coaxialInsertPairsCount": 168
+  },
+  "audit1_staticPenetration": {
+    "broadPhasePairs": 2548,
+    "totalPenetratingPairs": 22,
+    "bySeverity": {
+      "severe": 1,
+      "moderate": 16,
+      "minor": 5
+    },
+    "byCategoryPair": {
+      "part x part": 22
+    },
+    "maxPenetrationDepth_mm": 3.137,
+    "topCollisions": [
+      {
+        "partA": "roof",
+        "partB": "windscreen",
+        "subA": "aero_bodywork",
+        "subB": "aero_bodywork",
+        "catA": "part",
+        "catB": "part",
+        "severity": "severe",
+        "contained": false,
+        "pierceTriPairs": 8,
+        "penetrationDepth_mm": 3.137,
+        "intersectSpan_mm": 1039.858,
+        "worldPoint": [
+          0,
+          1044.62,
+          319.56
+        ]
+      },
+      {
+        "partA": "lock_RR",
+        "partB": "hub_RR",
+        "subA": "wheels_brakes",
+        "subB": "wheels_brakes",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 256,
+        "penetrationDepth_mm": 0.581,
+        "intersectSpan_mm": 84.743,
+        "worldPoint": [
+          -979,
+          357.18,
+          -1320.87
+        ]
+      },
+      {
+        "partA": "lock_FR",
+        "partB": "hub_FR",
+        "subA": "wheels_brakes",
+        "subB": "wheels_brakes",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 256,
+        "penetrationDepth_mm": 0.581,
+        "intersectSpan_mm": 84.743,
+        "worldPoint": [
+          -965,
+          349.18,
+          1379.13
+        ]
+      },
+      {
+        "partA": "lock_RL",
+        "partB": "hub_RL",
+        "subA": "wheels_brakes",
+        "subB": "wheels_brakes",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 256,
+        "penetrationDepth_mm": 0.581,
+        "intersectSpan_mm": 84.743,
+        "worldPoint": [
+          979,
+          379.13,
+          -1342.82
+        ]
+      },
+      {
+        "partA": "lock_FL",
+        "partB": "hub_FL",
+        "subA": "wheels_brakes",
+        "subB": "wheels_brakes",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 256,
+        "penetrationDepth_mm": 0.581,
+        "intersectSpan_mm": 84.743,
+        "worldPoint": [
+          965,
+          371.13,
+          1357.18
+        ]
+      },
+      {
+        "partA": "bearing_FR",
+        "partB": "bridge_FR",
+        "subA": "wheels_brakes",
+        "subB": "wheels_brakes",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 28,
+        "penetrationDepth_mm": 0.49,
+        "intersectSpan_mm": 22.768,
+        "worldPoint": [
+          -792.8,
+          342,
+          1302.51
+        ]
+      },
+      {
+        "partA": "bearing_RR",
+        "partB": "bridge_RR",
+        "subA": "wheels_brakes",
+        "subB": "wheels_brakes",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 28,
+        "penetrationDepth_mm": 0.49,
+        "intersectSpan_mm": 22.768,
+        "worldPoint": [
+          -782.8,
+          350,
+          -1302.51
+        ]
+      },
+      {
+        "partA": "bearing_RL",
+        "partB": "bridge_RL",
+        "subA": "wheels_brakes",
+        "subB": "wheels_brakes",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 28,
+        "penetrationDepth_mm": 0.49,
+        "intersectSpan_mm": 22.768,
+        "worldPoint": [
+          782.8,
+          350,
+          -1302.51
+        ]
+      },
+      {
+        "partA": "bearing_FL",
+        "partB": "bridge_FL",
+        "subA": "wheels_brakes",
+        "subB": "wheels_brakes",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 28,
+        "penetrationDepth_mm": 0.49,
+        "intersectSpan_mm": 22.768,
+        "worldPoint": [
+          792.8,
+          342,
+          1302.51
+        ]
+      },
+      {
+        "partA": "pushrod_FR",
+        "partB": "pushAdjuster0_FR",
+        "subA": "front_suspension",
+        "subB": "front_suspension",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 108,
+        "penetrationDepth_mm": 0.295,
+        "intersectSpan_mm": 24.601,
+        "worldPoint": [
+          -526.13,
+          285.61,
+          1415.41
+        ]
+      },
+      {
+        "partA": "pushrod_FR",
+        "partB": "pushAdjuster1_FR",
+        "subA": "front_suspension",
+        "subB": "front_suspension",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 108,
+        "penetrationDepth_mm": 0.295,
+        "intersectSpan_mm": 24.605,
+        "worldPoint": [
+          -382.29,
+          516.94,
+          1415.41
+        ]
+      },
+      {
+        "partA": "pushrod_RR",
+        "partB": "pushAdjuster0_RR",
+        "subA": "rear_suspension",
+        "subB": "rear_suspension",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 108,
+        "penetrationDepth_mm": 0.295,
+        "intersectSpan_mm": 24.601,
+        "worldPoint": [
+          -526.13,
+          293.61,
+          -1429.59
+        ]
+      },
+      {
+        "partA": "pushrod_RR",
+        "partB": "pushAdjuster1_RR",
+        "subA": "rear_suspension",
+        "subB": "rear_suspension",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 108,
+        "penetrationDepth_mm": 0.295,
+        "intersectSpan_mm": 24.605,
+        "worldPoint": [
+          -382.29,
+          524.94,
+          -1429.59
+        ]
+      },
+      {
+        "partA": "pushrod_FL",
+        "partB": "pushAdjuster1_FL",
+        "subA": "front_suspension",
+        "subB": "front_suspension",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 108,
+        "penetrationDepth_mm": 0.295,
+        "intersectSpan_mm": 24.605,
+        "worldPoint": [
+          382.29,
+          516.94,
+          1415.41
+        ]
+      },
+      {
+        "partA": "pushrod_FL",
+        "partB": "pushAdjuster0_FL",
+        "subA": "front_suspension",
+        "subB": "front_suspension",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 108,
+        "penetrationDepth_mm": 0.295,
+        "intersectSpan_mm": 24.601,
+        "worldPoint": [
+          526.13,
+          285.61,
+          1415.41
+        ]
+      },
+      {
+        "partA": "pushrod_RL",
+        "partB": "pushAdjuster1_RL",
+        "subA": "rear_suspension",
+        "subB": "rear_suspension",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 108,
+        "penetrationDepth_mm": 0.295,
+        "intersectSpan_mm": 24.605,
+        "worldPoint": [
+          382.29,
+          524.94,
+          -1429.59
+        ]
+      },
+      {
+        "partA": "pushrod_RL",
+        "partB": "pushAdjuster0_RL",
+        "subA": "rear_suspension",
+        "subB": "rear_suspension",
+        "catA": "part",
+        "catB": "part",
+        "severity": "moderate",
+        "contained": false,
+        "pierceTriPairs": 108,
+        "penetrationDepth_mm": 0.295,
+        "intersectSpan_mm": 24.601,
+        "worldPoint": [
+          526.13,
+          293.61,
+          -1429.59
+        ]
+      },
+      {
+        "partA": "bedplate",
+        "partB": "timingChest",
+        "subA": "powertrain_v12",
+        "subB": "powertrain_v12",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 31,
+        "penetrationDepth_mm": 0.1,
+        "intersectSpan_mm": 138.98,
+        "worldPoint": [
+          76,
+          222,
+          -490.5
+        ]
+      },
+      {
+        "partA": "radiator",
+        "partB": "headerTank-1",
+        "subA": "cooling_thermal",
+        "subB": "cooling_thermal",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 52,
+        "penetrationDepth_mm": 0.07,
+        "intersectSpan_mm": 646.992,
+        "worldPoint": [
+          320.94,
+          292.82,
+          1761.77
+        ]
+      },
+      {
+        "partA": "radiator",
+        "partB": "headerTank1",
+        "subA": "cooling_thermal",
+        "subB": "cooling_thermal",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 52,
+        "penetrationDepth_mm": 0.07,
+        "intersectSpan_mm": 646.992,
+        "worldPoint": [
+          321.06,
+          442.94,
+          1801.71
+        ]
+      },
+      {
+        "partA": "rocker_FL",
+        "partB": "pushrod_FL",
+        "subA": "front_suspension",
+        "subB": "front_suspension",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 34,
+        "penetrationDepth_mm": 0.056,
+        "intersectSpan_mm": 12.823,
+        "worldPoint": [
+          362.92,
+          544.22,
+          1422.5
+        ]
+      },
+      {
+        "partA": "rocker_RL",
+        "partB": "pushrod_RL",
+        "subA": "rear_suspension",
+        "subB": "rear_suspension",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 34,
+        "penetrationDepth_mm": 0.056,
+        "intersectSpan_mm": 12.823,
+        "worldPoint": [
+          362.92,
+          552.22,
+          -1422.5
+        ]
+      }
+    ]
+  },
+  "audit2_supportNonPenetrating": {
+    "contactTolMm": 1.5,
+    "supportMode": "single_component",
+    "validRootCount": 4,
+    "validRootsSample": [
+      {
+        "index": 482,
+        "id": "tire_FL",
+        "type": "ground_y",
+        "gapMm": 0.432
+      },
+      {
+        "index": 508,
+        "id": "tire_FR",
+        "type": "ground_y",
+        "gapMm": 0.432
+      },
+      {
+        "index": 534,
+        "id": "tire_RL",
+        "type": "ground_y",
+        "gapMm": 0.418
+      },
+      {
+        "index": 560,
+        "id": "tire_RR",
+        "type": "ground_y",
+        "gapMm": 0.418
+      }
+    ],
+    "usedFallbackLargest": false,
+    "mainPartCount": 966,
+    "connectedToMainCount": 962,
+    "connectivityRatio": 0.9959,
+    "mainComponentCount": 5,
+    "contactEdges": 3073,
+    "skippedPenetratingEdges": 22,
+    "floatingCount": 4,
+    "floatingParts": [
+      {
+        "partId": "pushAdjuster1_RL",
+        "subassemblyId": "rear_suspension",
+        "category": "part",
+        "componentSize": 1,
+        "localContactDegree": 0,
+        "nearestMainPartId": "pushrod_RL",
+        "nearestGap_mm": 0.062
+      },
+      {
+        "partId": "pushAdjuster1_RR",
+        "subassemblyId": "rear_suspension",
+        "category": "part",
+        "componentSize": 1,
+        "localContactDegree": 0,
+        "nearestMainPartId": "pushrod_RR",
+        "nearestGap_mm": 0.062
+      },
+      {
+        "partId": "pushAdjuster0_FL",
+        "subassemblyId": "front_suspension",
+        "category": "part",
+        "componentSize": 1,
+        "localContactDegree": 0,
+        "nearestMainPartId": "pushrod_FL",
+        "nearestGap_mm": 0.06
+      },
+      {
+        "partId": "pushAdjuster0_FR",
+        "subassemblyId": "front_suspension",
+        "category": "part",
+        "componentSize": 1,
+        "localContactDegree": 0,
+        "nearestMainPartId": "pushrod_FR",
+        "nearestGap_mm": 0.06
+      }
+    ],
+    "externalManipulandumCount": 0,
+    "externalFloatingCount": 0,
+    "externalFloating": []
+  },
+  "audit2b_supportRaw": {
+    "contactTolMm": 1.5,
+    "supportMode": "single_component",
+    "validRootCount": 4,
+    "validRootsSample": [
+      {
+        "index": 482,
+        "id": "tire_FL",
+        "type": "ground_y",
+        "gapMm": 0.432
+      },
+      {
+        "index": 508,
+        "id": "tire_FR",
+        "type": "ground_y",
+        "gapMm": 0.432
+      },
+      {
+        "index": 534,
+        "id": "tire_RL",
+        "type": "ground_y",
+        "gapMm": 0.418
+      },
+      {
+        "index": 560,
+        "id": "tire_RR",
+        "type": "ground_y",
+        "gapMm": 0.418
+      }
+    ],
+    "usedFallbackLargest": false,
+    "mainPartCount": 966,
+    "connectedToMainCount": 966,
+    "connectivityRatio": 1,
+    "mainComponentCount": 1,
+    "contactEdges": 3095,
+    "skippedPenetratingEdges": 0,
+    "floatingCount": 0,
+    "floatingParts": [],
+    "externalManipulandumCount": 0,
+    "externalFloatingCount": 0,
+    "externalFloating": []
+  },
+  "audit3_motionSweep": [
+    {
+      "pose": "motion_mid",
+      "totalPenetratingPairs": 24,
+      "bySeverity": {
+        "severe": 1,
+        "moderate": 20,
+        "minor": 3
+      },
+      "maxPenetrationDepth_mm": 3.137,
+      "newDynamicCollisionsCount": 2,
+      "newDynamicCollisionsTop10": [
+        {
+          "partA": "rocker_FR",
+          "partB": "pushrod_FR",
+          "subA": "front_suspension",
+          "subB": "front_suspension",
+          "catA": "part",
+          "catB": "part",
+          "severity": "moderate",
+          "contained": false,
+          "pierceTriPairs": 50,
+          "penetrationDepth_mm": 0.312,
+          "intersectSpan_mm": 14.055,
+          "worldPoint": [
+            -362.58,
+            553.24,
+            1428.84
+          ]
+        },
+        {
+          "partA": "rocker_RR",
+          "partB": "pushrod_RR",
+          "subA": "rear_suspension",
+          "subB": "rear_suspension",
+          "catA": "part",
+          "catB": "part",
+          "severity": "moderate",
+          "contained": false,
+          "pierceTriPairs": 50,
+          "penetrationDepth_mm": 0.312,
+          "intersectSpan_mm": 14.055,
+          "worldPoint": [
+            -362.58,
+            561.24,
+            -1416.16
+          ]
+        }
+      ],
+      "floatingCount": 966,
+      "floatingDeltaVsStatic": 966
+    },
+    {
+      "pose": "motion_extreme",
+      "totalPenetratingPairs": 24,
+      "bySeverity": {
+        "severe": 1,
+        "moderate": 16,
+        "minor": 7
+      },
+      "maxPenetrationDepth_mm": 3.137,
+      "newDynamicCollisionsCount": 4,
+      "newDynamicCollisionsTop10": [
+        {
+          "partA": "damper_FR",
+          "partB": "coil_FR",
+          "subA": "front_suspension",
+          "subB": "front_suspension",
+          "catA": "part",
+          "catB": "part",
+          "severity": "minor",
+          "contained": false,
+          "pierceTriPairs": 5,
+          "penetrationDepth_mm": 0.056,
+          "intersectSpan_mm": 0.302,
+          "worldPoint": [
+            -85.23,
+            585.9,
+            1423.17
+          ]
+        },
+        {
+          "partA": "damper_RR",
+          "partB": "coil_RR",
+          "subA": "rear_suspension",
+          "subB": "rear_suspension",
+          "catA": "part",
+          "catB": "part",
+          "severity": "minor",
+          "contained": false,
+          "pierceTriPairs": 5,
+          "penetrationDepth_mm": 0.056,
+          "intersectSpan_mm": 0.302,
+          "worldPoint": [
+            -85.23,
+            593.9,
+            -1421.83
+          ]
+        },
+        {
+          "partA": "damper_FL",
+          "partB": "coil_FL",
+          "subA": "front_suspension",
+          "subB": "front_suspension",
+          "catA": "part",
+          "catB": "part",
+          "severity": "minor",
+          "contained": false,
+          "pierceTriPairs": 5,
+          "penetrationDepth_mm": 0.056,
+          "intersectSpan_mm": 0.302,
+          "worldPoint": [
+            85.65,
+            631.64,
+            1423.17
+          ]
+        },
+        {
+          "partA": "damper_RL",
+          "partB": "coil_RL",
+          "subA": "rear_suspension",
+          "subB": "rear_suspension",
+          "catA": "part",
+          "catB": "part",
+          "severity": "minor",
+          "contained": false,
+          "pierceTriPairs": 5,
+          "penetrationDepth_mm": 0.056,
+          "intersectSpan_mm": 0.302,
+          "worldPoint": [
+            85.65,
+            639.64,
+            -1421.83
+          ]
+        }
+      ],
+      "floatingCount": 966,
+      "floatingDeltaVsStatic": 966
+    }
+  ],
+  "audit4_explodedView": {
+    "perStepSummary": [
+      {
+        "t": 0.1,
+        "totalCollisions": 17,
+        "nonNestedCollisions": 13,
+        "nestedStillColliding": 4,
+        "maxDepth_mm": 0.581
+      },
+      {
+        "t": 0.35,
+        "totalCollisions": 9,
+        "nonNestedCollisions": 9,
+        "nestedStillColliding": 0,
+        "maxDepth_mm": 0.295
+      },
+      {
+        "t": 0.65,
+        "totalCollisions": 1,
+        "nonNestedCollisions": 1,
+        "nestedStillColliding": 0,
+        "maxDepth_mm": 0.1
+      },
+      {
+        "t": 1,
+        "totalCollisions": 0,
+        "nonNestedCollisions": 0,
+        "nestedStillColliding": 0,
+        "maxDepth_mm": 0
+      }
+    ],
+    "roundtripZeroDrift_mm": 0,
+    "finalState_t1": {
+      "totalCollisions": 0,
+      "nonNestedCollisions": 0,
+      "nestedStillColliding": 0,
+      "crowdedUnderMinSepCount": 0,
+      "minFinalSepMm": 3,
+      "topFinalCollisions": [],
+      "topCrowdedPairs": []
+    },
+    "midSweep_nonNestedCollisionsCount": 13,
+    "topMidNonNestedCollisions": [
+      {
+        "t": 0.1,
+        "partA": "bearing_FR",
+        "partB": "bridge_FR",
+        "subA": "wheels_brakes",
+        "subB": "wheels_brakes",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.49,
+        "pierceTriPairs": 28,
+        "worldPoint": [
+          -792.8,
+          342,
+          1302.51
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "bearing_RR",
+        "partB": "bridge_RR",
+        "subA": "wheels_brakes",
+        "subB": "wheels_brakes",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.49,
+        "pierceTriPairs": 28,
+        "worldPoint": [
+          -782.8,
+          350,
+          -1302.51
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "bearing_RL",
+        "partB": "bridge_RL",
+        "subA": "wheels_brakes",
+        "subB": "wheels_brakes",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.49,
+        "pierceTriPairs": 28,
+        "worldPoint": [
+          782.8,
+          350,
+          -1302.51
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "bearing_FL",
+        "partB": "bridge_FL",
+        "subA": "wheels_brakes",
+        "subB": "wheels_brakes",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.49,
+        "pierceTriPairs": 28,
+        "worldPoint": [
+          792.8,
+          342,
+          1302.51
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "pushrod_FR",
+        "partB": "pushAdjuster0_FR",
+        "subA": "front_suspension",
+        "subB": "front_suspension",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.295,
+        "pierceTriPairs": 108,
+        "worldPoint": [
+          -526.13,
+          285.61,
+          1415.41
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "pushrod_FR",
+        "partB": "pushAdjuster1_FR",
+        "subA": "front_suspension",
+        "subB": "front_suspension",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.295,
+        "pierceTriPairs": 108,
+        "worldPoint": [
+          -382.29,
+          516.94,
+          1415.41
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "pushrod_RR",
+        "partB": "pushAdjuster0_RR",
+        "subA": "rear_suspension",
+        "subB": "rear_suspension",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.295,
+        "pierceTriPairs": 108,
+        "worldPoint": [
+          -526.13,
+          293.61,
+          -1429.59
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "pushrod_RR",
+        "partB": "pushAdjuster1_RR",
+        "subA": "rear_suspension",
+        "subB": "rear_suspension",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.295,
+        "pierceTriPairs": 108,
+        "worldPoint": [
+          -382.29,
+          524.94,
+          -1429.59
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "pushrod_FL",
+        "partB": "pushAdjuster1_FL",
+        "subA": "front_suspension",
+        "subB": "front_suspension",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.295,
+        "pierceTriPairs": 108,
+        "worldPoint": [
+          382.29,
+          516.94,
+          1415.41
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "pushrod_FL",
+        "partB": "pushAdjuster0_FL",
+        "subA": "front_suspension",
+        "subB": "front_suspension",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.295,
+        "pierceTriPairs": 108,
+        "worldPoint": [
+          526.13,
+          285.61,
+          1415.41
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "pushrod_RL",
+        "partB": "pushAdjuster1_RL",
+        "subA": "rear_suspension",
+        "subB": "rear_suspension",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.295,
+        "pierceTriPairs": 108,
+        "worldPoint": [
+          382.29,
+          524.94,
+          -1429.59
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "pushrod_RL",
+        "partB": "pushAdjuster0_RL",
+        "subA": "rear_suspension",
+        "subB": "rear_suspension",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.295,
+        "pierceTriPairs": 108,
+        "worldPoint": [
+          526.13,
+          293.61,
+          -1429.59
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "bedplate",
+        "partB": "timingChest",
+        "subA": "powertrain_v12",
+        "subB": "powertrain_v12",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.1,
+        "pierceTriPairs": 31,
+        "worldPoint": [
+          76,
+          222,
+          -490.5
+        ]
+      }
+    ],
+    "midSweep_nestedCollisionsCount": 4,
+    "topMidNestedCollisions": [
+      {
+        "t": 0.1,
+        "partA": "lock_RR",
+        "partB": "hub_RR",
+        "subA": "wheels_brakes",
+        "subB": "wheels_brakes",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": true,
+        "penetrationDepth_mm": 0.581,
+        "pierceTriPairs": 256,
+        "worldPoint": [
+          -979,
+          357.18,
+          -1320.87
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "lock_FR",
+        "partB": "hub_FR",
+        "subA": "wheels_brakes",
+        "subB": "wheels_brakes",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": true,
+        "penetrationDepth_mm": 0.581,
+        "pierceTriPairs": 256,
+        "worldPoint": [
+          -965,
+          349.18,
+          1379.13
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "lock_RL",
+        "partB": "hub_RL",
+        "subA": "wheels_brakes",
+        "subB": "wheels_brakes",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": true,
+        "penetrationDepth_mm": 0.581,
+        "pierceTriPairs": 256,
+        "worldPoint": [
+          979,
+          379.13,
+          -1342.82
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "lock_FL",
+        "partB": "hub_FL",
+        "subA": "wheels_brakes",
+        "subB": "wheels_brakes",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": true,
+        "penetrationDepth_mm": 0.581,
+        "pierceTriPairs": 256,
+        "worldPoint": [
+          965,
+          371.13,
+          1357.18
+        ]
+      }
+    ],
+    "standaloneAudits": [
+      {
+        "scope": "powertrain_v12",
+        "partCount": 238,
+        "finalCollisions": 0,
+        "maxDepth_mm": 0,
+        "topCollisions": []
+      },
+      {
+        "scope": "transaxle_drivetrain",
+        "partCount": 102,
+        "finalCollisions": 0,
+        "maxDepth_mm": 0,
+        "topCollisions": []
+      },
+      {
+        "scope": "front_suspension",
+        "partCount": 75,
+        "finalCollisions": 0,
+        "maxDepth_mm": 0,
+        "topCollisions": []
+      }
+    ]
+  }
+}

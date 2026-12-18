@@ -1,0 +1,397 @@
+{
+  "verifierVersion": "mech-verifier/v3.1",
+  "timestamp": "2026-12-18T06:53:05.785Z",
+  "projects": [
+    {
+      "project": "pyro-600",
+      "profileId": "appliance-thermal",
+      "status": "VALID",
+      "Q": 89.9,
+      "reward": 0.899,
+      "accepted": false,
+      "gatesPassed": "6 / 7",
+      "failedGates": [
+        "G.static_zero_severe_penetration"
+      ],
+      "parts": 384,
+      "uniquePNs": 191,
+      "tris": 242742,
+      "watertight": "383/384",
+      "nonManifoldParts": 11,
+      "invertedWindingCount": 0,
+      "degenerateTris": 80,
+      "staticPenTotal": 15,
+      "staticPenSevere": 4,
+      "maxPenDepthMm": 1.78,
+      "floatingNonPen": 0,
+      "floatingRaw": 0,
+      "explodeT1Collisions": 0,
+      "explodeMidNonNested": 15,
+      "roundtripDriftMm": 0,
+      "drawCalls": 1093,
+      "pbrFamilies": 6,
+      "fgCoverage": 0.3844,
+      "topChannelLoss": [
+        {
+          "channel": "contact_penetration",
+          "ptsLost": 4
+        },
+        {
+          "channel": "geometry_form",
+          "ptsLost": 2.4
+        },
+        {
+          "channel": "spatial_layout",
+          "ptsLost": 2
+        }
+      ]
+    },
+    {
+      "project": "cryo-pro-720",
+      "profileId": "appliance-thermal",
+      "status": "VALID",
+      "Q": 86,
+      "reward": 0.86,
+      "accepted": true,
+      "gatesPassed": "7 / 7",
+      "failedGates": [],
+      "parts": 405,
+      "uniquePNs": 239,
+      "tris": 188934,
+      "watertight": "401/405",
+      "nonManifoldParts": 25,
+      "invertedWindingCount": 0,
+      "degenerateTris": 8,
+      "staticPenTotal": 2,
+      "staticPenSevere": 0,
+      "maxPenDepthMm": 0.219,
+      "floatingNonPen": 0,
+      "floatingRaw": 0,
+      "explodeT1Collisions": 0,
+      "explodeMidNonNested": 2,
+      "roundtripDriftMm": 0,
+      "drawCalls": 1364,
+      "pbrFamilies": 6,
+      "fgCoverage": 0.2093,
+      "topChannelLoss": [
+        {
+          "channel": "geometry_form",
+          "ptsLost": 4
+        },
+        {
+          "channel": "spatial_layout",
+          "ptsLost": 3.4
+        },
+        {
+          "channel": "ui_workbench",
+          "ptsLost": 3
+        }
+      ]
+    },
+    {
+      "project": "aero-h400",
+      "profileId": "aircraft-rotorcraft",
+      "status": "VALID",
+      "Q": 85.06,
+      "reward": 0.8506,
+      "accepted": false,
+      "gatesPassed": "5 / 7",
+      "failedGates": [
+        "G.zero_floating_parts",
+        "G.dag_and_topology_integrity"
+      ],
+      "parts": 693,
+      "uniquePNs": 354,
+      "tris": 669368,
+      "watertight": "691/693",
+      "nonManifoldParts": 42,
+      "invertedWindingCount": 1,
+      "degenerateTris": 120,
+      "staticPenTotal": 29,
+      "staticPenSevere": 0,
+      "maxPenDepthMm": 0.716,
+      "floatingNonPen": 4,
+      "floatingRaw": 0,
+      "explodeT1Collisions": 0,
+      "explodeMidNonNested": 22,
+      "roundtripDriftMm": 0,
+      "drawCalls": 111,
+      "pbrFamilies": 6,
+      "fgCoverage": 0.1789,
+      "topChannelLoss": [
+        {
+          "channel": "geometry_form",
+          "ptsLost": 5
+        },
+        {
+          "channel": "contact_penetration",
+          "ptsLost": 4.25
+        },
+        {
+          "channel": "spatial_layout",
+          "ptsLost": 3.5
+        }
+      ]
+    },
+    {
+      "project": "aegis-m2a",
+      "profileId": "ground-vehicle",
+      "status": "VALID",
+      "Q": 89.79,
+      "reward": 0.8979,
+      "accepted": false,
+      "gatesPassed": "6 / 7",
+      "failedGates": [
+        "G.dag_and_topology_integrity"
+      ],
+      "parts": 904,
+      "uniquePNs": 308,
+      "tris": 1160356,
+      "watertight": "897/904",
+      "nonManifoldParts": 158,
+      "invertedWindingCount": 0,
+      "degenerateTris": 204952,
+      "staticPenTotal": 16,
+      "staticPenSevere": 0,
+      "maxPenDepthMm": 0.5,
+      "floatingNonPen": 0,
+      "floatingRaw": 0,
+      "explodeT1Collisions": 0,
+      "explodeMidNonNested": 2,
+      "roundtripDriftMm": 0,
+      "drawCalls": 1957,
+      "pbrFamilies": 6,
+      "fgCoverage": 0.2285,
+      "topChannelLoss": [
+        {
+          "channel": "geometry_form",
+          "ptsLost": 5
+        },
+        {
+          "channel": "contact_penetration",
+          "ptsLost": 2.25
+        },
+        {
+          "channel": "spatial_layout",
+          "ptsLost": 0.4
+        }
+      ]
+    },
+    {
+      "project": "apex-v12-v3",
+      "profileId": "ground-vehicle",
+      "status": "VALID",
+      "Q": 77.89,
+      "reward": 0.7789,
+      "accepted": false,
+      "gatesPassed": "4 / 7",
+      "failedGates": [
+        "G.static_zero_severe_penetration",
+        "G.zero_floating_parts",
+        "G.dag_and_topology_integrity"
+      ],
+      "parts": 966,
+      "uniquePNs": 370,
+      "tris": 1233184,
+      "watertight": "965/966",
+      "nonManifoldParts": 16,
+      "invertedWindingCount": 21,
+      "degenerateTris": 24684,
+      "staticPenTotal": 24,
+      "staticPenSevere": 7,
+      "maxPenDepthMm": 6.356,
+      "floatingNonPen": 4,
+      "floatingRaw": 0,
+      "explodeT1Collisions": 0,
+      "explodeMidNonNested": 19,
+      "roundtripDriftMm": 0,
+      "drawCalls": 8235,
+      "pbrFamilies": 6,
+      "fgCoverage": 0.2524,
+      "topChannelLoss": [
+        {
+          "channel": "contact_penetration",
+          "ptsLost": 8.75
+        },
+        {
+          "channel": "geometry_form",
+          "ptsLost": 5
+        },
+        {
+          "channel": "spatial_layout",
+          "ptsLost": 3
+        }
+      ]
+    },
+    {
+      "project": "hyperion-bc09",
+      "profileId": "spacecraft-starship",
+      "status": "VALID",
+      "Q": 94.56,
+      "reward": 0.9456,
+      "accepted": true,
+      "gatesPassed": "7 / 7",
+      "failedGates": [],
+      "parts": 561,
+      "uniquePNs": 268,
+      "tris": 953624,
+      "watertight": "561/561",
+      "nonManifoldParts": 6,
+      "invertedWindingCount": 0,
+      "degenerateTris": 0,
+      "staticPenTotal": 0,
+      "staticPenSevere": 0,
+      "maxPenDepthMm": 0,
+      "floatingNonPen": 0,
+      "floatingRaw": 0,
+      "explodeT1Collisions": 0,
+      "explodeMidNonNested": 0,
+      "roundtripDriftMm": 0,
+      "drawCalls": 131,
+      "pbrFamilies": 5,
+      "fgCoverage": 0.2144,
+      "topChannelLoss": [
+        {
+          "channel": "ui_workbench",
+          "ptsLost": 2
+        },
+        {
+          "channel": "geometry_form",
+          "ptsLost": 2
+        },
+        {
+          "channel": "spatial_layout",
+          "ptsLost": 0.5
+        }
+      ]
+    },
+    {
+      "project": "apex-f1r",
+      "profileId": "ground-vehicle",
+      "status": "VALID",
+      "Q": 88.86,
+      "reward": 0.8886,
+      "accepted": true,
+      "gatesPassed": "7 / 7",
+      "failedGates": [],
+      "parts": 557,
+      "uniquePNs": 219,
+      "tris": 866256,
+      "watertight": "557/557",
+      "nonManifoldParts": 4,
+      "invertedWindingCount": 0,
+      "degenerateTris": 0,
+      "staticPenTotal": 24,
+      "staticPenSevere": 0,
+      "maxPenDepthMm": 0.486,
+      "floatingNonPen": 0,
+      "floatingRaw": 0,
+      "explodeT1Collisions": 0,
+      "explodeMidNonNested": 21,
+      "roundtripDriftMm": 0,
+      "drawCalls": 81,
+      "pbrFamilies": 7,
+      "fgCoverage": 0.2373,
+      "topChannelLoss": [
+        {
+          "channel": "ui_workbench",
+          "ptsLost": 4
+        },
+        {
+          "channel": "spatial_layout",
+          "ptsLost": 3.5
+        },
+        {
+          "channel": "contact_penetration",
+          "ptsLost": 2.25
+        }
+      ]
+    },
+    {
+      "project": "kestrel-er12",
+      "profileId": "mech-weapon-gear",
+      "status": "VALID",
+      "Q": 91.69,
+      "reward": 0.9169,
+      "accepted": true,
+      "gatesPassed": "7 / 7",
+      "failedGates": [],
+      "parts": 384,
+      "uniquePNs": 154,
+      "tris": 435832,
+      "watertight": "384/384",
+      "nonManifoldParts": 3,
+      "invertedWindingCount": 0,
+      "degenerateTris": 0,
+      "staticPenTotal": 0,
+      "staticPenSevere": 0,
+      "maxPenDepthMm": 0,
+      "floatingNonPen": 0,
+      "floatingRaw": 0,
+      "explodeT1Collisions": 0,
+      "explodeMidNonNested": 0,
+      "roundtripDriftMm": 0,
+      "drawCalls": 397,
+      "pbrFamilies": 6,
+      "fgCoverage": 0.2312,
+      "topChannelLoss": [
+        {
+          "channel": "spatial_layout",
+          "ptsLost": 2.5
+        },
+        {
+          "channel": "ui_workbench",
+          "ptsLost": 2
+        },
+        {
+          "channel": "lighting_shadow",
+          "ptsLost": 1.5
+        }
+      ]
+    },
+    {
+      "project": "hero-props-10",
+      "profileId": "hero-prop-kit",
+      "status": "VALID",
+      "Q": 84.82,
+      "reward": 0.8482,
+      "accepted": false,
+      "gatesPassed": "6 / 7",
+      "failedGates": [
+        "G.dag_and_topology_integrity"
+      ],
+      "parts": 638,
+      "uniquePNs": 192,
+      "tris": 1106552,
+      "watertight": "638/638",
+      "nonManifoldParts": 4,
+      "invertedWindingCount": 4,
+      "degenerateTris": 0,
+      "staticPenTotal": 28,
+      "staticPenSevere": 0,
+      "maxPenDepthMm": 0.24,
+      "floatingNonPen": 0,
+      "floatingRaw": 0,
+      "explodeT1Collisions": 0,
+      "explodeMidNonNested": 20,
+      "roundtripDriftMm": 0,
+      "drawCalls": 738,
+      "pbrFamilies": 7,
+      "fgCoverage": 0.1213,
+      "topChannelLoss": [
+        {
+          "channel": "spatial_layout",
+          "ptsLost": 3.5
+        },
+        {
+          "channel": "geometry_form",
+          "ptsLost": 3.4
+        },
+        {
+          "channel": "contact_penetration",
+          "ptsLost": 2.25
+        }
+      ]
+    }
+  ]
+}

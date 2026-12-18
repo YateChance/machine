@@ -1,0 +1,16 @@
+{
+  "status": "VALID",
+  "reward": 0.86,
+  "Q": 86,
+  "accepted": true,
+  "training_mask": 1,
+  "failedGates": [],
+  "profileId": "appliance-thermal",
+  "mode": "objective_only",
+  "bindings": {
+    "rubric_sha256": "a12cb77eab193ff0bbadd4019cd1c96d9aa62cde503975a2520c8ceaec5b65c7",
+    "artifact_sha256": "fb37bd0126bb96669369b2a5a1b33921abff2d8e27bd93cc9b53e7a5b30053c6",
+    "contact_sheet_sha256": "8d19693cd436e4cfd6fc1c6e8951df876df506da1a0b51dbada8d07f58c135ef",
+    "judge_model": null
+  }
+}

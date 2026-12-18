@@ -1,0 +1,135 @@
+{
+  "verifierVersion": "mech-verifier-browser/v3.0",
+  "htmlPath": "/root/autodl-tmp/aero-h400-cad-codex/dist/index.html",
+  "profileId": "aircraft-rotorcraft",
+  "backend": "auto",
+  "hardware": true,
+  "rendererName": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4080 SUPER (0x00002702)), NVIDIA)",
+  "offlineBytes": 2335768,
+  "sha256": "4496a8d8fe0df38b4d56381bedc1f7d9b4e7673686c0f1e7d877c81030be36f5",
+  "runtimeSec": 20.4,
+  "confirmedInvalid": false,
+  "layer0Gates": {
+    "build_and_load": true,
+    "non_blank_webgl": true,
+    "scene_canvas_binding": true,
+    "anti_billboard_3d": true,
+    "finite_geometry": true
+  },
+  "consoleErrors": [],
+  "pageErrors": [],
+  "externalRequests": [],
+  "antiCheatProofs": {
+    "heroStdev": 48.555,
+    "glHook": {
+      "drawCalls": 471,
+      "instancedCalls": 0,
+      "trianglesEst": 630
+    },
+    "hideRootDiff": {
+      "meanAbsDiff": 18.592,
+      "changedPixels": 10306,
+      "changedRatio": 0.1789
+    },
+    "orbitParallaxDiff": {
+      "meanAbsDiff": 26.869,
+      "changedPixels": 16186,
+      "changedRatio": 0.281
+    },
+    "sceneSpan3D": [
+      10251.551,
+      3226.259,
+      12959.371
+    ],
+    "minToMaxSpanRatio": 0.249
+  },
+  "liveScene": {
+    "partsCount": 693,
+    "subassemblies": [
+      "main_rotor_hub",
+      "swashplate_controls",
+      "main_gearbox",
+      "turboshaft_engine",
+      "tail_drive_rotor",
+      "landing_skids_fuel",
+      "airframe_keel",
+      "fuselage_cowlings",
+      "cockpit_interior"
+    ],
+    "meshes": 3093,
+    "instancedMeshes": 0,
+    "rendererDrawCalls": 111,
+    "rendererTriangles": 1643156,
+    "drawCallWarnThreshold": 2500,
+    "drawCallExceeded": false,
+    "fontsLoaded": 3,
+    "pbrAudit": {
+      "materialsTotal": 19,
+      "full6ChFamilies": 6,
+      "fiveChFamilies": 0,
+      "scalarOnlyMaterials": 7,
+      "clearcoatMax": 0.79,
+      "transmissionCount": 1,
+      "doubleSideCount": 15
+    },
+    "uvAudit": {
+      "tris": 384370,
+      "missing": 0,
+      "nonFinite": 0,
+      "degenerate": 12
+    }
+  },
+  "interactiveProofs": {
+    "explodeVisualDiff": {
+      "meanAbsDiff": 23.688,
+      "changedPixels": 16380,
+      "changedRatio": 0.2844
+    },
+    "roundtripVisualDiff": {
+      "meanAbsDiff": 0,
+      "changedPixels": 0,
+      "changedRatio": 0
+    },
+    "sectionMode": "section",
+    "sectionVisualDiff": {
+      "meanAbsDiff": 9.409,
+      "changedPixels": 7414,
+      "changedRatio": 0.1287
+    },
+    "workbenchMode": "quad",
+    "hasOrthoCamera": false,
+    "quadVisualDiff": {
+      "meanAbsDiff": 22.765,
+      "changedPixels": 15879,
+      "changedRatio": 0.2757
+    },
+    "clayCheck": {
+      "supported": true,
+      "meanAbsDiff": 9.806,
+      "changedPixels": 6015,
+      "changedRatio": 0.1044
+    }
+  },
+  "foregroundVisual": {
+    "maskMethod": "visibility_diff_exact",
+    "fgPixels": 10306,
+    "fgCoverage": 0.1789,
+    "bboxNorm": {
+      "minX": 0.078,
+      "minY": 0.139,
+      "maxX": 0.925,
+      "maxY": 0.8,
+      "widthFrac": 0.85,
+      "heightFrac": 0.667,
+      "aspectRatio": 2.267
+    },
+    "edgeClipped": false,
+    "tonalDynamicRange": 201.63,
+    "specularHighlightSpan": 62.56,
+    "microTextureLaplacian": 64.65
+  },
+  "evidence": {
+    "contactSheet": "/root/autodl-tmp/mech-verifier/audits_v3/aero-h400/evidence/contact_sheet.png",
+    "dir": "/root/autodl-tmp/mech-verifier/audits_v3/aero-h400/evidence"
+  }
+}

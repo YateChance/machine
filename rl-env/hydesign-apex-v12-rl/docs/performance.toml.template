@@ -1,0 +1,53 @@
+task_name = "assembly/apex-v12-gt"
+task_version = "1.0.0"
+domain = "3d design"
+task_type = "bug fix / add feature"
+scoring = "weighted_mean"
+threshold = 0.8
+agent_timeout_sec = 7200
+verifier_timeout_sec = 90
+network_mode = "no-network"
+image_digest = ""
+rubric_sha256 = ""
+archive_sha256 = ""
+run_date = ""
+reviewer = ""
+
+[[models]]
+model = ""
+revision = ""
+rollouts = 0
+valid = 0
+invalid = 0
+unresolved = 0
+accepted = 0
+mean_reward = ""
+pass_rate = ""
+mean_duration_sec = ""
+evidence = ""
+
+[[models]]
+model = ""
+revision = ""
+rollouts = 0
+valid = 0
+invalid = 0
+unresolved = 0
+accepted = 0
+mean_reward = ""
+pass_rate = ""
+mean_duration_sec = ""
+evidence = ""
+
+[[models]]
+model = ""
+revision = ""
+rollouts = 0
+valid = 0
+invalid = 0
+unresolved = 0
+accepted = 0
+mean_reward = ""
+pass_rate = ""
+mean_duration_sec = ""
+evidence = ""

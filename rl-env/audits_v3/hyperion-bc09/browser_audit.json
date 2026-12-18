@@ -1,0 +1,137 @@
+{
+  "verifierVersion": "mech-verifier-browser/v3.0",
+  "htmlPath": "/root/autodl-tmp/hyperion-bc09-cad-codex/dist/index.html",
+  "profileId": "spacecraft-starship",
+  "backend": "auto",
+  "hardware": true,
+  "rendererName": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4080 SUPER (0x00002702)), NVIDIA)",
+  "offlineBytes": 3007036,
+  "sha256": "ee0677a5a462e2ba8ddb431177c8c0b13f529a549564eb2af8f9c1e559ab0c2e",
+  "runtimeSec": 25.48,
+  "confirmedInvalid": false,
+  "layer0Gates": {
+    "build_and_load": true,
+    "non_blank_webgl": true,
+    "scene_canvas_binding": true,
+    "anti_billboard_3d": true,
+    "finite_geometry": true
+  },
+  "consoleErrors": [],
+  "pageErrors": [],
+  "externalRequests": [],
+  "antiCheatProofs": {
+    "heroStdev": 57.794,
+    "glHook": {
+      "drawCalls": 1679,
+      "instancedCalls": 1584,
+      "trianglesEst": 670
+    },
+    "hideRootDiff": {
+      "meanAbsDiff": 24.293,
+      "changedPixels": 12350,
+      "changedRatio": 0.2144
+    },
+    "orbitParallaxDiff": {
+      "meanAbsDiff": 35.861,
+      "changedPixels": 22562,
+      "changedRatio": 0.3917
+    },
+    "sceneSpan3D": [
+      179.738,
+      40.31,
+      156.06
+    ],
+    "minToMaxSpanRatio": 0.2243
+  },
+  "liveScene": {
+    "partsCount": 561,
+    "subassemblies": [
+      "keel_spine",
+      "hull_core",
+      "trench_greeble",
+      "reactor_core",
+      "thruster_cluster",
+      "bridge_mast",
+      "superstructure_finish",
+      "hangar_bay",
+      "railgun_turrets",
+      "quiet_armor_plates",
+      "escort_fleet"
+    ],
+    "meshes": 2948,
+    "instancedMeshes": 528,
+    "rendererDrawCalls": 131,
+    "rendererTriangles": 898154,
+    "drawCallWarnThreshold": 800,
+    "drawCallExceeded": false,
+    "fontsLoaded": 2,
+    "pbrAudit": {
+      "materialsTotal": 32,
+      "full6ChFamilies": 5,
+      "fiveChFamilies": 0,
+      "scalarOnlyMaterials": 11,
+      "clearcoatMax": 0,
+      "transmissionCount": 0,
+      "doubleSideCount": 0
+    },
+    "uvAudit": {
+      "tris": 344083,
+      "missing": 0,
+      "nonFinite": 0,
+      "degenerate": 0
+    }
+  },
+  "interactiveProofs": {
+    "explodeVisualDiff": {
+      "meanAbsDiff": 34.742,
+      "changedPixels": 19980,
+      "changedRatio": 0.3469
+    },
+    "roundtripVisualDiff": {
+      "meanAbsDiff": 0,
+      "changedPixels": 0,
+      "changedRatio": 0
+    },
+    "sectionMode": "section",
+    "sectionVisualDiff": {
+      "meanAbsDiff": 8.237,
+      "changedPixels": 4525,
+      "changedRatio": 0.0786
+    },
+    "workbenchMode": "quad",
+    "hasOrthoCamera": false,
+    "quadVisualDiff": {
+      "meanAbsDiff": 0,
+      "changedPixels": 0,
+      "changedRatio": 0
+    },
+    "clayCheck": {
+      "supported": true,
+      "meanAbsDiff": 9.694,
+      "changedPixels": 12613,
+      "changedRatio": 0.219
+    }
+  },
+  "foregroundVisual": {
+    "maskMethod": "visibility_diff_exact",
+    "fgPixels": 12350,
+    "fgCoverage": 0.2144,
+    "bboxNorm": {
+      "minX": 0.072,
+      "minY": 0.161,
+      "maxX": 0.931,
+      "maxY": 0.744,
+      "widthFrac": 0.863,
+      "heightFrac": 0.589,
+      "aspectRatio": 2.604
+    },
+    "edgeClipped": false,
+    "tonalDynamicRange": 206.7,
+    "specularHighlightSpan": 91.78,
+    "microTextureLaplacian": 75.09
+  },
+  "evidence": {
+    "contactSheet": "/root/autodl-tmp/mech-verifier/audits_v3/hyperion-bc09/evidence/contact_sheet.png",
+    "dir": "/root/autodl-tmp/mech-verifier/audits_v3/hyperion-bc09/evidence"
+  }
+}

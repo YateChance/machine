@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090e15">
+  <title>HYPERION BC-09 · Orbital CAD</title>
+  <style>/*STYLES*/</style>
+</head>
+<body>
+  <main id="viewport"><canvas id="model" aria-label="HYPERION 战列巡洋舰三维装配视图"></canvas></main>
+  <div id="interface">
+    <header>
+      <div class="brand">
+        <svg viewBox="0 0 43 36" width="40" height="34" fill="currentColor" aria-hidden="true"><path d="M2 29 17 4h8L10 29Zm12 0L29 4h8L22 29Zm12 0 9-15 5 8-4.2 7Z"/></svg>
+        <span>ORBITAL</span><i></i><small>装配工作台</small>
+      </div>
+      <nav id="shading" aria-label="渲染模式">
+        <button data-style="pbr_clean" aria-pressed="true"><i class="swatch pbr"></i>PBR</button>
+        <button data-style="clay"><i class="swatch clay"></i>Clay</button>
+        <button data-style="zebra"><i class="swatch zebra"></i>Zebra</button>
+        <button data-style="matcap"><i class="swatch matcap"></i>MatCap</button>
+      </nav>
+      <nav class="utilities">
+        <button id="tree" title="总成列表 (C)" aria-expanded="false"><i data-icon="layers"></i><span>总成列表</span></button>
+        <i class="rule"></i>
+        <button id="theme" title="切换明暗主题" aria-label="切换明暗主题" data-icon="sun"></button>
+        <button id="fullscreen" title="全屏 (F)" aria-label="全屏" data-icon="fullscreen"></button>
+      </nav>
+    </header>
+    <section class="identity">
+      <div class="overline"><i></i> BATTLECRUISER <span>/</span> 战列巡洋舰</div>
+      <div class="designation"><h1>HYPERION</h1><b>BC-09</b></div>
+      <div class="metadata"><i data-icon="size"></i><span id="dimensions"></span><i class="rule"></i><i data-icon="cube"></i><span id="count"></span><i class="rule"></i><i data-icon="stack"></i><span id="groups"></span></div>
+      <nav id="mission" aria-label="展示选项">
+        <button id="fleet" title="切换护航编队"><i data-icon="fleet"></i>编队</button>
+        <button id="armor" title="装甲：完整、半透、隐藏"><i data-icon="shield"></i><span>装甲</span></button>
+        <button id="plume" title="切换推进器羽流"><i data-icon="plume"></i>羽流</button>
+        <button id="orbit" title="播放或暂停 360° 转台"><i data-icon="orbit"></i>转台</button>
+      </nav>
+    </section>
+    <div class="compass" id="compass" aria-label="坐标方向"></div>
+    <nav class="tools panel" aria-label="视图工具">
+      <button id="home" title="初始视角 (H)" aria-label="初始视角" data-icon="home"></button>
+      <button id="fit" title="适合窗口" aria-label="适合窗口" data-icon="fit"></button>
+      <i></i>
+      <button id="plus" title="放大" aria-label="放大" data-icon="plus"></button>
+      <button id="minus" title="缩小" aria-label="缩小" data-icon="minus"></button>
+    </nav>
+    <div class="dock">
+      <section class="views">
+        <div class="section-label"><i data-icon="camera"></i>预设视角</div>
+        <div id="presets"></div>
+      </section>
+      <section id="controls" class="panel">
+        <div class="control-title"><i data-icon="sliders"></i><strong>装配控制</strong><span class="spacer"></span>
+          <button id="reset" title="复位装配 (R)" aria-label="复位装配" data-icon="reset"></button>
+          <i class="rule"></i><button id="more" title="更多运动参数" aria-label="更多运动参数" aria-expanded="false" data-icon="up"></button>
+        </div>
+        <div id="ranges"></div>
+      </section>
+    </div>
+    <footer>
+      <div class="hints"><i data-icon="mouse-left"></i>旋转 <i data-icon="mouse-right"></i>平移 <i data-icon="mouse-wheel"></i>缩放</div>
+      <div class="mobile-hint">单指旋转 · 双指缩放与平移</div>
+      <div class="readout"><i></i><span id="status">已装配</span><span class="rule"></span><span id="scale"></span><div id="scaleRule"></div></div>
+    </footer>
+    <aside class="panel" id="systems" hidden>
+      <div class="control-title"><i data-icon="layers"></i><strong>总成列表</strong><span class="spacer"></span><button id="closeTree" title="关闭" aria-label="关闭" data-icon="close"></button></div>
+      <label class="search"><i data-icon="search"></i><input id="filter" placeholder="搜索总成或零件" autocomplete="off"></label>
+      <div id="systemRows"></div>
+      <div class="actions"><button id="reveal">显示全部</button><button id="section"><i data-icon="cut"></i>剖切</button></div>
+      <div id="slice" hidden><select aria-label="剖切方向"><option>X</option><option>Y</option><option selected>Z</option></select><input type="range" min="-100" max="100" value="0" aria-label="剖面偏移"></div>
+    </aside>
+    <div class="panel" id="selection" hidden><div><strong></strong><small></small></div><button data-icon="close" aria-label="取消选择"></button></div>
+  </div>
+  <script>/*MODULE*/</script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "status": "VALID",
+  "reward": 0.9089,
+  "Q": 90.89,
+  "accepted": true,
+  "training_mask": 1,
+  "failedGates": [],
+  "profileId": "ground-vehicle",
+  "mode": "objective_only"
+}

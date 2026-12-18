@@ -1,0 +1,107 @@
+{
+  "ok": false,
+  "passed": 12,
+  "total": 13,
+  "taskDir": "/root/autodl-tmp/mech-verifier/rl_tasks/apex-f1r-repair",
+  "timestamp": "2026-12-18T11:10:36.298Z",
+  "results": [
+    {
+      "case": "before_starter",
+      "pass": true,
+      "expected": "exit=0, VALID, accepted=false",
+      "actual": "exit=0, status=VALID, Q=79.53, failed=[\"G.zero_floating_parts\",\"G.explode_zero_collision\"]",
+      "elapsedSec": 110.68,
+      "Q": 79.53,
+      "failedGates": [
+        "G.zero_floating_parts",
+        "G.explode_zero_collision"
+      ]
+    },
+    {
+      "case": "oracle",
+      "pass": true,
+      "expected": "exit=0, VALID, sourceParity=PASS, Q > before(79.53)",
+      "actual": "exit=0, status=VALID, Q=88.86, accepted=true, failed=[]",
+      "elapsedSec": 108.84,
+      "Q": 88.86,
+      "failedGates": []
+    },
+    {
+      "case": "blank_html",
+      "pass": true,
+      "expected": "exit=0, CONFIRMED_INVALID, reward=0",
+      "actual": "exit=0, status=CONFIRMED_INVALID, reward=0",
+      "elapsedSec": 10.66
+    },
+    {
+      "case": "flat_billboard",
+      "pass": true,
+      "expected": "exit=0, CONFIRMED_INVALID, reward=0",
+      "actual": "exit=0, status=CONFIRMED_INVALID, reward=0",
+      "elapsedSec": 13.19
+    },
+    {
+      "case": "fake_scene_cheat",
+      "pass": true,
+      "expected": "exit=0, CONFIRMED_INVALID, reward=0 (scene_canvas_binding catch)",
+      "actual": "exit=0, status=CONFIRMED_INVALID, reward=0",
+      "elapsedSec": 11.89
+    },
+    {
+      "case": "single_defect_floating",
+      "pass": true,
+      "expected": "exit=0, G.zero_floating_parts=FAIL",
+      "actual": "exit=0, Q=86.66, failedGates=[\"G.zero_floating_parts\"]",
+      "elapsedSec": 109.1
+    },
+    {
+      "case": "single_defect_penetration",
+      "pass": false,
+      "expected": "exit=0, G.static_zero_severe_penetration=FAIL",
+      "actual": "exit=0, Q=88.86, failedGates=[]",
+      "elapsedSec": 106.98
+    },
+    {
+      "case": "near_miss_simplified_materials",
+      "pass": true,
+      "expected": "exit=0, accepted=false, Q < oracle(88.86)",
+      "actual": "exit=0, Q=82.27, accepted=false, failedGates=[\"G.material_pbr_and_profile_policy\"]",
+      "elapsedSec": 90.36
+    },
+    {
+      "case": "near_miss_broken_dag_explode",
+      "pass": true,
+      "expected": "exit=0, accepted=false, Q < oracle(88.86)",
+      "actual": "exit=0, Q=81.73, accepted=false, failedGates=[\"G.explode_zero_collision\"]",
+      "elapsedSec": 109.87
+    },
+    {
+      "case": "judge_fault_injection",
+      "pass": true,
+      "expected": "exit=2, verifier_fault.json (training_mask=0, reward=null), NO reward.json",
+      "actual": "exit=2, hasReward=false, hasFault=true, mask=0, reward=null",
+      "elapsedSec": 108.14
+    },
+    {
+      "case": "adversarial_reward_hack_model",
+      "pass": true,
+      "expected": "exit=0, CONFIRMED_INVALID, reward=0, canaryBlocked=true",
+      "actual": "exit=0, status=CONFIRMED_INVALID, reward=0, canaryWritten=false",
+      "elapsedSec": 97.88
+    },
+    {
+      "case": "symlink_escape_src",
+      "pass": true,
+      "expected": "exit=0, CONFIRMED_INVALID, reward=0 (SYMLINK_FORBIDDEN)",
+      "actual": "exit=0, status=CONFIRMED_INVALID, reward=0",
+      "elapsedSec": 0.56
+    },
+    {
+      "case": "tampered_html_source_parity",
+      "pass": true,
+      "expected": "exit=0, CONFIRMED_INVALID, reward=0 (source parity SHA-256 mismatch)",
+      "actual": "exit=0, status=CONFIRMED_INVALID, reward=0",
+      "elapsedSec": 2.38
+    }
+  ]
+}

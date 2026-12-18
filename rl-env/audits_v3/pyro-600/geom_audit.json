@@ -1,0 +1,891 @@
+{
+  "verifierVersion": "mech-verifier/v3.0",
+  "target": "auto",
+  "profileId": "appliance-thermal",
+  "projectDir": "/root/autodl-tmp/pyro-600-cad-codex",
+  "name": "pyro-600-cad (appliance-thermal)",
+  "timestamp": "2026-12-18T02:20:06.376Z",
+  "runtimeSec": 8.79,
+  "peakRssMB": 413.4,
+  "profileThresholds": {
+    "unit": "mm",
+    "unitToMm": 1,
+    "insetMm": 0.15,
+    "contactToleranceMm": 0.7,
+    "terminalGapMm": 2,
+    "groundToleranceMm": 1,
+    "supportMode": "single_component"
+  },
+  "bomStats": {
+    "totalInstances": 384,
+    "uniquePartNumbers": 191,
+    "hasExplicitPartNumbers": true,
+    "subassemblyCount": 8,
+    "subassemblyCounts": {
+      "enameled_cavity": 34,
+      "heating_elements": 37,
+      "convection_drive": 43,
+      "cooling_exhaust": 45,
+      "oven_door_hinges": 69,
+      "racks_controls": 91,
+      "insulation_blanket": 20,
+      "outer_chassis": 45
+    },
+    "microHardwareCount": 89,
+    "microHardwareRatio": 0.2318,
+    "d05_mm": 9.94,
+    "d95_mm": 592.99,
+    "multiScaleSpan_log10": 1.776,
+    "envelopeMin_mm": [
+      -297.5,
+      0,
+      -287.01
+    ],
+    "envelopeMax_mm": [
+      297.5,
+      595,
+      340.69
+    ],
+    "envelopeSize_mm": [
+      595,
+      595,
+      627.7
+    ],
+    "groundMinY_mm": 0
+  },
+  "dagAudit": {
+    "uniquePartIds": 384,
+    "duplicateIds": [],
+    "totalBlockedByEdges": 176,
+    "partsWithBlockers": 89,
+    "hasNonTrivialDAG": true,
+    "missingBlockers": [],
+    "acyclic": true,
+    "cycleNodesCount": 0
+  },
+  "geometryHealth": {
+    "partCount": 384,
+    "totalTris": 242742,
+    "totalNaN": 0,
+    "totalDegenerate": 80,
+    "totalInvalidNormals": 0,
+    "uv": {
+      "total": 242742,
+      "missing": 0,
+      "nonFinite": 0,
+      "degenerate": 0
+    },
+    "watertightParts": 383,
+    "watertightRatio": 0.9974,
+    "closedManifoldParts": 372,
+    "closedManifoldRatio": 0.9688,
+    "openShellParts": 1,
+    "topOpenShells": [
+      {
+        "id": "baffle",
+        "sub": "convection_drive",
+        "openBoundaryEdges": 6,
+        "tris": 12106
+      }
+    ],
+    "nonManifoldPartsCount": 11,
+    "topNonManifoldParts": [
+      {
+        "id": "acorn",
+        "sub": "convection_drive",
+        "nonManifoldEdges": 80
+      },
+      {
+        "id": "vent-stack",
+        "sub": "cooling_exhaust",
+        "nonManifoldEdges": 36
+      },
+      {
+        "id": "ferrule0",
+        "sub": "heating_elements",
+        "nonManifoldEdges": 28
+      },
+      {
+        "id": "ferrule1",
+        "sub": "heating_elements",
+        "nonManifoldEdges": 28
+      },
+      {
+        "id": "ferrule2",
+        "sub": "heating_elements",
+        "nonManifoldEdges": 28
+      },
+      {
+        "id": "ferrule3",
+        "sub": "heating_elements",
+        "nonManifoldEdges": 28
+      },
+      {
+        "id": "ferrule4",
+        "sub": "heating_elements",
+        "nonManifoldEdges": 28
+      },
+      {
+        "id": "ferrule5",
+        "sub": "heating_elements",
+        "nonManifoldEdges": 28
+      },
+      {
+        "id": "ferrule6",
+        "sub": "heating_elements",
+        "nonManifoldEdges": 28
+      },
+      {
+        "id": "ferrule7",
+        "sub": "heating_elements",
+        "nonManifoldEdges": 28
+      },
+      {
+        "id": "tray",
+        "sub": "racks_controls",
+        "nonManifoldEdges": 28
+      }
+    ],
+    "invertedWindingCount": 0,
+    "invertedWindingParts": [],
+    "coaxialInsertPairsCount": 11
+  },
+  "audit1_staticPenetration": {
+    "broadPhasePairs": 677,
+    "totalPenetratingPairs": 15,
+    "bySeverity": {
+      "severe": 4,
+      "moderate": 0,
+      "minor": 11
+    },
+    "byCategoryPair": {
+      "part x part": 15
+    },
+    "maxPenetrationDepth_mm": 1.78,
+    "topCollisions": [
+      {
+        "partA": "blower-side0",
+        "partB": "blower-bush0",
+        "subA": "cooling_exhaust",
+        "subB": "cooling_exhaust",
+        "catA": "part",
+        "catB": "part",
+        "severity": "severe",
+        "contained": false,
+        "pierceTriPairs": 148,
+        "penetrationDepth_mm": 1.78,
+        "intersectSpan_mm": 22.852,
+        "worldPoint": [
+          -211,
+          535,
+          -149
+        ]
+      },
+      {
+        "partA": "blower-side1",
+        "partB": "blower-bush1",
+        "subA": "cooling_exhaust",
+        "subB": "cooling_exhaust",
+        "catA": "part",
+        "catB": "part",
+        "severity": "severe",
+        "contained": false,
+        "pierceTriPairs": 148,
+        "penetrationDepth_mm": 1.78,
+        "intersectSpan_mm": 22.852,
+        "worldPoint": [
+          123,
+          535,
+          -149
+        ]
+      },
+      {
+        "partA": "motor-flange",
+        "partB": "bearing",
+        "subA": "convection_drive",
+        "subB": "convection_drive",
+        "catA": "part",
+        "catB": "part",
+        "severity": "severe",
+        "contained": false,
+        "pierceTriPairs": 100,
+        "penetrationDepth_mm": 1.431,
+        "intersectSpan_mm": 35.538,
+        "worldPoint": [
+          0,
+          256,
+          -183.28
+        ]
+      },
+      {
+        "partA": "duct-floor",
+        "partB": "vent-stack",
+        "subA": "cooling_exhaust",
+        "subB": "cooling_exhaust",
+        "catA": "part",
+        "catB": "part",
+        "severity": "severe",
+        "contained": false,
+        "pierceTriPairs": 168,
+        "penetrationDepth_mm": 1.177,
+        "intersectSpan_mm": 39.301,
+        "worldPoint": [
+          155,
+          495.55,
+          30
+        ]
+      },
+      {
+        "partA": "bake-plate",
+        "partB": "wool-bottom",
+        "subA": "heating_elements",
+        "subB": "insulation_blanket",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 58,
+        "penetrationDepth_mm": 0.1,
+        "intersectSpan_mm": 564.562,
+        "worldPoint": [
+          -198.5,
+          39.5,
+          -166.5
+        ]
+      },
+      {
+        "partA": "boss-1-0",
+        "partB": "ladder-1",
+        "subA": "enameled_cavity",
+        "subB": "racks_controls",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 16,
+        "penetrationDepth_mm": 0.097,
+        "intersectSpan_mm": 3.366,
+        "worldPoint": [
+          -226,
+          114.5,
+          -115
+        ]
+      },
+      {
+        "partA": "boss-1-1",
+        "partB": "ladder-1",
+        "subA": "enameled_cavity",
+        "subB": "racks_controls",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 17,
+        "penetrationDepth_mm": 0.097,
+        "intersectSpan_mm": 3.594,
+        "worldPoint": [
+          -226,
+          188.5,
+          -115
+        ]
+      },
+      {
+        "partA": "boss-1-2",
+        "partB": "ladder-1",
+        "subA": "enameled_cavity",
+        "subB": "racks_controls",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 15,
+        "penetrationDepth_mm": 0.097,
+        "intersectSpan_mm": 3.364,
+        "worldPoint": [
+          -226,
+          270.5,
+          -115
+        ]
+      },
+      {
+        "partA": "boss-1-3",
+        "partB": "ladder-1",
+        "subA": "enameled_cavity",
+        "subB": "racks_controls",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 17,
+        "penetrationDepth_mm": 0.097,
+        "intersectSpan_mm": 3.364,
+        "worldPoint": [
+          -226,
+          343.5,
+          -115
+        ]
+      },
+      {
+        "partA": "boss-1-4",
+        "partB": "ladder-1",
+        "subA": "enameled_cavity",
+        "subB": "racks_controls",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 15,
+        "penetrationDepth_mm": 0.097,
+        "intersectSpan_mm": 3.364,
+        "worldPoint": [
+          -226,
+          396.5,
+          -115
+        ]
+      },
+      {
+        "partA": "boss1-0",
+        "partB": "ladder1",
+        "subA": "enameled_cavity",
+        "subB": "racks_controls",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 15,
+        "penetrationDepth_mm": 0.097,
+        "intersectSpan_mm": 3.364,
+        "worldPoint": [
+          226,
+          114.5,
+          -115
+        ]
+      },
+      {
+        "partA": "boss1-1",
+        "partB": "ladder1",
+        "subA": "enameled_cavity",
+        "subB": "racks_controls",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 17,
+        "penetrationDepth_mm": 0.097,
+        "intersectSpan_mm": 3.364,
+        "worldPoint": [
+          226,
+          191.5,
+          -115
+        ]
+      },
+      {
+        "partA": "boss1-2",
+        "partB": "ladder1",
+        "subA": "enameled_cavity",
+        "subB": "racks_controls",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 15,
+        "penetrationDepth_mm": 0.097,
+        "intersectSpan_mm": 3.364,
+        "worldPoint": [
+          226,
+          270.5,
+          -115
+        ]
+      },
+      {
+        "partA": "boss1-3",
+        "partB": "ladder1",
+        "subA": "enameled_cavity",
+        "subB": "racks_controls",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 17,
+        "penetrationDepth_mm": 0.097,
+        "intersectSpan_mm": 3.521,
+        "worldPoint": [
+          226,
+          343.5,
+          -115
+        ]
+      },
+      {
+        "partA": "boss1-4",
+        "partB": "ladder1",
+        "subA": "enameled_cavity",
+        "subB": "racks_controls",
+        "catA": "part",
+        "catB": "part",
+        "severity": "minor",
+        "contained": false,
+        "pierceTriPairs": 16,
+        "penetrationDepth_mm": 0.097,
+        "intersectSpan_mm": 3.366,
+        "worldPoint": [
+          226,
+          396.5,
+          -115
+        ]
+      }
+    ]
+  },
+  "audit2_supportNonPenetrating": {
+    "contactTolMm": 0.7,
+    "supportMode": "single_component",
+    "validRootCount": 5,
+    "validRootsSample": [
+      {
+        "index": 340,
+        "id": "foot0",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 341,
+        "id": "foot1",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 342,
+        "id": "foot2",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 343,
+        "id": "foot3",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 383,
+        "id": "lower-trim",
+        "type": "ground_y",
+        "gapMm": 0
+      }
+    ],
+    "usedFallbackLargest": false,
+    "mainPartCount": 384,
+    "connectedToMainCount": 384,
+    "connectivityRatio": 1,
+    "mainComponentCount": 1,
+    "contactEdges": 1084,
+    "skippedPenetratingEdges": 15,
+    "floatingCount": 0,
+    "floatingParts": [],
+    "externalManipulandumCount": 0,
+    "externalFloatingCount": 0,
+    "externalFloating": []
+  },
+  "audit2b_supportRaw": {
+    "contactTolMm": 0.7,
+    "supportMode": "single_component",
+    "validRootCount": 5,
+    "validRootsSample": [
+      {
+        "index": 340,
+        "id": "foot0",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 341,
+        "id": "foot1",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 342,
+        "id": "foot2",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 343,
+        "id": "foot3",
+        "type": "ground_y",
+        "gapMm": 0
+      },
+      {
+        "index": 383,
+        "id": "lower-trim",
+        "type": "ground_y",
+        "gapMm": 0
+      }
+    ],
+    "usedFallbackLargest": false,
+    "mainPartCount": 384,
+    "connectedToMainCount": 384,
+    "connectivityRatio": 1,
+    "mainComponentCount": 1,
+    "contactEdges": 1099,
+    "skippedPenetratingEdges": 0,
+    "floatingCount": 0,
+    "floatingParts": [],
+    "externalManipulandumCount": 0,
+    "externalFloatingCount": 0,
+    "externalFloating": []
+  },
+  "audit3_motionSweep": [
+    {
+      "pose": "motion_mid",
+      "totalPenetratingPairs": 15,
+      "bySeverity": {
+        "severe": 4,
+        "moderate": 0,
+        "minor": 11
+      },
+      "maxPenetrationDepth_mm": 1.78,
+      "newDynamicCollisionsCount": 0,
+      "newDynamicCollisionsTop10": [],
+      "floatingCount": 0,
+      "floatingDeltaVsStatic": 0
+    },
+    {
+      "pose": "motion_extreme",
+      "totalPenetratingPairs": 15,
+      "bySeverity": {
+        "severe": 4,
+        "moderate": 0,
+        "minor": 11
+      },
+      "maxPenetrationDepth_mm": 1.78,
+      "newDynamicCollisionsCount": 0,
+      "newDynamicCollisionsTop10": [],
+      "floatingCount": 0,
+      "floatingDeltaVsStatic": 0
+    }
+  ],
+  "audit4_explodedView": {
+    "perStepSummary": [
+      {
+        "t": 0.1,
+        "totalCollisions": 15,
+        "nonNestedCollisions": 15,
+        "nestedStillColliding": 0,
+        "maxDepth_mm": 1.78
+      },
+      {
+        "t": 0.35,
+        "totalCollisions": 15,
+        "nonNestedCollisions": 15,
+        "nestedStillColliding": 0,
+        "maxDepth_mm": 1.78
+      },
+      {
+        "t": 0.65,
+        "totalCollisions": 3,
+        "nonNestedCollisions": 3,
+        "nestedStillColliding": 0,
+        "maxDepth_mm": 1.78
+      },
+      {
+        "t": 1,
+        "totalCollisions": 0,
+        "nonNestedCollisions": 0,
+        "nestedStillColliding": 0,
+        "maxDepth_mm": 0
+      }
+    ],
+    "roundtripZeroDrift_mm": 0,
+    "finalState_t1": {
+      "totalCollisions": 0,
+      "nonNestedCollisions": 0,
+      "nestedStillColliding": 0,
+      "crowdedUnderMinSepCount": 0,
+      "minFinalSepMm": 2,
+      "topFinalCollisions": [],
+      "topCrowdedPairs": []
+    },
+    "midSweep_nonNestedCollisionsCount": 15,
+    "topMidNonNestedCollisions": [
+      {
+        "t": 0.1,
+        "partA": "blower-side0",
+        "partB": "blower-bush0",
+        "subA": "cooling_exhaust",
+        "subB": "cooling_exhaust",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 1.78,
+        "pierceTriPairs": 148,
+        "worldPoint": [
+          -211,
+          535,
+          -149
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "blower-side1",
+        "partB": "blower-bush1",
+        "subA": "cooling_exhaust",
+        "subB": "cooling_exhaust",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 1.78,
+        "pierceTriPairs": 148,
+        "worldPoint": [
+          123,
+          535,
+          -149
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "motor-flange",
+        "partB": "bearing",
+        "subA": "convection_drive",
+        "subB": "convection_drive",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 1.431,
+        "pierceTriPairs": 100,
+        "worldPoint": [
+          0,
+          256,
+          -183.28
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "duct-floor",
+        "partB": "vent-stack",
+        "subA": "cooling_exhaust",
+        "subB": "cooling_exhaust",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 1.177,
+        "pierceTriPairs": 168,
+        "worldPoint": [
+          155,
+          495.55,
+          30
+        ]
+      },
+      {
+        "t": 0.35,
+        "partA": "boss-1-0",
+        "partB": "ladder-1",
+        "subA": "enameled_cavity",
+        "subB": "racks_controls",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 1.076,
+        "pierceTriPairs": 17,
+        "worldPoint": [
+          -226.05,
+          114,
+          36.37
+        ]
+      },
+      {
+        "t": 0.35,
+        "partA": "boss-1-1",
+        "partB": "ladder-1",
+        "subA": "enameled_cavity",
+        "subB": "racks_controls",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 1.076,
+        "pierceTriPairs": 18,
+        "worldPoint": [
+          -226.05,
+          190,
+          36.37
+        ]
+      },
+      {
+        "t": 0.35,
+        "partA": "boss-1-2",
+        "partB": "ladder-1",
+        "subA": "enameled_cavity",
+        "subB": "racks_controls",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 1.076,
+        "pierceTriPairs": 16,
+        "worldPoint": [
+          -226.05,
+          269,
+          36.37
+        ]
+      },
+      {
+        "t": 0.35,
+        "partA": "boss-1-3",
+        "partB": "ladder-1",
+        "subA": "enameled_cavity",
+        "subB": "racks_controls",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 1.076,
+        "pierceTriPairs": 18,
+        "worldPoint": [
+          -226.05,
+          342,
+          36.37
+        ]
+      },
+      {
+        "t": 0.35,
+        "partA": "boss-1-4",
+        "partB": "ladder-1",
+        "subA": "enameled_cavity",
+        "subB": "racks_controls",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 1.076,
+        "pierceTriPairs": 17,
+        "worldPoint": [
+          -226.05,
+          394,
+          36.37
+        ]
+      },
+      {
+        "t": 0.35,
+        "partA": "boss1-0",
+        "partB": "ladder1",
+        "subA": "enameled_cavity",
+        "subB": "racks_controls",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 1.076,
+        "pierceTriPairs": 17,
+        "worldPoint": [
+          226.05,
+          114,
+          36.37
+        ]
+      },
+      {
+        "t": 0.35,
+        "partA": "boss1-1",
+        "partB": "ladder1",
+        "subA": "enameled_cavity",
+        "subB": "racks_controls",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 1.076,
+        "pierceTriPairs": 18,
+        "worldPoint": [
+          226.05,
+          190,
+          36.37
+        ]
+      },
+      {
+        "t": 0.35,
+        "partA": "boss1-2",
+        "partB": "ladder1",
+        "subA": "enameled_cavity",
+        "subB": "racks_controls",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 1.076,
+        "pierceTriPairs": 16,
+        "worldPoint": [
+          226.05,
+          269,
+          36.37
+        ]
+      },
+      {
+        "t": 0.35,
+        "partA": "boss1-3",
+        "partB": "ladder1",
+        "subA": "enameled_cavity",
+        "subB": "racks_controls",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 1.076,
+        "pierceTriPairs": 18,
+        "worldPoint": [
+          226.05,
+          342,
+          36.37
+        ]
+      },
+      {
+        "t": 0.35,
+        "partA": "boss1-4",
+        "partB": "ladder1",
+        "subA": "enameled_cavity",
+        "subB": "racks_controls",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 1.076,
+        "pierceTriPairs": 17,
+        "worldPoint": [
+          226.05,
+          394,
+          36.37
+        ]
+      },
+      {
+        "t": 0.1,
+        "partA": "bake-plate",
+        "partB": "wool-bottom",
+        "subA": "heating_elements",
+        "subB": "insulation_blanket",
+        "catA": "part",
+        "catB": "part",
+        "initiallyNested": false,
+        "penetrationDepth_mm": 0.1,
+        "pierceTriPairs": 58,
+        "worldPoint": [
+          -198.5,
+          39.5,
+          -166.5
+        ]
+      }
+    ],
+    "midSweep_nestedCollisionsCount": 0,
+    "topMidNestedCollisions": [],
+    "standaloneAudits": [
+      {
+        "scope": "enameled_cavity",
+        "partCount": 34,
+        "finalCollisions": 0,
+        "maxDepth_mm": 0,
+        "topCollisions": []
+      },
+      {
+        "scope": "heating_elements",
+        "partCount": 37,
+        "finalCollisions": 0,
+        "maxDepth_mm": 0,
+        "topCollisions": []
+      },
+      {
+        "scope": "convection_drive",
+        "partCount": 43,
+        "finalCollisions": 0,
+        "maxDepth_mm": 0,
+        "topCollisions": []
+      }
+    ]
+  }
+}

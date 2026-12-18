@@ -1,0 +1,151 @@
+{
+  "buildId": "4ef95ca7983395c0",
+  "three": "187",
+  "anisotropy": 8,
+  "loadMs": 22.899999618530273,
+  "renderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4080 SUPER (0x00002702)), NVIDIA)",
+  "shading": "MeshStandardMaterial / ACES 1.0 / tangent +Y / UV0 / normal only",
+  "suite": "game",
+  "files": [
+    "review/hero.png",
+    "review/relight.png",
+    "review/tile.png",
+    "review/grazing.png",
+    "review/close.png",
+    "review/far.png",
+    "review/sphere.png",
+    "review/motion-0.png",
+    "review/motion-1.png",
+    "review/motion-2.png",
+    "review/motion-3.png",
+    "review/motion-4.png"
+  ],
+  "hashes": {
+    "game/basecolor.png": "30edafef621deeeb79aab6ebf9fefddb720e85dd07aef912896e18f0e1eefa62",
+    "game/normal.png": "73df8533820fc8a2ed4e00d807fb1dfa5674e00469e506f529a74b128aef6ae5",
+    "game/orm.png": "17cf9cffcd3b0a1ab47c579dddc1cc6b631926afb965247815c883a786a199c8",
+    "game/loader.js": "d3a38b77c7c733db1bf802e944f4bbd903ebc1944bdcb7996b189990c40b2da2",
+    "game/index.html": "4278c62019ce02ace3f5740542de90236a6245c102a6f884a52292d22a48bf7d",
+    "game/viewer.js": "4bf68148a6b4bd581b68509723d848be825fd82fd4e0e355eb8bd5d7919ce3c8",
+    "game/three.module.js": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+    "game/three.core.js": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+    "game/material.json": "8217aa2980eae86e213ed2d491896b26c1478d7e6e080378469a5d9e2e2148d8",
+    "game/THREE-LICENSE.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "review/hero.png": "60daf8388f933503b03184f0fac857929c828ca1978012fc9ad2c8676f56e45d",
+    "review/relight.png": "8c7b8121b152c290821305cfd1e6ee22e7f6c2971c78ace50830660ba5e99aac",
+    "review/tile.png": "6c3e8761236756a9ae9748c8589a00f61dc530ba1ac8be9bc57b94b9c2a4b6a4",
+    "review/grazing.png": "e5e752bd6f5686d853cdee90a97e3429b70493b6b812a941a38fe664080a10c1",
+    "review/close.png": "69c81ccc7dbd43696d56c4ed25cdf9e1eaa9991c55f48ced53ca900f36eeea82",
+    "review/far.png": "daa03c2f1103ed242a6e180fded726628f0d29712ca4ad87307a2f70870c22e4",
+    "review/sphere.png": "8f733942f1cefb048c37f936c001b576fd7b0ad188c2e074df0ac55b8a8b41de",
+    "review/motion-0.png": "1f6b1ae639c68c99c42e146e0dc4675d88e34bc4e6edea3f50443e2ce79bafd7",
+    "review/motion-1.png": "d988541cfd55f4dd88a539775ade26bbfe523c22b927522f167a29d72a847e33",
+    "review/motion-2.png": "408ef56d64e90c8fc9f0834f781bb98df4cd56d82fde2bde06d65fd3e19112dc",
+    "review/motion-3.png": "895e7f41710b49abedf7ac0065f535507320df5038fac61e4d1980e170887688",
+    "review/motion-4.png": "72b2aabe28846312571a587fde3cf17d815ac03e2e05da99509b1a03fa142954"
+  },
+  "browser": "159.0.8154.6",
+  "poses": {
+    "hero": [
+      "hero",
+      1280,
+      864,
+      -58
+    ],
+    "relight": [
+      "hero",
+      1280,
+      864,
+      58
+    ],
+    "tile": [
+      "tile",
+      1200,
+      1200,
+      -30
+    ],
+    "grazing": [
+      "grazing",
+      1280,
+      864,
+      -65
+    ],
+    "close": [
+      "close",
+      1024,
+      720,
+      -62
+    ],
+    "far": [
+      "far",
+      1024,
+      720,
+      -58
+    ],
+    "sphere": [
+      "sphere",
+      720,
+      720,
+      -50
+    ],
+    "motion-0": [
+      "motion",
+      704,
+      464,
+      -58,
+      0
+    ],
+    "motion-1": [
+      "motion",
+      704,
+      464,
+      -58,
+      1
+    ],
+    "motion-2": [
+      "motion",
+      704,
+      464,
+      -58,
+      2
+    ],
+    "motion-3": [
+      "motion",
+      704,
+      464,
+      -58,
+      3
+    ],
+    "motion-4": [
+      "motion",
+      704,
+      464,
+      -58,
+      4
+    ]
+  },
+  "textureBytes": 197944,
+  "estimatedTextureBytesRGBA8WithMipmaps": 1048576,
+  "latencyMs": {
+    "hero": 96.10000038146973,
+    "relight": 4.5,
+    "tile": 6.399999618530273,
+    "grazing": 9.5,
+    "close": 7.80000114440918,
+    "far": 2.3000011444091797,
+    "sphere": 6.899999618530273,
+    "motion-0": 6,
+    "motion-1": 1.4000015258789062,
+    "motion-2": 0.9000015258789062,
+    "motion-3": 1.1000003814697266,
+    "motion-4": 0.8999996185302734
+  },
+  "timingMethod": "Wall time for view setup, draw and pixel synchronization. Includes first-frame setup. Not GPU or in-game frame time.",
+  "movement": "5 fixed-light, subpixel lateral camera steps. Compare motion-0 to motion-4 for instability.",
+  "motionStats": {
+    "frames": 5,
+    "meanAbsoluteDelta": 0.4099397268336044,
+    "meanAbsoluteSecondDifference": 0.4201316286691989,
+    "interpretation": "Display luma, 8-bit units at fixed screen positions. Includes edge motion. Diagnostic only."
+  }
+}

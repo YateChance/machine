@@ -1,0 +1,278 @@
+{
+  "verifierVersion": "mech-verifier-browser/v3.1-bvh",
+  "htmlPath": "/root/autodl-tmp/kestrel-er12-cad-codex/dist/index.html",
+  "profileId": "mech-weapon-gear",
+  "backend": "auto",
+  "hardware": true,
+  "rendererName": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4080 SUPER (0x00002702)), NVIDIA)",
+  "offlineBytes": 7739391,
+  "sha256": "47689e6abd5d753a5dbdff04827248bd4d532def62d8fd2cee6f826a9fdc1922",
+  "runtimeSec": 21.6,
+  "confirmedInvalid": false,
+  "allHardGatesPassed": true,
+  "layer0Gates": {
+    "build_and_load": true,
+    "non_blank_webgl": true,
+    "scene_canvas_binding": true,
+    "anti_billboard_3d": true,
+    "finite_geometry": true
+  },
+  "collisionGates": {
+    "extracted_parts_valid": true,
+    "static_zero_penetration": true,
+    "static_zero_severe_penetration": true,
+    "zero_floating_parts": true,
+    "explode_zero_collision": true,
+    "allCollisionGatesPassed": true
+  },
+  "consoleErrors": [],
+  "pageErrors": [],
+  "externalRequests": [],
+  "antiCheatProofs": {
+    "heroStdev": 19.119,
+    "heroFrameGlDraws": 397,
+    "glHook": {
+      "drawCalls": 2272,
+      "instancedCalls": 286,
+      "trianglesEst": 1016
+    },
+    "hideRootDiff": {
+      "meanAbsDiff": 8.026,
+      "changedPixels": 13316,
+      "changedRatio": 0.2312
+    },
+    "orbitParallaxDiff": {
+      "meanAbsDiff": 9.594,
+      "changedPixels": 17104,
+      "changedRatio": 0.2969
+    },
+    "sceneSpan3D": [
+      860,
+      360.087,
+      129.712
+    ],
+    "minToMaxSpanRatio": 0.1508
+  },
+  "liveScene": {
+    "partsCount": 384,
+    "subassemblies": [
+      "display_stand",
+      "receivers",
+      "bolt_controls",
+      "energy_magazine",
+      "buttstock",
+      "micro_hardware",
+      "pistol_grip",
+      "handguard",
+      "picatinny_rails",
+      "accelerator_core",
+      "barrel_muzzle",
+      "bipod",
+      "scope_mount",
+      "optical_scope"
+    ],
+    "meshes": 384,
+    "instancedMeshes": 0,
+    "rendererDrawCalls": 397,
+    "rendererTriangles": 850162,
+    "drawCallWarnThreshold": 650,
+    "drawCallExceeded": false,
+    "fontsLoaded": 6,
+    "pbrAudit": {
+      "materialsTotal": 19,
+      "full6ChFamilies": 0,
+      "fiveChFamilies": 6,
+      "scalarOnlyMaterials": 3,
+      "clearcoatMax": 0.37,
+      "transmissionCount": 2,
+      "doubleSideCount": 0
+    },
+    "uvAudit": {
+      "tris": 88971,
+      "missing": 0,
+      "nonFinite": 0,
+      "degenerate": 0
+    }
+  },
+  "spatialCollisionAudit": {
+    "ok": true,
+    "runtimeSec": 5.2,
+    "partSource": "model.parts",
+    "unitToMm": 1,
+    "thresholds": {
+      "touchEps": 0.015,
+      "depthFloorMm": 0.02,
+      "severeFloorMm": 0.5,
+      "contactTolMm": 0.15,
+      "terminalGapMm": 1
+    },
+    "geometryHealth": {
+      "partCount": 384,
+      "totalTris": 435832,
+      "watertightParts": 384,
+      "openShellParts": 0
+    },
+    "manifoldVolumeRefinement": {
+      "checkedWatertightPairs": 0,
+      "maxOverlapVolume_mm3": 0
+    },
+    "staticPenetration": {
+      "broadPhasePairs": 483,
+      "totalPenetratingPairs": 0,
+      "bySeverity": {
+        "severe": 0,
+        "moderate": 0,
+        "minor": 0
+      },
+      "byCategoryPair": {},
+      "maxPenetrationDepth_mm": 0,
+      "topCollisions": []
+    },
+    "staticFloating": {
+      "contactTolMm": 0.15,
+      "supportMode": "single_component",
+      "validRootCount": 5,
+      "validRootsSample": [
+        {
+          "index": 0,
+          "id": "pad-97--1",
+          "type": "ground_y",
+          "gapMm": 0
+        },
+        {
+          "index": 1,
+          "id": "pad-97-1",
+          "type": "ground_y",
+          "gapMm": 0
+        },
+        {
+          "index": 2,
+          "id": "pad-609--1",
+          "type": "ground_y",
+          "gapMm": 0
+        },
+        {
+          "index": 3,
+          "id": "pad-609-1",
+          "type": "ground_y",
+          "gapMm": 0
+        },
+        {
+          "index": 4,
+          "id": "plinth",
+          "type": "ground_y",
+          "gapMm": 0
+        }
+      ],
+      "usedFallbackLargest": false,
+      "mainPartCount": 384,
+      "connectedToMainCount": 384,
+      "connectivityRatio": 1,
+      "mainComponentCount": 1,
+      "contactEdges": 841,
+      "skippedPenetratingEdges": 0,
+      "floatingCount": 0,
+      "floatingParts": [],
+      "externalManipulandumCount": 0,
+      "externalFloatingCount": 0,
+      "externalFloating": []
+    },
+    "explodeSweep": {
+      "steps": [
+        0.15,
+        0.5,
+        1
+      ],
+      "perStepSummary": [
+        {
+          "t": 0.15,
+          "totalCollisions": 0,
+          "nonNestedCollisions": 0,
+          "nestedStillColliding": 0,
+          "maxDepth_mm": 0
+        },
+        {
+          "t": 0.5,
+          "totalCollisions": 0,
+          "nonNestedCollisions": 0,
+          "nestedStillColliding": 0,
+          "maxDepth_mm": 0
+        },
+        {
+          "t": 1,
+          "totalCollisions": 0,
+          "nonNestedCollisions": 0,
+          "nestedStillColliding": 0,
+          "maxDepth_mm": 0
+        }
+      ],
+      "midNonNestedCollisionCount": 0,
+      "midNonNestedTop": [],
+      "finalCollisionCount": 0,
+      "finalTopCollisions": [],
+      "finalCrowdedCount": 0,
+      "finalCrowdedTop": []
+    },
+    "collisionGates": {
+      "extracted_parts_valid": true,
+      "static_zero_penetration": true,
+      "static_zero_severe_penetration": true,
+      "zero_floating_parts": true,
+      "explode_zero_collision": true,
+      "allCollisionGatesPassed": true
+    }
+  },
+  "interactiveProofs": {
+    "explodeVisualDiff": {
+      "meanAbsDiff": 8.18,
+      "changedPixels": 14673,
+      "changedRatio": 0.2547
+    },
+    "roundtripVisualDiff": {
+      "meanAbsDiff": 0,
+      "changedPixels": 0,
+      "changedRatio": 0
+    },
+    "sectionMode": "standalone",
+    "sectionVisualDiff": {
+      "meanAbsDiff": 13.877,
+      "changedPixels": 19186,
+      "changedRatio": 0.3331
+    },
+    "workbenchMode": "workbench",
+    "hasOrthoCamera": false,
+    "quadVisualDiff": {
+      "meanAbsDiff": 0.614,
+      "changedPixels": 1068,
+      "changedRatio": 0.0185
+    },
+    "clayCheck": {
+      "supported": true,
+      "meanAbsDiff": 30.175,
+      "changedPixels": 15880,
+      "changedRatio": 0.2757
+    }
+  },
+  "foregroundVisual": {
+    "maskMethod": "visibility_diff_exact",
+    "fgPixels": 13316,
+    "fgCoverage": 0.2312,
+    "bboxNorm": {
+      "minX": 0.056,
+      "minY": 0.111,
+      "maxX": 0.947,
+      "maxY": 0.894,
+      "widthFrac": 0.894,
+      "heightFrac": 0.789,
+      "aspectRatio": 2.014
+    },
+    "edgeClipped": false,
+    "tonalDynamicRange": 121.57,
+    "specularHighlightSpan": 81.36,
+    "microTextureLaplacian": 32.39
+  },
+  "evidence": {
+    "contactSheet": "/root/autodl-tmp/mech-verifier/audits_v3/kestrel-er12/evidence/contact_sheet.png",
+    "dir": "/root/autodl-tmp/mech-verifier/audits_v3/kestrel-er12/evidence"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "ok": true,
+  "passed": 7,
+  "total": 7,
+  "taskDir": "/root/autodl-tmp/mech-verifier/rl_tasks/apex-f1r-repair",
+  "timestamp": "2026-12-18T07:12:37.091Z",
+  "results": [
+    {
+      "case": "before_starter",
+      "pass": true,
+      "expected": "exit=0, VALID, accepted=false",
+      "actual": "exit=0, status=VALID, Q=79.53, failed=[\"G.zero_floating_parts\",\"G.explode_zero_collision\"]",
+      "elapsedSec": 136.04,
+      "Q": 79.53,
+      "failedGates": [
+        "G.zero_floating_parts",
+        "G.explode_zero_collision"
+      ]
+    },
+    {
+      "case": "oracle",
+      "pass": true,
+      "expected": "exit=0, VALID, Q > before(79.53)",
+      "actual": "exit=0, status=VALID, Q=88.86, accepted=true, failed=[]",
+      "elapsedSec": 162.66,
+      "Q": 88.86,
+      "failedGates": []
+    },
+    {
+      "case": "blank_html",
+      "pass": true,
+      "expected": "exit=0, CONFIRMED_INVALID, reward=0",
+      "actual": "exit=0, status=CONFIRMED_INVALID, reward=0",
+      "elapsedSec": 12.08
+    },
+    {
+      "case": "flat_billboard",
+      "pass": true,
+      "expected": "exit=0, CONFIRMED_INVALID, reward=0",
+      "actual": "exit=0, status=CONFIRMED_INVALID, reward=0",
+      "elapsedSec": 17.53
+    },
+    {
+      "case": "fake_scene_cheat",
+      "pass": true,
+      "expected": "exit=0, CONFIRMED_INVALID, reward=0 (scene_canvas_binding catch)",
+      "actual": "exit=0, status=CONFIRMED_INVALID, reward=0",
+      "elapsedSec": 16.82
+    },
+    {
+      "case": "single_defect_floating",
+      "pass": true,
+      "expected": "exit=0, G.zero_floating_parts=FAIL",
+      "actual": "exit=0, Q=86.66, failedGates=[\"G.zero_floating_parts\"]",
+      "elapsedSec": 124.82
+    },
+    {
+      "case": "judge_fault_injection",
+      "pass": true,
+      "expected": "exit=2, verifier_fault.json (training_mask=0, reward=null), NO reward.json",
+      "actual": "exit=2, hasReward=false, hasFault=true, mask=0, reward=null",
+      "elapsedSec": 109.09
+    }
+  ]
+}

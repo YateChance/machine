@@ -1,0 +1,350 @@
+{
+  "verifierVersion": "mech-verifier-browser/v3.1-bvh",
+  "htmlPath": "/root/autodl-tmp/cryo-pro-720-cad-codex/dist/index.html",
+  "profileId": "appliance-thermal",
+  "backend": "auto",
+  "hardware": true,
+  "rendererName": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4080 SUPER (0x00002702)), NVIDIA)",
+  "offlineBytes": 2327694,
+  "sha256": "fb37bd0126bb96669369b2a5a1b33921abff2d8e27bd93cc9b53e7a5b30053c6",
+  "runtimeSec": 21.03,
+  "confirmedInvalid": false,
+  "allHardGatesPassed": false,
+  "layer0Gates": {
+    "build_and_load": true,
+    "non_blank_webgl": true,
+    "scene_canvas_binding": true,
+    "anti_billboard_3d": true,
+    "finite_geometry": true
+  },
+  "collisionGates": {
+    "extracted_parts_valid": true,
+    "static_zero_penetration": false,
+    "static_zero_severe_penetration": true,
+    "zero_floating_parts": true,
+    "explode_zero_collision": false,
+    "allCollisionGatesPassed": false
+  },
+  "consoleErrors": [],
+  "pageErrors": [],
+  "externalRequests": [],
+  "antiCheatProofs": {
+    "heroStdev": 49.12,
+    "heroFrameGlDraws": 1364,
+    "glHook": {
+      "drawCalls": 11859,
+      "instancedCalls": 447,
+      "trianglesEst": 552
+    },
+    "hideRootDiff": {
+      "meanAbsDiff": 22.152,
+      "changedPixels": 12058,
+      "changedRatio": 0.2093
+    },
+    "orbitParallaxDiff": {
+      "meanAbsDiff": 16.237,
+      "changedPixels": 14251,
+      "changedRatio": 0.2474
+    },
+    "sceneSpan3D": [
+      1047.927,
+      1785,
+      1138.174
+    ],
+    "minToMaxSpanRatio": 0.5871
+  },
+  "liveScene": {
+    "partsCount": 405,
+    "subassemblies": [
+      "cabinet_shell",
+      "compressor_bay",
+      "evaporators_piping",
+      "french_doors",
+      "freezer_drawer",
+      "interior_shelving",
+      "ice_water_system",
+      "electronics_controls"
+    ],
+    "meshes": 673,
+    "instancedMeshes": 27,
+    "rendererDrawCalls": 1364,
+    "rendererTriangles": 383814,
+    "drawCallWarnThreshold": 1400,
+    "drawCallExceeded": false,
+    "fontsLoaded": 7,
+    "pbrAudit": {
+      "materialsTotal": 31,
+      "full6ChFamilies": 6,
+      "fiveChFamilies": 0,
+      "scalarOnlyMaterials": 22,
+      "clearcoatMax": 0,
+      "transmissionCount": 2,
+      "doubleSideCount": 9
+    },
+    "uvAudit": {
+      "tris": 82446,
+      "missing": 0,
+      "nonFinite": 0,
+      "degenerate": 8
+    }
+  },
+  "spatialCollisionAudit": {
+    "ok": true,
+    "runtimeSec": 3.2,
+    "partSource": "model.parts",
+    "unitToMm": 1,
+    "thresholds": {
+      "touchEps": 0.015,
+      "depthFloorMm": 0.05,
+      "severeFloorMm": 0.5,
+      "contactTolMm": 0.7,
+      "terminalGapMm": 2
+    },
+    "geometryHealth": {
+      "partCount": 405,
+      "totalTris": 188926,
+      "watertightParts": 401,
+      "openShellParts": 4
+    },
+    "manifoldVolumeRefinement": {
+      "checkedWatertightPairs": 2,
+      "maxOverlapVolume_mm3": 86.6782
+    },
+    "staticPenetration": {
+      "broadPhasePairs": 534,
+      "totalPenetratingPairs": 2,
+      "bySeverity": {
+        "severe": 0,
+        "moderate": 2,
+        "minor": 0
+      },
+      "byCategoryPair": {
+        "part x part": 2
+      },
+      "maxPenetrationDepth_mm": 0.219,
+      "topCollisions": [
+        {
+          "partA": "fresh.heater",
+          "partB": "fresh.gutter",
+          "subA": "evaporators_piping",
+          "subB": "evaporators_piping",
+          "catA": "part",
+          "catB": "part",
+          "severity": "moderate",
+          "contained": false,
+          "pierceTriPairs": 17,
+          "penetrationDepth_mm": 0.219,
+          "intersectSpan_mm": 376.832,
+          "worldPoint": [
+            0.06,
+            811.78,
+            -201.05
+          ],
+          "exactOverlapVolume_mm3": 86.6695
+        },
+        {
+          "partA": "frozen.heater",
+          "partB": "frozen.gutter",
+          "subA": "evaporators_piping",
+          "subB": "evaporators_piping",
+          "catA": "part",
+          "catB": "part",
+          "severity": "moderate",
+          "contained": false,
+          "pierceTriPairs": 17,
+          "penetrationDepth_mm": 0.219,
+          "intersectSpan_mm": 376.832,
+          "worldPoint": [
+            0.06,
+            381.78,
+            -201.05
+          ],
+          "exactOverlapVolume_mm3": 86.6782
+        }
+      ]
+    },
+    "staticFloating": {
+      "contactTolMm": 0.7,
+      "supportMode": "single_component",
+      "validRootCount": 6,
+      "validRootsSample": [
+        {
+          "index": 1,
+          "id": "case.shoe.L.B",
+          "type": "ground_y",
+          "gapMm": 0
+        },
+        {
+          "index": 3,
+          "id": "case.shoe.L.F",
+          "type": "ground_y",
+          "gapMm": 0
+        },
+        {
+          "index": 5,
+          "id": "case.wheel.L",
+          "type": "ground_y",
+          "gapMm": 0
+        },
+        {
+          "index": 22,
+          "id": "case.shoe.R.B",
+          "type": "ground_y",
+          "gapMm": 0
+        },
+        {
+          "index": 24,
+          "id": "case.shoe.R.F",
+          "type": "ground_y",
+          "gapMm": 0
+        },
+        {
+          "index": 26,
+          "id": "case.wheel.R",
+          "type": "ground_y",
+          "gapMm": 0
+        }
+      ],
+      "usedFallbackLargest": false,
+      "mainPartCount": 405,
+      "connectedToMainCount": 405,
+      "connectivityRatio": 1,
+      "mainComponentCount": 1,
+      "contactEdges": 977,
+      "skippedPenetratingEdges": 2,
+      "floatingCount": 0,
+      "floatingParts": [],
+      "externalManipulandumCount": 0,
+      "externalFloatingCount": 0,
+      "externalFloating": []
+    },
+    "explodeSweep": {
+      "steps": [
+        0.15,
+        0.5,
+        1
+      ],
+      "perStepSummary": [
+        {
+          "t": 0.15,
+          "totalCollisions": 2,
+          "nonNestedCollisions": 2,
+          "nestedStillColliding": 0,
+          "maxDepth_mm": 0.219
+        },
+        {
+          "t": 0.5,
+          "totalCollisions": 2,
+          "nonNestedCollisions": 2,
+          "nestedStillColliding": 0,
+          "maxDepth_mm": 0.219
+        },
+        {
+          "t": 1,
+          "totalCollisions": 0,
+          "nonNestedCollisions": 0,
+          "nestedStillColliding": 0,
+          "maxDepth_mm": 0
+        }
+      ],
+      "midNonNestedCollisionCount": 2,
+      "midNonNestedTop": [
+        {
+          "t": 0.15,
+          "partA": "fresh.heater",
+          "partB": "fresh.gutter",
+          "subA": "evaporators_piping",
+          "subB": "evaporators_piping",
+          "initiallyNested": false,
+          "contained": false,
+          "penetrationDepth_mm": 0.219,
+          "worldPoint": [
+            0.06,
+            811.78,
+            -201.05
+          ]
+        },
+        {
+          "t": 0.15,
+          "partA": "frozen.heater",
+          "partB": "frozen.gutter",
+          "subA": "evaporators_piping",
+          "subB": "evaporators_piping",
+          "initiallyNested": false,
+          "contained": false,
+          "penetrationDepth_mm": 0.219,
+          "worldPoint": [
+            0.06,
+            381.78,
+            -201.05
+          ]
+        }
+      ],
+      "finalCollisionCount": 0,
+      "finalTopCollisions": [],
+      "finalCrowdedCount": 0,
+      "finalCrowdedTop": []
+    },
+    "collisionGates": {
+      "extracted_parts_valid": true,
+      "static_zero_penetration": false,
+      "static_zero_severe_penetration": true,
+      "zero_floating_parts": true,
+      "explode_zero_collision": false,
+      "allCollisionGatesPassed": false
+    }
+  },
+  "interactiveProofs": {
+    "explodeVisualDiff": {
+      "meanAbsDiff": 16.829,
+      "changedPixels": 13338,
+      "changedRatio": 0.2316
+    },
+    "roundtripVisualDiff": {
+      "meanAbsDiff": 9.919,
+      "changedPixels": 12266,
+      "changedRatio": 0.213
+    },
+    "sectionMode": "section",
+    "sectionVisualDiff": {
+      "meanAbsDiff": 17.213,
+      "changedPixels": 12546,
+      "changedRatio": 0.2178
+    },
+    "workbenchMode": "quad",
+    "hasOrthoCamera": true,
+    "quadVisualDiff": {
+      "meanAbsDiff": 39.824,
+      "changedPixels": 40561,
+      "changedRatio": 0.7042
+    },
+    "clayCheck": {
+      "supported": true,
+      "meanAbsDiff": 9.518,
+      "changedPixels": 8017,
+      "changedRatio": 0.1392
+    }
+  },
+  "foregroundVisual": {
+    "maskMethod": "visibility_diff_exact",
+    "fgPixels": 12058,
+    "fgCoverage": 0.2093,
+    "bboxNorm": {
+      "minX": 0.353,
+      "minY": 0.1,
+      "maxX": 0.659,
+      "maxY": 0.917,
+      "widthFrac": 0.309,
+      "heightFrac": 0.822,
+      "aspectRatio": 0.669
+    },
+    "edgeClipped": false,
+    "tonalDynamicRange": 231.93,
+    "specularHighlightSpan": 104.69,
+    "microTextureLaplacian": 35.22
+  },
+  "evidence": {
+    "contactSheet": "/root/autodl-tmp/mech-verifier/audits_v3/cryo-pro-720/evidence/contact_sheet.png",
+    "dir": "/root/autodl-tmp/mech-verifier/audits_v3/cryo-pro-720/evidence"
+  }
+}
