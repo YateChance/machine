@@ -1,0 +1,23 @@
+{
+  "input": "text",
+  "prompt": "pearl_white_composite",
+  "sizeM": [
+    0.12,
+    0.12
+  ],
+  "seed": 400,
+  "params": {
+    "family": 0,
+    "red": 0.76,
+    "green": 0.82,
+    "blue": 0.86,
+    "rough": 0.20013825386676473,
+    "metal": 0.03,
+    "grain": 0.1071340074873995,
+    "gain": 0.8686419490212575
+  },
+  "assumptions": [
+    "Hero crop is a shading reference, not calibrated reflectance."
+  ],
+  "invariants": []
+}

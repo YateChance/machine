@@ -1,0 +1,22 @@
+{
+  "input": "text",
+  "prompt": "极地白微珠喷砂陶瓷，浅擦痕",
+  "sizeM": [
+    0.024,
+    0.024
+  ],
+  "seed": 473,
+  "params": {
+    "kind": 0,
+    "red": 238,
+    "green": 241,
+    "blue": 243,
+    "metal": 0.08,
+    "grain": 0.7817010667640716,
+    "exposure": 0.925,
+    "gloss": 0.34502455338835714
+  },
+  "assumptions": [
+    "24 mm square swatch; roughness and metalness constrained by engineering specification"
+  ]
+}

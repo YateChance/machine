@@ -1,0 +1,22 @@
+{
+  "input": "text",
+  "prompt": "抗粘碳黑磨砂 ABS",
+  "sizeM": [
+    0.024,
+    0.024
+  ],
+  "seed": 477,
+  "params": {
+    "kind": 4,
+    "red": 28,
+    "green": 30,
+    "blue": 34,
+    "metal": 0.045,
+    "grain": 1,
+    "exposure": 1,
+    "gloss": 0.425
+  },
+  "assumptions": [
+    "24 mm square swatch; roughness and metalness constrained by engineering specification"
+  ]
+}

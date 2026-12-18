@@ -1,0 +1,16 @@
+{
+  "name": "aero-h400-cad",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "scripts": {
+    "pbr": "bash scripts/gpu-lock.sh pbr",
+    "build": "bash -c 'source templates/env.sh && node scripts/build.mjs'",
+    "pretest": "npm run build",
+    "test": "bash -c 'source templates/env.sh && node --test tests/*.test.mjs'",
+    "verify:phase1": "bash scripts/gpu-lock.sh phase1",
+    "verify:gpu": "bash scripts/gpu-lock.sh final"
+  },
+  "dependencies": { "three": "0.187.0" },
+  "devDependencies": { "esbuild": "0.25.12", "playwright": "1.65.1", "sharp": "0.35.6" }
+}

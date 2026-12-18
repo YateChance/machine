@@ -1,0 +1,71 @@
+{
+  "id": "aircraft-rotorcraft",
+  "version": "4.0",
+  "displayName": "固定翼与旋翼航空器",
+  "unit": "mm",
+  "unitToMm": 1,
+  "typicalScaleMm": [500, 90000],
+  "partCountRange": {
+    "compact": [45, 180],
+    "standard": [180, 450],
+    "flagship": [450, 2000]
+  },
+  "stagedSculpting": {
+    "autoTwoStageAboveParts": 350,
+    "defaultStages": 2
+  },
+  "spatialAudit": {
+    "insetMm": 0.4,
+    "adaptiveInsetThicknessRatio": 0.25,
+    "minInsetMm": 0.01,
+    "contactToleranceMm": 1.8,
+    "terminalGapMm": 4,
+    "groundToleranceMm": 2,
+    "coaxialGapRangeMm": [0.05, 0.65],
+    "supportMode": "single_component",
+    "rootAnchors": [
+      {
+        "type": "ground_y",
+        "y": 0,
+        "tolMm": 2
+      }
+    ],
+    "sweepStepsDev": 100,
+    "sweepStepsRL": 20,
+    "maxGapSearchMm": 40,
+    "subassemblyOverrides": {
+      "rotor": {
+        "insetMm": 0.08,
+        "contactToleranceMm": 0.25,
+        "coaxialGapRangeMm": [0.02, 0.25]
+      },
+      "swashplate": {
+        "insetMm": 0.03,
+        "contactToleranceMm": 0.12,
+        "coaxialGapRangeMm": [0.01, 0.12]
+      },
+      "fuselage": {
+        "insetMm": 0.45,
+        "contactToleranceMm": 2
+      }
+    }
+  },
+  "explodeMode": "axial_5stage",
+  "motionPrimitives": ["revolute_1dof", "prismatic", "screw", "four_bar", "spherical", "piecewise_latch", "rigid_body"],
+  "uvPolicy": {
+    "defaultMode": "triplanar",
+    "directionalCategories": ["carbon", "brushed", "airfoil"],
+    "defaultTileMm": 120
+  },
+  "visualPolicy": {
+    "defaultTheme": "light_study",
+    "foregroundMaskMode": "border_median",
+    "requireClearcoat": true,
+    "clearcoatMin": 0.35,
+    "pbrFamiliesMin": 6,
+    "drawCallWarn": 2500
+  },
+  "defaultTraits": ["rotor-swashplate", "fluid-hydraulic", "gear-train"],
+  "requiredSubsystems": ["primary-structure", "lifting-surfaces", "propulsion", "control-links", "landing-gear", "power-distribution"],
+  "requiredFaultInjections": ["spinning-stator", "drifting-ball", "broken-tail-drive", "wrong-ratio", "eccentric-pin"]
+}

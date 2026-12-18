@@ -1,0 +1,55 @@
+{
+  "id": "ground-vehicle",
+  "version": "4.0",
+  "displayName": "轮式与履带车辆",
+  "unit": "mm",
+  "unitToMm": 1,
+  "typicalScaleMm": [500, 15000],
+  "partCountRange": {
+    "compact": [50, 200],
+    "standard": [200, 550],
+    "flagship": [550, 1800]
+  },
+  "stagedSculpting": {
+    "autoTwoStageAboveParts": 450,
+    "defaultStages": 2
+  },
+  "spatialAudit": {
+    "insetMm": 0.35,
+    "adaptiveInsetThicknessRatio": 0.25,
+    "minInsetMm": 0.01,
+    "contactToleranceMm": 1.5,
+    "terminalGapMm": 3,
+    "groundToleranceMm": 2,
+    "coaxialGapRangeMm": [0.15, 0.5],
+    "supportMode": "single_component",
+    "rootAnchors": [
+      {
+        "type": "ground_y",
+        "y": 0,
+        "tolMm": 2
+      }
+    ],
+    "sweepStepsDev": 100,
+    "sweepStepsRL": 15,
+    "maxGapSearchMm": 80
+  },
+  "explodeMode": "axial_5stage",
+  "motionPrimitives": ["revolute_1dof", "prismatic", "screw", "four_bar", "slider_crank", "spherical", "piecewise_latch", "closed_loop_track", "rigid_body"],
+  "uvPolicy": {
+    "defaultMode": "triplanar",
+    "directionalCategories": ["brushed", "carbon", "webbing"],
+    "defaultTileMm": 64
+  },
+  "visualPolicy": {
+    "defaultTheme": "dark_lab",
+    "foregroundMaskMode": "border_median",
+    "requireClearcoat": true,
+    "clearcoatMin": 0.5,
+    "pbrFamiliesMin": 6,
+    "drawCallWarn": 2500
+  },
+  "defaultTraits": ["gear-train", "fluid-hydraulic", "electronics-harness"],
+  "requiredSubsystems": ["chassis", "propulsion", "transmission", "running-gear", "suspension", "controls", "braking", "thermal", "energy", "harness", "protection"],
+  "requiredFaultInjections": ["off-axis", "wrong-ratio", "detached-feed", "reverse-withdrawal", "deep-bore", "track-open", "spinning-stator"]
+}

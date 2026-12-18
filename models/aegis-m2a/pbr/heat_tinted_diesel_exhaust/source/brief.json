@@ -1,0 +1,22 @@
+{
+  "input": "text",
+  "prompt": "heat_tinted_diesel_exhaust",
+  "sizeM": [
+    0.256,
+    0.256
+  ],
+  "seed": 7044,
+  "params": {
+    "family": 4,
+    "red": 0.346,
+    "green": 0.262,
+    "blue": 0.209,
+    "rough": 0.39,
+    "metal": 0.82,
+    "grain": 0.8455729939519661,
+    "gain": 0.9802475420641714
+  },
+  "assumptions": [
+    "Studio light, estimated linear reflectance, 256 mm square"
+  ]
+}

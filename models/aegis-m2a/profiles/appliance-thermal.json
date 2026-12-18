@@ -1,0 +1,55 @@
+{
+  "id": "appliance-thermal",
+  "version": "4.0",
+  "displayName": "热工设备与家电",
+  "unit": "mm",
+  "unitToMm": 1,
+  "typicalScaleMm": [120, 5000],
+  "partCountRange": {
+    "compact": [20, 80],
+    "standard": [80, 220],
+    "flagship": [220, 850]
+  },
+  "stagedSculpting": {
+    "autoTwoStageAboveParts": 250,
+    "defaultStages": 1
+  },
+  "spatialAudit": {
+    "insetMm": 0.15,
+    "adaptiveInsetThicknessRatio": 0.25,
+    "minInsetMm": 0.01,
+    "contactToleranceMm": 0.7,
+    "terminalGapMm": 2,
+    "groundToleranceMm": 1,
+    "coaxialGapRangeMm": [0.05, 0.4],
+    "supportMode": "single_component",
+    "rootAnchors": [
+      {
+        "type": "ground_y",
+        "y": 0,
+        "tolMm": 1
+      }
+    ],
+    "sweepStepsDev": 100,
+    "sweepStepsRL": 15,
+    "maxGapSearchMm": 15
+  },
+  "explodeMode": "axial_5stage",
+  "motionPrimitives": ["revolute_1dof", "prismatic", "screw", "four_bar", "spherical", "piecewise_latch", "com_tipping"],
+  "uvPolicy": {
+    "defaultMode": "triplanar",
+    "directionalCategories": ["brushed", "insulation", "woven"],
+    "defaultTileMm": 80
+  },
+  "visualPolicy": {
+    "defaultTheme": "light_study",
+    "foregroundMaskMode": "border_median",
+    "requireClearcoat": false,
+    "clearcoatMin": 0,
+    "pbrFamiliesMin": 5,
+    "drawCallWarn": 1400
+  },
+  "defaultTraits": ["sheet-metal-enclosure", "thermal-loop", "appliance-hinge-mullion", "electronics-harness"],
+  "requiredSubsystems": ["enclosure", "insulation", "thermal-source", "air-path", "closure", "controls", "power", "protection"],
+  "requiredFaultInjections": ["detached-feed", "seal-gap", "early-latch", "rotating-housing", "blocked-slide"]
+}

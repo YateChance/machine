@@ -1,0 +1,17 @@
+{
+  "samples": 1744,
+  "maxima": {
+    "partCount": 567,
+    "jointCount": 73,
+    "pinCount": 50,
+    "maxOffAxisJointAngle_rad": 2.220446049250313e-16,
+    "maxPinAxisMisalignment_rad": 0,
+    "maxPinOffset_mm": 0,
+    "maxLinkagePinError_mm": 8.526628476568654e-14,
+    "maxCoplanarityError_mm": 2.7977620220553945e-14,
+    "maxPadPenetration_mm": 0,
+    "jointLimitViolations": 0,
+    "nonFiniteMatrices": 0,
+    "maxDrivingPadGap_mm": 0.36028060552658125
+  }
+}

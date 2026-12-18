@@ -1,0 +1,22 @@
+{
+  "input": "text",
+  "prompt": "祖母绿青阳极氧化，细铣刀进给纹",
+  "sizeM": [
+    0.024,
+    0.024
+  ],
+  "seed": 475,
+  "params": {
+    "kind": 2,
+    "red": 14,
+    "green": 138,
+    "blue": 125,
+    "metal": 0.82,
+    "grain": 0.8772339137829841,
+    "exposure": 0.9533233258585097,
+    "gloss": 0.264
+  },
+  "assumptions": [
+    "24 mm square swatch; roughness and metalness constrained by engineering specification"
+  ]
+}

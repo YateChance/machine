@@ -1,0 +1,23 @@
+{
+  "input": "text",
+  "prompt": "matte_elastomer_rubber",
+  "sizeM": [
+    0.095,
+    0.095
+  ],
+  "seed": 405,
+  "params": {
+    "family": 5,
+    "red": 0.017,
+    "green": 0.02,
+    "blue": 0.024,
+    "rough": 0.7801506777088624,
+    "metal": 0.01,
+    "grain": 0.42243767246794894,
+    "gain": 1.0344455757155082
+  },
+  "assumptions": [
+    "Hero crop is a shading reference, not calibrated reflectance."
+  ],
+  "invariants": []
+}

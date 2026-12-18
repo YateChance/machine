@@ -1,0 +1,4267 @@
+{
+  "sha256": "4496a8d8fe0df38b4d56381bedc1f7d9b4e7673686c0f1e7d877c81030be36f5",
+  "profile": "aircraft-rotorcraft",
+  "traits": [
+    "rotor-swashplate",
+    "fluid-hydraulic",
+    "gear-train",
+    "sheet-metal-enclosure",
+    "electronics-harness"
+  ],
+  "parts": 693,
+  "partNumbers": 354,
+  "meshes": 3093,
+  "physicalTriangles": 669488,
+  "uv": {
+    "ok": true,
+    "meshCount": 3093,
+    "triangleCount": 669488,
+    "missingUvMeshes": [],
+    "nonFiniteUvCount": 0,
+    "degenerateUvTriCount": 0,
+    "badSamples": []
+  },
+  "aircraftBounds": {
+    "min": [
+      -5400,
+      0,
+      -7822
+    ],
+    "max": [
+      5400,
+      3180,
+      5400
+    ]
+  },
+  "shoes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "roots": [
+    "wear-shoe--1-0",
+    "wear-shoe--1-1",
+    "wear-shoe--1-2",
+    "wear-shoe--1-3",
+    "wear-shoe-1-0",
+    "wear-shoe-1-1",
+    "wear-shoe-1-2",
+    "wear-shoe-1-3"
+  ],
+  "totalPairs": 239778,
+  "candidates": 2038,
+  "overlaps": 0,
+  "exemptPairs": 0,
+  "floating": 0,
+  "contacts": 1062,
+  "supports": {
+    "wear-shoe--1-0": {
+      "parentInstanceId": null,
+      "supportGapMm": 0
+    },
+    "skid--1": {
+      "parentInstanceId": "wear-shoe--1-0",
+      "supportGapMm": 0
+    },
+    "step-bracket--1-0": {
+      "parentInstanceId": "skid--1",
+      "supportGapMm": 0
+    },
+    "step-bracket--1-1": {
+      "parentInstanceId": "skid--1",
+      "supportGapMm": 0
+    },
+    "skid-saddle--1-0": {
+      "parentInstanceId": "skid--1",
+      "supportGapMm": 0
+    },
+    "skid-saddle--1-1": {
+      "parentInstanceId": "skid--1",
+      "supportGapMm": 0
+    },
+    "wear-shoe--1-1": {
+      "parentInstanceId": "skid--1",
+      "supportGapMm": 0
+    },
+    "wear-shoe--1-2": {
+      "parentInstanceId": "skid--1",
+      "supportGapMm": 0
+    },
+    "wear-shoe--1-3": {
+      "parentInstanceId": "skid--1",
+      "supportGapMm": 0
+    },
+    "boarding-rail--1": {
+      "parentInstanceId": "step-bracket--1-0",
+      "supportGapMm": 0
+    },
+    "cross-tube-0": {
+      "parentInstanceId": "skid-saddle--1-0",
+      "supportGapMm": 0
+    },
+    "cross-tube-1": {
+      "parentInstanceId": "skid-saddle--1-1",
+      "supportGapMm": 0
+    },
+    "damper-mount--1-0": {
+      "parentInstanceId": "cross-tube-0",
+      "supportGapMm": 0
+    },
+    "damper-mount-1-0": {
+      "parentInstanceId": "cross-tube-0",
+      "supportGapMm": 0
+    },
+    "skid-saddle-1-0": {
+      "parentInstanceId": "cross-tube-0",
+      "supportGapMm": 0
+    },
+    "damper-mount--1-1": {
+      "parentInstanceId": "cross-tube-1",
+      "supportGapMm": 0
+    },
+    "damper-mount-1-1": {
+      "parentInstanceId": "cross-tube-1",
+      "supportGapMm": 0
+    },
+    "skid-saddle-1-1": {
+      "parentInstanceId": "cross-tube-1",
+      "supportGapMm": 0
+    },
+    "keel--1": {
+      "parentInstanceId": "damper-mount--1-0",
+      "supportGapMm": 0
+    },
+    "mount-pin--1-0--1": {
+      "parentInstanceId": "damper-mount--1-0",
+      "supportGapMm": 0.46142945769085747
+    },
+    "mount-pin--1-0-1": {
+      "parentInstanceId": "damper-mount--1-0",
+      "supportGapMm": 0.46142945769085714
+    },
+    "keel-1": {
+      "parentInstanceId": "damper-mount-1-0",
+      "supportGapMm": 0
+    },
+    "mount-pin-1-0--1": {
+      "parentInstanceId": "damper-mount-1-0",
+      "supportGapMm": 0.46142945769085747
+    },
+    "mount-pin-1-0-1": {
+      "parentInstanceId": "damper-mount-1-0",
+      "supportGapMm": 0.46142945769085714
+    },
+    "skid-1": {
+      "parentInstanceId": "skid-saddle-1-0",
+      "supportGapMm": 0
+    },
+    "mount-pin--1-1--1": {
+      "parentInstanceId": "damper-mount--1-1",
+      "supportGapMm": 0.46142945769085747
+    },
+    "mount-pin--1-1-1": {
+      "parentInstanceId": "damper-mount--1-1",
+      "supportGapMm": 0.46142945769085714
+    },
+    "mount-pin-1-1--1": {
+      "parentInstanceId": "damper-mount-1-1",
+      "supportGapMm": 0.46142945769085747
+    },
+    "mount-pin-1-1-1": {
+      "parentInstanceId": "damper-mount-1-1",
+      "supportGapMm": 0.46142945769085714
+    },
+    "bulkhead-1": {
+      "parentInstanceId": "keel--1",
+      "supportGapMm": 0
+    },
+    "bulkhead-2": {
+      "parentInstanceId": "keel--1",
+      "supportGapMm": 0
+    },
+    "bulkhead-3": {
+      "parentInstanceId": "keel--1",
+      "supportGapMm": 0
+    },
+    "bulkhead-4": {
+      "parentInstanceId": "keel--1",
+      "supportGapMm": 0
+    },
+    "bulkhead-5": {
+      "parentInstanceId": "keel--1",
+      "supportGapMm": 0
+    },
+    "bulkhead-6": {
+      "parentInstanceId": "keel--1",
+      "supportGapMm": 0
+    },
+    "bulkhead-0": {
+      "parentInstanceId": "keel--1",
+      "supportGapMm": 0
+    },
+    "nose-pan-right": {
+      "parentInstanceId": "keel--1",
+      "supportGapMm": 1
+    },
+    "bulkhead-7": {
+      "parentInstanceId": "keel--1",
+      "supportGapMm": 0
+    },
+    "passenger-tracks-right": {
+      "parentInstanceId": "keel--1",
+      "supportGapMm": 0
+    },
+    "pilot-tracks-right": {
+      "parentInstanceId": "keel--1",
+      "supportGapMm": 0
+    },
+    "panel-carrier": {
+      "parentInstanceId": "keel--1",
+      "supportGapMm": 0
+    },
+    "keel-tie--1": {
+      "parentInstanceId": "keel--1",
+      "supportGapMm": 0.38268323210367927
+    },
+    "mixer-plinth": {
+      "parentInstanceId": "keel--1",
+      "supportGapMm": 0
+    },
+    "battery-tray": {
+      "parentInstanceId": "keel--1",
+      "supportGapMm": 0
+    },
+    "console-bridge": {
+      "parentInstanceId": "keel--1",
+      "supportGapMm": 0
+    },
+    "fuel-band-0--1": {
+      "parentInstanceId": "keel--1",
+      "supportGapMm": 0
+    },
+    "fuel-band-1--1": {
+      "parentInstanceId": "keel--1",
+      "supportGapMm": 0
+    },
+    "nose-pan-left": {
+      "parentInstanceId": "keel-1",
+      "supportGapMm": 1
+    },
+    "passenger-tracks-left": {
+      "parentInstanceId": "keel-1",
+      "supportGapMm": 0
+    },
+    "pilot-tracks-left": {
+      "parentInstanceId": "keel-1",
+      "supportGapMm": 0
+    },
+    "fuel-band-0-1": {
+      "parentInstanceId": "keel-1",
+      "supportGapMm": 0
+    },
+    "fuel-band-1-1": {
+      "parentInstanceId": "keel-1",
+      "supportGapMm": 0
+    },
+    "keel-tie-1": {
+      "parentInstanceId": "keel-1",
+      "supportGapMm": 0.3826832321036794
+    },
+    "wear-shoe-1-0": {
+      "parentInstanceId": "skid-1",
+      "supportGapMm": 0
+    },
+    "wear-shoe-1-1": {
+      "parentInstanceId": "skid-1",
+      "supportGapMm": 0
+    },
+    "wear-shoe-1-2": {
+      "parentInstanceId": "skid-1",
+      "supportGapMm": 0
+    },
+    "wear-shoe-1-3": {
+      "parentInstanceId": "skid-1",
+      "supportGapMm": 0
+    },
+    "step-bracket-1-0": {
+      "parentInstanceId": "skid-1",
+      "supportGapMm": 0
+    },
+    "step-bracket-1-1": {
+      "parentInstanceId": "skid-1",
+      "supportGapMm": 0
+    },
+    "sill--1": {
+      "parentInstanceId": "bulkhead-1",
+      "supportGapMm": 0.20000000000004547
+    },
+    "deck": {
+      "parentInstanceId": "bulkhead-1",
+      "supportGapMm": 0
+    },
+    "sill-1": {
+      "parentInstanceId": "bulkhead-1",
+      "supportGapMm": 0.20000000000004547
+    },
+    "roof-rail--1": {
+      "parentInstanceId": "bulkhead-4",
+      "supportGapMm": 1.0542952440082718
+    },
+    "roof-knee--1": {
+      "parentInstanceId": "bulkhead-4",
+      "supportGapMm": 1.6201387540807535
+    },
+    "roof-rail-1": {
+      "parentInstanceId": "bulkhead-4",
+      "supportGapMm": 1.0542952440082718
+    },
+    "roof-knee-1": {
+      "parentInstanceId": "bulkhead-4",
+      "supportGapMm": 1.6201387540807572
+    },
+    "overhead-console": {
+      "parentInstanceId": "bulkhead-5",
+      "supportGapMm": 0
+    },
+    "nose-fairing-right": {
+      "parentInstanceId": "nose-pan-right",
+      "supportGapMm": 1
+    },
+    "nose-fairing-left": {
+      "parentInstanceId": "nose-pan-right",
+      "supportGapMm": 1.4142135623730951
+    },
+    "nose-hoop": {
+      "parentInstanceId": "bulkhead-7",
+      "supportGapMm": 0
+    },
+    "nose-spine--1": {
+      "parentInstanceId": "bulkhead-7",
+      "supportGapMm": 0
+    },
+    "nose-spine-1": {
+      "parentInstanceId": "bulkhead-7",
+      "supportGapMm": 0
+    },
+    "keel-side--1": {
+      "parentInstanceId": "passenger-tracks-right",
+      "supportGapMm": 0
+    },
+    "passenger-cradle-right": {
+      "parentInstanceId": "passenger-tracks-right",
+      "supportGapMm": 0
+    },
+    "pilot-cradle-right": {
+      "parentInstanceId": "pilot-tracks-right",
+      "supportGapMm": 0
+    },
+    "instrument-panel": {
+      "parentInstanceId": "panel-carrier",
+      "supportGapMm": 0
+    },
+    "control-mixer": {
+      "parentInstanceId": "mixer-plinth",
+      "supportGapMm": 0
+    },
+    "hyd-reservoir": {
+      "parentInstanceId": "battery-tray",
+      "supportGapMm": 0
+    },
+    "avionics": {
+      "parentInstanceId": "battery-tray",
+      "supportGapMm": 0
+    },
+    "battery": {
+      "parentInstanceId": "battery-tray",
+      "supportGapMm": 0
+    },
+    "center-console": {
+      "parentInstanceId": "console-bridge",
+      "supportGapMm": 0
+    },
+    "fuel-retainer-0": {
+      "parentInstanceId": "fuel-band-0--1",
+      "supportGapMm": 0
+    },
+    "fuel-retainer-1": {
+      "parentInstanceId": "fuel-band-1--1",
+      "supportGapMm": 0
+    },
+    "passenger-cradle-left": {
+      "parentInstanceId": "passenger-tracks-left",
+      "supportGapMm": 0
+    },
+    "keel-side-1": {
+      "parentInstanceId": "passenger-tracks-left",
+      "supportGapMm": 0
+    },
+    "pilot-cradle-left": {
+      "parentInstanceId": "pilot-tracks-left",
+      "supportGapMm": 0
+    },
+    "boarding-rail-1": {
+      "parentInstanceId": "step-bracket-1-0",
+      "supportGapMm": 0
+    },
+    "door-post-right": {
+      "parentInstanceId": "sill--1",
+      "supportGapMm": 0
+    },
+    "skin-rib-1835-right": {
+      "parentInstanceId": "sill--1",
+      "supportGapMm": 1.599999999999909
+    },
+    "skin-rib-820-right": {
+      "parentInstanceId": "sill--1",
+      "supportGapMm": 1.599999999999909
+    },
+    "skin-rib-240-right": {
+      "parentInstanceId": "sill--1",
+      "supportGapMm": 1.599999999999909
+    },
+    "strut--1-0": {
+      "parentInstanceId": "sill--1",
+      "supportGapMm": 0
+    },
+    "strut--1-1": {
+      "parentInstanceId": "sill--1",
+      "supportGapMm": 0
+    },
+    "strut--1-2": {
+      "parentInstanceId": "sill--1",
+      "supportGapMm": 0
+    },
+    "strut--1-3": {
+      "parentInstanceId": "sill--1",
+      "supportGapMm": 0
+    },
+    "deck-edge--1": {
+      "parentInstanceId": "deck",
+      "supportGapMm": 0
+    },
+    "aft-firewall": {
+      "parentInstanceId": "deck",
+      "supportGapMm": 0
+    },
+    "mgb-sump": {
+      "parentInstanceId": "deck",
+      "supportGapMm": 0
+    },
+    "power-rail--1": {
+      "parentInstanceId": "deck",
+      "supportGapMm": 0
+    },
+    "power-rail-1": {
+      "parentInstanceId": "deck",
+      "supportGapMm": 0
+    },
+    "tail-support-0": {
+      "parentInstanceId": "deck",
+      "supportGapMm": 0
+    },
+    "tail-support-1": {
+      "parentInstanceId": "deck",
+      "supportGapMm": 0
+    },
+    "deck-edge-1": {
+      "parentInstanceId": "deck",
+      "supportGapMm": 0
+    },
+    "strut-1-0": {
+      "parentInstanceId": "sill-1",
+      "supportGapMm": 0
+    },
+    "strut-1-1": {
+      "parentInstanceId": "sill-1",
+      "supportGapMm": 0
+    },
+    "strut-1-2": {
+      "parentInstanceId": "sill-1",
+      "supportGapMm": 0
+    },
+    "strut-1-3": {
+      "parentInstanceId": "sill-1",
+      "supportGapMm": 0
+    },
+    "door-post-left": {
+      "parentInstanceId": "sill-1",
+      "supportGapMm": 0
+    },
+    "skin-rib-1835-left": {
+      "parentInstanceId": "sill-1",
+      "supportGapMm": 1.599999999999909
+    },
+    "skin-rib-820-left": {
+      "parentInstanceId": "sill-1",
+      "supportGapMm": 1.599999999999909
+    },
+    "skin-rib-240-left": {
+      "parentInstanceId": "sill-1",
+      "supportGapMm": 1.599999999999909
+    },
+    "windshield-post--1": {
+      "parentInstanceId": "roof-rail--1",
+      "supportGapMm": 0.6774756453276807
+    },
+    "windshield-post-1": {
+      "parentInstanceId": "roof-rail-1",
+      "supportGapMm": 0.6774756453276807
+    },
+    "circuit-bank--1": {
+      "parentInstanceId": "overhead-console",
+      "supportGapMm": 0
+    },
+    "circuit-bank-1": {
+      "parentInstanceId": "overhead-console",
+      "supportGapMm": 0
+    },
+    "hinge-0-right": {
+      "parentInstanceId": "nose-fairing-right",
+      "supportGapMm": 0.47195492595556976
+    },
+    "windscreen-rim-right": {
+      "parentInstanceId": "nose-fairing-right",
+      "supportGapMm": 1
+    },
+    "brow-seal-right": {
+      "parentInstanceId": "nose-fairing-right",
+      "supportGapMm": 0.680938720703125
+    },
+    "rocker-right": {
+      "parentInstanceId": "nose-fairing-right",
+      "supportGapMm": 1
+    },
+    "windscreen-rim-left": {
+      "parentInstanceId": "nose-fairing-right",
+      "supportGapMm": 1.4142135623730951
+    },
+    "brow-seal-left": {
+      "parentInstanceId": "nose-fairing-left",
+      "supportGapMm": 0.680938720703125
+    },
+    "rocker-left": {
+      "parentInstanceId": "nose-fairing-left",
+      "supportGapMm": 1
+    },
+    "hinge-0-left": {
+      "parentInstanceId": "nose-fairing-left",
+      "supportGapMm": 0.47195492595546984
+    },
+    "passenger-cushion-right": {
+      "parentInstanceId": "passenger-cradle-right",
+      "supportGapMm": 0
+    },
+    "passenger-backrest-right": {
+      "parentInstanceId": "passenger-cradle-right",
+      "supportGapMm": 0
+    },
+    "pilot-cushion-right": {
+      "parentInstanceId": "pilot-cradle-right",
+      "supportGapMm": 0
+    },
+    "pilot-backrest-right": {
+      "parentInstanceId": "pilot-cradle-right",
+      "supportGapMm": 0
+    },
+    "glare-shield": {
+      "parentInstanceId": "instrument-panel",
+      "supportGapMm": 0
+    },
+    "standby--1": {
+      "parentInstanceId": "instrument-panel",
+      "supportGapMm": 0
+    },
+    "mfd-0": {
+      "parentInstanceId": "instrument-panel",
+      "supportGapMm": 0
+    },
+    "mfd-1": {
+      "parentInstanceId": "instrument-panel",
+      "supportGapMm": 0
+    },
+    "mfd-2": {
+      "parentInstanceId": "instrument-panel",
+      "supportGapMm": 0
+    },
+    "standby-1": {
+      "parentInstanceId": "instrument-panel",
+      "supportGapMm": 0
+    },
+    "collective": {
+      "parentInstanceId": "control-mixer",
+      "supportGapMm": 0
+    },
+    "mix-rocker-1": {
+      "parentInstanceId": "control-mixer",
+      "supportGapMm": 0
+    },
+    "pedal-pushrod--1": {
+      "parentInstanceId": "control-mixer",
+      "supportGapMm": 0
+    },
+    "mix-rocker-2": {
+      "parentInstanceId": "control-mixer",
+      "supportGapMm": 0
+    },
+    "pedal-pushrod-1": {
+      "parentInstanceId": "control-mixer",
+      "supportGapMm": 0
+    },
+    "mix-rocker-0": {
+      "parentInstanceId": "control-mixer",
+      "supportGapMm": 0
+    },
+    "cyclic": {
+      "parentInstanceId": "control-mixer",
+      "supportGapMm": 0
+    },
+    "hyd-pump": {
+      "parentInstanceId": "hyd-reservoir",
+      "supportGapMm": 0
+    },
+    "bus-harness": {
+      "parentInstanceId": "avionics",
+      "supportGapMm": 1.4985351562499993
+    },
+    "radio-0": {
+      "parentInstanceId": "center-console",
+      "supportGapMm": 0
+    },
+    "radio-1": {
+      "parentInstanceId": "center-console",
+      "supportGapMm": 0
+    },
+    "radio-2": {
+      "parentInstanceId": "center-console",
+      "supportGapMm": 0
+    },
+    "belly-keel-right": {
+      "parentInstanceId": "fuel-retainer-0",
+      "supportGapMm": 0
+    },
+    "fuel-cell": {
+      "parentInstanceId": "fuel-retainer-0",
+      "supportGapMm": 0
+    },
+    "belly-keel-left": {
+      "parentInstanceId": "fuel-retainer-0",
+      "supportGapMm": 0
+    },
+    "passenger-cushion-left": {
+      "parentInstanceId": "passenger-cradle-left",
+      "supportGapMm": 0
+    },
+    "passenger-backrest-left": {
+      "parentInstanceId": "passenger-cradle-left",
+      "supportGapMm": 0
+    },
+    "pilot-cushion-left": {
+      "parentInstanceId": "pilot-cradle-left",
+      "supportGapMm": 0
+    },
+    "pilot-backrest-left": {
+      "parentInstanceId": "pilot-cradle-left",
+      "supportGapMm": 0
+    },
+    "sliding-door-right": {
+      "parentInstanceId": "door-post-right",
+      "supportGapMm": 1
+    },
+    "slider-rail-1-right": {
+      "parentInstanceId": "door-post-right",
+      "supportGapMm": 0
+    },
+    "threshold-right": {
+      "parentInstanceId": "door-post-right",
+      "supportGapMm": 1
+    },
+    "shoulder-right": {
+      "parentInstanceId": "door-post-right",
+      "supportGapMm": 1
+    },
+    "fuselage-side-right": {
+      "parentInstanceId": "skin-rib-1835-right",
+      "supportGapMm": 0.9050224557392083
+    },
+    "mgb-cowl-right": {
+      "parentInstanceId": "deck-edge--1",
+      "supportGapMm": 1
+    },
+    "engine-cowl-right": {
+      "parentInstanceId": "deck-edge--1",
+      "supportGapMm": 1
+    },
+    "boom-ring-0": {
+      "parentInstanceId": "aft-firewall",
+      "supportGapMm": 0.9999999999999183
+    },
+    "mgb-lower": {
+      "parentInstanceId": "mgb-sump",
+      "supportGapMm": 0
+    },
+    "bevel-seat": {
+      "parentInstanceId": "mgb-sump",
+      "supportGapMm": 0
+    },
+    "hanger-0--1": {
+      "parentInstanceId": "tail-support-0",
+      "supportGapMm": 0
+    },
+    "hanger-1--1": {
+      "parentInstanceId": "tail-support-1",
+      "supportGapMm": 0
+    },
+    "mgb-cowl-left": {
+      "parentInstanceId": "deck-edge-1",
+      "supportGapMm": 1
+    },
+    "engine-cowl-left": {
+      "parentInstanceId": "deck-edge-1",
+      "supportGapMm": 1
+    },
+    "shoulder-left": {
+      "parentInstanceId": "door-post-left",
+      "supportGapMm": 1
+    },
+    "threshold-left": {
+      "parentInstanceId": "door-post-left",
+      "supportGapMm": 1
+    },
+    "slider-rail-1-left": {
+      "parentInstanceId": "door-post-left",
+      "supportGapMm": 0
+    },
+    "sliding-door-left": {
+      "parentInstanceId": "door-post-left",
+      "supportGapMm": 1
+    },
+    "fuselage-side-left": {
+      "parentInstanceId": "skin-rib-1835-left",
+      "supportGapMm": 0.9050224557390978
+    },
+    "hinge-pivot-0-right": {
+      "parentInstanceId": "hinge-0-right",
+      "supportGapMm": 0
+    },
+    "pilot-door-right": {
+      "parentInstanceId": "hinge-0-right",
+      "supportGapMm": 0.9433591005882713
+    },
+    "windscreen-seal-right": {
+      "parentInstanceId": "windscreen-rim-right",
+      "supportGapMm": 0.2888786861198005
+    },
+    "canopy-right": {
+      "parentInstanceId": "windscreen-rim-right",
+      "supportGapMm": 1
+    },
+    "wiper-right": {
+      "parentInstanceId": "windscreen-rim-right",
+      "supportGapMm": 1.1479757757488156
+    },
+    "canopy-left": {
+      "parentInstanceId": "windscreen-rim-right",
+      "supportGapMm": 1.4142135623730951
+    },
+    "chin-glass-right": {
+      "parentInstanceId": "brow-seal-right",
+      "supportGapMm": 0.68096923828125
+    },
+    "slider-rail-0-right": {
+      "parentInstanceId": "rocker-right",
+      "supportGapMm": 1
+    },
+    "aft-chine-right": {
+      "parentInstanceId": "rocker-right",
+      "supportGapMm": 1
+    },
+    "windscreen-seal-left": {
+      "parentInstanceId": "windscreen-rim-left",
+      "supportGapMm": 0.2888786861198005
+    },
+    "wiper-left": {
+      "parentInstanceId": "windscreen-rim-left",
+      "supportGapMm": 1.147975775748775
+    },
+    "chin-glass-left": {
+      "parentInstanceId": "brow-seal-left",
+      "supportGapMm": 0.68096923828125
+    },
+    "aft-chine-left": {
+      "parentInstanceId": "rocker-left",
+      "supportGapMm": 1
+    },
+    "slider-rail-0-left": {
+      "parentInstanceId": "rocker-left",
+      "supportGapMm": 1
+    },
+    "pilot-door-left": {
+      "parentInstanceId": "hinge-0-left",
+      "supportGapMm": 0.9433591005882139
+    },
+    "hinge-pivot-0-left": {
+      "parentInstanceId": "hinge-0-left",
+      "supportGapMm": 0
+    },
+    "passenger-lap--1-right": {
+      "parentInstanceId": "passenger-cushion-right",
+      "supportGapMm": 0
+    },
+    "passenger-buckle-right": {
+      "parentInstanceId": "passenger-cushion-right",
+      "supportGapMm": 0
+    },
+    "passenger-lap-1-right": {
+      "parentInstanceId": "passenger-cushion-right",
+      "supportGapMm": 0
+    },
+    "passenger-headrest-right": {
+      "parentInstanceId": "passenger-backrest-right",
+      "supportGapMm": 0
+    },
+    "passenger-harness--1-right": {
+      "parentInstanceId": "passenger-backrest-right",
+      "supportGapMm": 0
+    },
+    "passenger-harness-1-right": {
+      "parentInstanceId": "passenger-backrest-right",
+      "supportGapMm": 0
+    },
+    "pilot-lap--1-right": {
+      "parentInstanceId": "pilot-cushion-right",
+      "supportGapMm": 0
+    },
+    "pilot-buckle-right": {
+      "parentInstanceId": "pilot-cushion-right",
+      "supportGapMm": 0
+    },
+    "pilot-lap-1-right": {
+      "parentInstanceId": "pilot-cushion-right",
+      "supportGapMm": 0
+    },
+    "pilot-headrest-right": {
+      "parentInstanceId": "pilot-backrest-right",
+      "supportGapMm": 0
+    },
+    "pilot-harness--1-right": {
+      "parentInstanceId": "pilot-backrest-right",
+      "supportGapMm": 0
+    },
+    "pilot-harness-1-right": {
+      "parentInstanceId": "pilot-backrest-right",
+      "supportGapMm": 0
+    },
+    "mfd-glass-0": {
+      "parentInstanceId": "mfd-0",
+      "supportGapMm": 0
+    },
+    "mfd-glass-1": {
+      "parentInstanceId": "mfd-1",
+      "supportGapMm": 0
+    },
+    "mfd-glass-2": {
+      "parentInstanceId": "mfd-2",
+      "supportGapMm": 0
+    },
+    "mix-rod-1": {
+      "parentInstanceId": "mix-rocker-1",
+      "supportGapMm": 0.04998779296875
+    },
+    "pedal--1": {
+      "parentInstanceId": "pedal-pushrod--1",
+      "supportGapMm": 1.875422721795547e-16
+    },
+    "mix-rod-2": {
+      "parentInstanceId": "mix-rocker-2",
+      "supportGapMm": 0.04998779296875
+    },
+    "pedal-1": {
+      "parentInstanceId": "pedal-pushrod-1",
+      "supportGapMm": 1.875422721795547e-16
+    },
+    "mix-rod-0": {
+      "parentInstanceId": "mix-rocker-0",
+      "supportGapMm": 0.04998779296875
+    },
+    "fuel-flange": {
+      "parentInstanceId": "fuel-cell",
+      "supportGapMm": 0
+    },
+    "passenger-lap--1-left": {
+      "parentInstanceId": "passenger-cushion-left",
+      "supportGapMm": 0
+    },
+    "passenger-buckle-left": {
+      "parentInstanceId": "passenger-cushion-left",
+      "supportGapMm": 0
+    },
+    "passenger-lap-1-left": {
+      "parentInstanceId": "passenger-cushion-left",
+      "supportGapMm": 0
+    },
+    "passenger-headrest-left": {
+      "parentInstanceId": "passenger-backrest-left",
+      "supportGapMm": 0
+    },
+    "passenger-harness--1-left": {
+      "parentInstanceId": "passenger-backrest-left",
+      "supportGapMm": 0
+    },
+    "passenger-harness-1-left": {
+      "parentInstanceId": "passenger-backrest-left",
+      "supportGapMm": 0
+    },
+    "pilot-lap--1-left": {
+      "parentInstanceId": "pilot-cushion-left",
+      "supportGapMm": 0
+    },
+    "pilot-buckle-left": {
+      "parentInstanceId": "pilot-cushion-left",
+      "supportGapMm": 0
+    },
+    "pilot-lap-1-left": {
+      "parentInstanceId": "pilot-cushion-left",
+      "supportGapMm": 0
+    },
+    "pilot-headrest-left": {
+      "parentInstanceId": "pilot-backrest-left",
+      "supportGapMm": 0
+    },
+    "pilot-harness--1-left": {
+      "parentInstanceId": "pilot-backrest-left",
+      "supportGapMm": 0
+    },
+    "pilot-harness-1-left": {
+      "parentInstanceId": "pilot-backrest-left",
+      "supportGapMm": 0
+    },
+    "slider-lock-right": {
+      "parentInstanceId": "sliding-door-right",
+      "supportGapMm": 0
+    },
+    "cabin-seal-right": {
+      "parentInstanceId": "sliding-door-right",
+      "supportGapMm": 0.6943359375
+    },
+    "aft-cap-right": {
+      "parentInstanceId": "fuselage-side-right",
+      "supportGapMm": 1.7986706681693294
+    },
+    "boom-skin-0-right": {
+      "parentInstanceId": "fuselage-side-right",
+      "supportGapMm": 1
+    },
+    "shaft-cover-0": {
+      "parentInstanceId": "fuselage-side-right",
+      "supportGapMm": 1.6258025263041003
+    },
+    "mgb-dzus-0-right": {
+      "parentInstanceId": "mgb-cowl-right",
+      "supportGapMm": 0.32359875253231196
+    },
+    "mgb-dzus-1-right": {
+      "parentInstanceId": "mgb-cowl-right",
+      "supportGapMm": 0.2610578540707977
+    },
+    "mgb-rim-right": {
+      "parentInstanceId": "mgb-cowl-right",
+      "supportGapMm": 0.57818603515625
+    },
+    "mgb-hood-right": {
+      "parentInstanceId": "mgb-cowl-right",
+      "supportGapMm": 1
+    },
+    "engine-hood-right": {
+      "parentInstanceId": "mgb-cowl-right",
+      "supportGapMm": 1.4142135623730951
+    },
+    "engine-dzus-1-right": {
+      "parentInstanceId": "engine-cowl-right",
+      "supportGapMm": 0
+    },
+    "engine-rim-right": {
+      "parentInstanceId": "engine-cowl-right",
+      "supportGapMm": 0.8464131156395994
+    },
+    "engine-dzus-0-right": {
+      "parentInstanceId": "engine-cowl-right",
+      "supportGapMm": 0
+    },
+    "boom-side--1": {
+      "parentInstanceId": "boom-ring-0",
+      "supportGapMm": 0
+    },
+    "boom-longeron": {
+      "parentInstanceId": "boom-ring-0",
+      "supportGapMm": 0
+    },
+    "boom-keel": {
+      "parentInstanceId": "boom-ring-0",
+      "supportGapMm": 0.9472713003361192
+    },
+    "boom-side-1": {
+      "parentInstanceId": "boom-ring-0",
+      "supportGapMm": 0
+    },
+    "mgb-oil-pump": {
+      "parentInstanceId": "mgb-lower",
+      "supportGapMm": 1.4142135623730951
+    },
+    "mgb-midcase": {
+      "parentInstanceId": "mgb-lower",
+      "supportGapMm": 0
+    },
+    "case-plug-3": {
+      "parentInstanceId": "mgb-lower",
+      "supportGapMm": 1.0296084416821816
+    },
+    "case-plug-4": {
+      "parentInstanceId": "mgb-lower",
+      "supportGapMm": 1.0296084416822182
+    },
+    "case-plug-5": {
+      "parentInstanceId": "mgb-lower",
+      "supportGapMm": 1.0296084416821816
+    },
+    "case-plug-2": {
+      "parentInstanceId": "mgb-lower",
+      "supportGapMm": 1.029608441682177
+    },
+    "case-plug-1": {
+      "parentInstanceId": "mgb-lower",
+      "supportGapMm": 1.0296084416821816
+    },
+    "case-plug-6": {
+      "parentInstanceId": "mgb-lower",
+      "supportGapMm": 1.0296084416821565
+    },
+    "case-plug-7": {
+      "parentInstanceId": "mgb-lower",
+      "supportGapMm": 1.0296084416821925
+    },
+    "case-plug-0": {
+      "parentInstanceId": "mgb-lower",
+      "supportGapMm": 1.029608441682177
+    },
+    "mgb-tail-output": {
+      "parentInstanceId": "mgb-lower",
+      "supportGapMm": 0
+    },
+    "mgb-layshaft": {
+      "parentInstanceId": "bevel-seat",
+      "supportGapMm": 0
+    },
+    "hanger-0-1": {
+      "parentInstanceId": "hanger-0--1",
+      "supportGapMm": 0
+    },
+    "tail-shaft-0": {
+      "parentInstanceId": "hanger-0--1",
+      "supportGapMm": 0.35949412059373986
+    },
+    "hanger-1-1": {
+      "parentInstanceId": "hanger-1--1",
+      "supportGapMm": 0
+    },
+    "tail-shaft-1": {
+      "parentInstanceId": "hanger-1--1",
+      "supportGapMm": 0.3594941205937348
+    },
+    "engine-hood-left": {
+      "parentInstanceId": "mgb-cowl-left",
+      "supportGapMm": 1.4142135623730951
+    },
+    "mgb-hood-left": {
+      "parentInstanceId": "mgb-cowl-left",
+      "supportGapMm": 1
+    },
+    "mgb-rim-left": {
+      "parentInstanceId": "mgb-cowl-left",
+      "supportGapMm": 0.57818603515625
+    },
+    "mgb-dzus-0-left": {
+      "parentInstanceId": "mgb-cowl-left",
+      "supportGapMm": 0.323598752532334
+    },
+    "mgb-dzus-1-left": {
+      "parentInstanceId": "mgb-cowl-left",
+      "supportGapMm": 0.2610578540707424
+    },
+    "engine-rim-left": {
+      "parentInstanceId": "engine-cowl-left",
+      "supportGapMm": 0.8464131156395994
+    },
+    "engine-dzus-0-left": {
+      "parentInstanceId": "engine-cowl-left",
+      "supportGapMm": 0
+    },
+    "engine-dzus-1-left": {
+      "parentInstanceId": "engine-cowl-left",
+      "supportGapMm": 0
+    },
+    "cabin-seal-left": {
+      "parentInstanceId": "sliding-door-left",
+      "supportGapMm": 0.6943359375
+    },
+    "slider-lock-left": {
+      "parentInstanceId": "sliding-door-left",
+      "supportGapMm": 0
+    },
+    "boom-skin-0-left": {
+      "parentInstanceId": "fuselage-side-left",
+      "supportGapMm": 1
+    },
+    "aft-cap-left": {
+      "parentInstanceId": "fuselage-side-left",
+      "supportGapMm": 1.7986706681693294
+    },
+    "latch-right": {
+      "parentInstanceId": "pilot-door-right",
+      "supportGapMm": 0
+    },
+    "hinge-1-right": {
+      "parentInstanceId": "pilot-door-right",
+      "supportGapMm": 0.7866919826503077
+    },
+    "pilot-gasket-right": {
+      "parentInstanceId": "pilot-door-right",
+      "supportGapMm": 0.5986328125
+    },
+    "quarter-gasket-right": {
+      "parentInstanceId": "pilot-door-right",
+      "supportGapMm": 0.554443359375
+    },
+    "door-liner-right": {
+      "parentInstanceId": "pilot-door-right",
+      "supportGapMm": 0.5306062665029758
+    },
+    "windscreen-right": {
+      "parentInstanceId": "windscreen-seal-right",
+      "supportGapMm": 0.3586215603199802
+    },
+    "dorsal-fillet-right": {
+      "parentInstanceId": "canopy-right",
+      "supportGapMm": 1
+    },
+    "skylight-seal-right": {
+      "parentInstanceId": "canopy-right",
+      "supportGapMm": 0.66009521484375
+    },
+    "dorsal-fillet-left": {
+      "parentInstanceId": "canopy-right",
+      "supportGapMm": 1.4142135623730951
+    },
+    "skylight-seal-left": {
+      "parentInstanceId": "canopy-left",
+      "supportGapMm": 0.66009521484375
+    },
+    "windscreen-left": {
+      "parentInstanceId": "windscreen-seal-left",
+      "supportGapMm": 0.3586215603199802
+    },
+    "door-liner-left": {
+      "parentInstanceId": "pilot-door-left",
+      "supportGapMm": 0.5306062665029758
+    },
+    "pilot-gasket-left": {
+      "parentInstanceId": "pilot-door-left",
+      "supportGapMm": 0.5986328125
+    },
+    "quarter-gasket-left": {
+      "parentInstanceId": "pilot-door-left",
+      "supportGapMm": 0.554443359375
+    },
+    "hinge-1-left": {
+      "parentInstanceId": "pilot-door-left",
+      "supportGapMm": 0.7866919826503077
+    },
+    "latch-left": {
+      "parentInstanceId": "pilot-door-left",
+      "supportGapMm": 0
+    },
+    "mix-bellcrank-1": {
+      "parentInstanceId": "mix-rod-1",
+      "supportGapMm": 0.04998779296875
+    },
+    "mix-bellcrank-2": {
+      "parentInstanceId": "mix-rod-2",
+      "supportGapMm": 0.04998779296875
+    },
+    "mix-bellcrank-0": {
+      "parentInstanceId": "mix-rod-0",
+      "supportGapMm": 0.04998779296875
+    },
+    "fuel-pump": {
+      "parentInstanceId": "fuel-flange",
+      "supportGapMm": 0
+    },
+    "cabin-glass-right": {
+      "parentInstanceId": "cabin-seal-right",
+      "supportGapMm": 0.6943359375
+    },
+    "boom-band-0-right": {
+      "parentInstanceId": "boom-skin-0-right",
+      "supportGapMm": 0.155254995590914
+    },
+    "boom-skin-1-right": {
+      "parentInstanceId": "boom-skin-0-right",
+      "supportGapMm": 1
+    },
+    "shaft-cover-1": {
+      "parentInstanceId": "shaft-cover-0",
+      "supportGapMm": 1
+    },
+    "shaft-lock--1-0": {
+      "parentInstanceId": "shaft-cover-0",
+      "supportGapMm": 0.1659469609198131
+    },
+    "shaft-lock-1-0": {
+      "parentInstanceId": "shaft-cover-0",
+      "supportGapMm": 0.17424047938200374
+    },
+    "mgb-intake-right": {
+      "parentInstanceId": "mgb-rim-right",
+      "supportGapMm": 0.57818603515625
+    },
+    "engine-intake-right": {
+      "parentInstanceId": "engine-rim-right",
+      "supportGapMm": 0.8477481550784648
+    },
+    "stabilizer--1": {
+      "parentInstanceId": "boom-side--1",
+      "supportGapMm": 0.2828208426760579
+    },
+    "boom-ring-1": {
+      "parentInstanceId": "boom-side--1",
+      "supportGapMm": 0
+    },
+    "boom-ring-2": {
+      "parentInstanceId": "boom-side--1",
+      "supportGapMm": 0
+    },
+    "boom-ring-3": {
+      "parentInstanceId": "boom-side--1",
+      "supportGapMm": 0
+    },
+    "boom-ring-4": {
+      "parentInstanceId": "boom-side--1",
+      "supportGapMm": 0
+    },
+    "boom-ring-5": {
+      "parentInstanceId": "boom-side--1",
+      "supportGapMm": 0
+    },
+    "boom-ring-6": {
+      "parentInstanceId": "boom-side--1",
+      "supportGapMm": 0.04760031871764684
+    },
+    "boom-skin-4-right": {
+      "parentInstanceId": "boom-side--1",
+      "supportGapMm": 1.1025806714850184
+    },
+    "boom-ring-7": {
+      "parentInstanceId": "boom-side--1",
+      "supportGapMm": 0.10252865997204107
+    },
+    "boom-ring-8": {
+      "parentInstanceId": "boom-side--1",
+      "supportGapMm": 0.15747207118934406
+    },
+    "boom-ring-9": {
+      "parentInstanceId": "boom-side--1",
+      "supportGapMm": 0.21240049089557583
+    },
+    "boom-ring-10": {
+      "parentInstanceId": "boom-side--1",
+      "supportGapMm": 1.074764868699919
+    },
+    "shaft-cover-2": {
+      "parentInstanceId": "boom-longeron",
+      "supportGapMm": 1
+    },
+    "shaft-cover-3": {
+      "parentInstanceId": "boom-longeron",
+      "supportGapMm": 1
+    },
+    "tail-gear-shell": {
+      "parentInstanceId": "boom-longeron",
+      "supportGapMm": 0
+    },
+    "tail-support-2": {
+      "parentInstanceId": "boom-longeron",
+      "supportGapMm": 0
+    },
+    "tail-support-3": {
+      "parentInstanceId": "boom-longeron",
+      "supportGapMm": 0
+    },
+    "tail-support-4": {
+      "parentInstanceId": "boom-longeron",
+      "supportGapMm": 0
+    },
+    "tail-support-5": {
+      "parentInstanceId": "boom-longeron",
+      "supportGapMm": 0
+    },
+    "tail-guard": {
+      "parentInstanceId": "boom-keel",
+      "supportGapMm": 0.42520477509473464
+    },
+    "boom-skin-1-left": {
+      "parentInstanceId": "boom-side-1",
+      "supportGapMm": 1.3241175430259202
+    },
+    "boom-skin-4-left": {
+      "parentInstanceId": "boom-side-1",
+      "supportGapMm": 1.1025806714850184
+    },
+    "stabilizer-1": {
+      "parentInstanceId": "boom-side-1",
+      "supportGapMm": 0.2828208426760884
+    },
+    "planet-partition": {
+      "parentInstanceId": "mgb-midcase",
+      "supportGapMm": 0
+    },
+    "bevel-wheel": {
+      "parentInstanceId": "mgb-layshaft",
+      "supportGapMm": 0
+    },
+    "hanger-lock-0--1": {
+      "parentInstanceId": "hanger-0-1",
+      "supportGapMm": 0
+    },
+    "hanger-lock-0-1": {
+      "parentInstanceId": "hanger-0-1",
+      "supportGapMm": 0
+    },
+    "tail-coupling-0": {
+      "parentInstanceId": "tail-shaft-0",
+      "supportGapMm": 0
+    },
+    "hanger-lock-1--1": {
+      "parentInstanceId": "hanger-1-1",
+      "supportGapMm": 0
+    },
+    "hanger-lock-1-1": {
+      "parentInstanceId": "hanger-1-1",
+      "supportGapMm": 0
+    },
+    "tail-pto-relay": {
+      "parentInstanceId": "tail-shaft-1",
+      "supportGapMm": 0
+    },
+    "mgb-intake-left": {
+      "parentInstanceId": "mgb-rim-left",
+      "supportGapMm": 0.57818603515625
+    },
+    "engine-intake-left": {
+      "parentInstanceId": "engine-rim-left",
+      "supportGapMm": 0.8477481550782376
+    },
+    "cabin-glass-left": {
+      "parentInstanceId": "cabin-seal-left",
+      "supportGapMm": 0.6943359375
+    },
+    "boom-band-0-left": {
+      "parentInstanceId": "boom-skin-0-left",
+      "supportGapMm": 0.155254995590914
+    },
+    "hinge-pivot-1-right": {
+      "parentInstanceId": "hinge-1-right",
+      "supportGapMm": 0
+    },
+    "pilot-glass-right": {
+      "parentInstanceId": "pilot-gasket-right",
+      "supportGapMm": 0.5986328125
+    },
+    "quarter-glass-right": {
+      "parentInstanceId": "quarter-gasket-right",
+      "supportGapMm": 0.55438232421875
+    },
+    "door-pull-right": {
+      "parentInstanceId": "door-liner-right",
+      "supportGapMm": 0.2914688822777255
+    },
+    "skylight-right": {
+      "parentInstanceId": "skylight-seal-right",
+      "supportGapMm": 0.66009521484375
+    },
+    "skylight-left": {
+      "parentInstanceId": "skylight-seal-left",
+      "supportGapMm": 0.66009521484375
+    },
+    "door-pull-left": {
+      "parentInstanceId": "door-liner-left",
+      "supportGapMm": 0.2914688822777255
+    },
+    "pilot-glass-left": {
+      "parentInstanceId": "pilot-gasket-left",
+      "supportGapMm": 0.5986328125
+    },
+    "quarter-glass-left": {
+      "parentInstanceId": "quarter-gasket-left",
+      "supportGapMm": 0.55438232421875
+    },
+    "hinge-pivot-1-left": {
+      "parentInstanceId": "hinge-1-left",
+      "supportGapMm": 0
+    },
+    "mix-vertical-1": {
+      "parentInstanceId": "mix-bellcrank-1",
+      "supportGapMm": 0
+    },
+    "mix-vertical-2": {
+      "parentInstanceId": "mix-bellcrank-2",
+      "supportGapMm": 0
+    },
+    "mix-vertical-0": {
+      "parentInstanceId": "mix-bellcrank-0",
+      "supportGapMm": 0
+    },
+    "fuel-feed": {
+      "parentInstanceId": "fuel-pump",
+      "supportGapMm": 0.998199462890625
+    },
+    "boom-band-1-right": {
+      "parentInstanceId": "boom-skin-1-right",
+      "supportGapMm": 0.17882312925441676
+    },
+    "boom-skin-2-right": {
+      "parentInstanceId": "boom-skin-1-right",
+      "supportGapMm": 1
+    },
+    "boom-skin-3-right": {
+      "parentInstanceId": "boom-skin-1-right",
+      "supportGapMm": 1
+    },
+    "shaft-lock--1-1": {
+      "parentInstanceId": "shaft-cover-1",
+      "supportGapMm": 0.17987125261201065
+    },
+    "shaft-lock-1-1": {
+      "parentInstanceId": "shaft-cover-1",
+      "supportGapMm": 0.18838055153423902
+    },
+    "mgb-vanes-right": {
+      "parentInstanceId": "mgb-intake-right",
+      "supportGapMm": 1.8448398734900475
+    },
+    "engine-vanes-right": {
+      "parentInstanceId": "engine-intake-right",
+      "supportGapMm": 1.6592487570823882
+    },
+    "stabilator-right--1": {
+      "parentInstanceId": "stabilizer--1",
+      "supportGapMm": 0
+    },
+    "stabilator-right-1": {
+      "parentInstanceId": "stabilizer--1",
+      "supportGapMm": 0
+    },
+    "boom-band-4-right": {
+      "parentInstanceId": "boom-skin-4-right",
+      "supportGapMm": 0.21652466901784884
+    },
+    "fin-fillet-right": {
+      "parentInstanceId": "boom-skin-4-right",
+      "supportGapMm": 1
+    },
+    "fin-spar": {
+      "parentInstanceId": "boom-ring-10",
+      "supportGapMm": 0
+    },
+    "shaft-lock--1-2": {
+      "parentInstanceId": "shaft-cover-2",
+      "supportGapMm": 0.19416022400984723
+    },
+    "shaft-lock-1-2": {
+      "parentInstanceId": "shaft-cover-2",
+      "supportGapMm": 0.20290183670254403
+    },
+    "boom-skin-2-left": {
+      "parentInstanceId": "shaft-cover-2",
+      "supportGapMm": 1
+    },
+    "shaft-lock--1-3": {
+      "parentInstanceId": "shaft-cover-3",
+      "supportGapMm": 0.20772057852012513
+    },
+    "shaft-lock-1-3": {
+      "parentInstanceId": "shaft-cover-3",
+      "supportGapMm": 0.2130356726610411
+    },
+    "boom-band-4-left": {
+      "parentInstanceId": "shaft-cover-3",
+      "supportGapMm": 1
+    },
+    "tail-pinion-bearing": {
+      "parentInstanceId": "tail-gear-shell",
+      "supportGapMm": 0
+    },
+    "tail-gear-hood": {
+      "parentInstanceId": "tail-gear-shell",
+      "supportGapMm": 0
+    },
+    "tail-gear-cap": {
+      "parentInstanceId": "tail-gear-shell",
+      "supportGapMm": 0
+    },
+    "hanger-2--1": {
+      "parentInstanceId": "tail-support-2",
+      "supportGapMm": 0
+    },
+    "hanger-3--1": {
+      "parentInstanceId": "tail-support-3",
+      "supportGapMm": 0
+    },
+    "hanger-4--1": {
+      "parentInstanceId": "tail-support-4",
+      "supportGapMm": 0
+    },
+    "hanger-5--1": {
+      "parentInstanceId": "tail-support-5",
+      "supportGapMm": 0
+    },
+    "tail-bumper": {
+      "parentInstanceId": "tail-guard",
+      "supportGapMm": 0
+    },
+    "boom-skin-3-left": {
+      "parentInstanceId": "boom-skin-1-left",
+      "supportGapMm": 1
+    },
+    "boom-band-1-left": {
+      "parentInstanceId": "boom-skin-1-left",
+      "supportGapMm": 0.17882312925441676
+    },
+    "fin-fillet-left": {
+      "parentInstanceId": "boom-skin-4-left",
+      "supportGapMm": 1
+    },
+    "stabilator-left--1": {
+      "parentInstanceId": "stabilizer-1",
+      "supportGapMm": 0
+    },
+    "stabilator-left-1": {
+      "parentInstanceId": "stabilizer-1",
+      "supportGapMm": 0
+    },
+    "mgb-crown": {
+      "parentInstanceId": "planet-partition",
+      "supportGapMm": 0
+    },
+    "ring-gear": {
+      "parentInstanceId": "planet-partition",
+      "supportGapMm": 0
+    },
+    "planet-2": {
+      "parentInstanceId": "planet-partition",
+      "supportGapMm": 0
+    },
+    "planet-journal-2": {
+      "parentInstanceId": "planet-partition",
+      "supportGapMm": 0
+    },
+    "planet-3": {
+      "parentInstanceId": "planet-partition",
+      "supportGapMm": 0
+    },
+    "planet-1": {
+      "parentInstanceId": "planet-partition",
+      "supportGapMm": 0
+    },
+    "input-casing": {
+      "parentInstanceId": "planet-partition",
+      "supportGapMm": 0
+    },
+    "sun-gear": {
+      "parentInstanceId": "planet-partition",
+      "supportGapMm": 0
+    },
+    "sun-spindle": {
+      "parentInstanceId": "planet-partition",
+      "supportGapMm": 0
+    },
+    "planet-journal-3": {
+      "parentInstanceId": "planet-partition",
+      "supportGapMm": 0
+    },
+    "planet-journal-1": {
+      "parentInstanceId": "planet-partition",
+      "supportGapMm": 0
+    },
+    "planet-0": {
+      "parentInstanceId": "planet-partition",
+      "supportGapMm": 0
+    },
+    "planet-journal-0": {
+      "parentInstanceId": "planet-partition",
+      "supportGapMm": 0
+    },
+    "tail-shaft-2": {
+      "parentInstanceId": "tail-pto-relay",
+      "supportGapMm": 0
+    },
+    "mgb-vanes-left": {
+      "parentInstanceId": "mgb-intake-left",
+      "supportGapMm": 1.8448398734900475
+    },
+    "engine-vanes-left": {
+      "parentInstanceId": "engine-intake-left",
+      "supportGapMm": 1.659248757082388
+    },
+    "servo-feed-1": {
+      "parentInstanceId": "mix-vertical-1",
+      "supportGapMm": 0
+    },
+    "servo-feed-2": {
+      "parentInstanceId": "mix-vertical-2",
+      "supportGapMm": 0
+    },
+    "servo-feed-0": {
+      "parentInstanceId": "mix-vertical-0",
+      "supportGapMm": 0
+    },
+    "fuel-riser": {
+      "parentInstanceId": "fuel-feed",
+      "supportGapMm": 0.498980541822951
+    },
+    "endplate-right": {
+      "parentInstanceId": "stabilator-right--1",
+      "supportGapMm": 1.0000000000013003
+    },
+    "fin-skin-right": {
+      "parentInstanceId": "fin-spar",
+      "supportGapMm": 0.29999999999999716
+    },
+    "fin-skin-left": {
+      "parentInstanceId": "fin-spar",
+      "supportGapMm": 0.29999999999999716
+    },
+    "tail-pinion": {
+      "parentInstanceId": "tail-pinion-bearing",
+      "supportGapMm": 0.3340308455358779
+    },
+    "tail-spindle": {
+      "parentInstanceId": "tail-gear-cap",
+      "supportGapMm": 0.31476139459779984
+    },
+    "hanger-2-1": {
+      "parentInstanceId": "hanger-2--1",
+      "supportGapMm": 0
+    },
+    "hanger-3-1": {
+      "parentInstanceId": "hanger-3--1",
+      "supportGapMm": 0
+    },
+    "tail-shaft-3": {
+      "parentInstanceId": "hanger-3--1",
+      "supportGapMm": 0.359494120593745
+    },
+    "hanger-4-1": {
+      "parentInstanceId": "hanger-4--1",
+      "supportGapMm": 0
+    },
+    "tail-shaft-4": {
+      "parentInstanceId": "hanger-4--1",
+      "supportGapMm": 0.35949412059374397
+    },
+    "hanger-5-1": {
+      "parentInstanceId": "hanger-5--1",
+      "supportGapMm": 0
+    },
+    "tail-shaft-5": {
+      "parentInstanceId": "hanger-5--1",
+      "supportGapMm": 0.359494120593744
+    },
+    "endplate-left": {
+      "parentInstanceId": "stabilator-left--1",
+      "supportGapMm": 0.9999999999986358
+    },
+    "case-bolt-6": {
+      "parentInstanceId": "mgb-crown",
+      "supportGapMm": 0
+    },
+    "case-bolt-5": {
+      "parentInstanceId": "mgb-crown",
+      "supportGapMm": 0
+    },
+    "case-bolt-7": {
+      "parentInstanceId": "mgb-crown",
+      "supportGapMm": 0
+    },
+    "case-bolt-4": {
+      "parentInstanceId": "mgb-crown",
+      "supportGapMm": 0
+    },
+    "case-bolt-8": {
+      "parentInstanceId": "mgb-crown",
+      "supportGapMm": 0
+    },
+    "case-bolt-3": {
+      "parentInstanceId": "mgb-crown",
+      "supportGapMm": 0
+    },
+    "case-bolt-9": {
+      "parentInstanceId": "mgb-crown",
+      "supportGapMm": 0
+    },
+    "case-bolt-2": {
+      "parentInstanceId": "mgb-crown",
+      "supportGapMm": 0
+    },
+    "case-bolt-10": {
+      "parentInstanceId": "mgb-crown",
+      "supportGapMm": 0
+    },
+    "case-bolt-1": {
+      "parentInstanceId": "mgb-crown",
+      "supportGapMm": 0
+    },
+    "case-bolt-11": {
+      "parentInstanceId": "mgb-crown",
+      "supportGapMm": 0
+    },
+    "case-bolt-0": {
+      "parentInstanceId": "mgb-crown",
+      "supportGapMm": 0
+    },
+    "planet-carrier": {
+      "parentInstanceId": "planet-2",
+      "supportGapMm": 0
+    },
+    "freewheel-bush": {
+      "parentInstanceId": "input-casing",
+      "supportGapMm": 0.2993559252881198
+    },
+    "tail-coupling-2": {
+      "parentInstanceId": "tail-shaft-2",
+      "supportGapMm": 0
+    },
+    "fuel-manifold": {
+      "parentInstanceId": "fuel-riser",
+      "supportGapMm": 0.0938720703125
+    },
+    "fin-beacon": {
+      "parentInstanceId": "fin-skin-right",
+      "supportGapMm": 0
+    },
+    "tail-pinion-flange": {
+      "parentInstanceId": "tail-pinion",
+      "supportGapMm": 0.2985546612476263
+    },
+    "tail-wheel": {
+      "parentInstanceId": "tail-spindle",
+      "supportGapMm": 0
+    },
+    "tail-slider": {
+      "parentInstanceId": "tail-spindle",
+      "supportGapMm": 0.3991429446305543
+    },
+    "tail-hub": {
+      "parentInstanceId": "tail-spindle",
+      "supportGapMm": 0
+    },
+    "hanger-lock-2--1": {
+      "parentInstanceId": "hanger-2-1",
+      "supportGapMm": 0
+    },
+    "hanger-lock-2-1": {
+      "parentInstanceId": "hanger-2-1",
+      "supportGapMm": 0
+    },
+    "hanger-lock-3--1": {
+      "parentInstanceId": "hanger-3-1",
+      "supportGapMm": 0
+    },
+    "hanger-lock-3-1": {
+      "parentInstanceId": "hanger-3-1",
+      "supportGapMm": 0
+    },
+    "tail-coupling-3": {
+      "parentInstanceId": "tail-shaft-3",
+      "supportGapMm": 0
+    },
+    "hanger-lock-4--1": {
+      "parentInstanceId": "hanger-4-1",
+      "supportGapMm": 0
+    },
+    "hanger-lock-4-1": {
+      "parentInstanceId": "hanger-4-1",
+      "supportGapMm": 0
+    },
+    "tail-coupling-4": {
+      "parentInstanceId": "tail-shaft-4",
+      "supportGapMm": 0
+    },
+    "hanger-lock-5--1": {
+      "parentInstanceId": "hanger-5-1",
+      "supportGapMm": 0
+    },
+    "hanger-lock-5-1": {
+      "parentInstanceId": "hanger-5-1",
+      "supportGapMm": 0
+    },
+    "mgb-top": {
+      "parentInstanceId": "case-bolt-6",
+      "supportGapMm": 0
+    },
+    "carrier-sleeve": {
+      "parentInstanceId": "planet-carrier",
+      "supportGapMm": 0
+    },
+    "freewheel-core": {
+      "parentInstanceId": "freewheel-bush",
+      "supportGapMm": 0.19020219262808039
+    },
+    "engine-fcu": {
+      "parentInstanceId": "fuel-manifold",
+      "supportGapMm": 0.1949462890625
+    },
+    "tail-link-0": {
+      "parentInstanceId": "tail-slider",
+      "supportGapMm": 1.5020758891212953e-29
+    },
+    "tail-link-1": {
+      "parentInstanceId": "tail-slider",
+      "supportGapMm": 1.5020758891212953e-29
+    },
+    "tail-grip-0": {
+      "parentInstanceId": "tail-hub",
+      "supportGapMm": 0
+    },
+    "tail-grip-1": {
+      "parentInstanceId": "tail-hub",
+      "supportGapMm": 0
+    },
+    "mgb-bearing-seat": {
+      "parentInstanceId": "mgb-top",
+      "supportGapMm": 0
+    },
+    "thrust-roller-6": {
+      "parentInstanceId": "mgb-top",
+      "supportGapMm": 0.1998096415470935
+    },
+    "thrust-roller-7": {
+      "parentInstanceId": "mgb-top",
+      "supportGapMm": 0.21077139995745897
+    },
+    "thrust-roller-5": {
+      "parentInstanceId": "mgb-top",
+      "supportGapMm": 0.21077139995745897
+    },
+    "thrust-roller-8": {
+      "parentInstanceId": "mgb-top",
+      "supportGapMm": 0.2107713999574572
+    },
+    "thrust-roller-4": {
+      "parentInstanceId": "mgb-top",
+      "supportGapMm": 0.21077139995746813
+    },
+    "thrust-roller-9": {
+      "parentInstanceId": "mgb-top",
+      "supportGapMm": 0.1998096415470935
+    },
+    "thrust-roller-3": {
+      "parentInstanceId": "mgb-top",
+      "supportGapMm": 0.1998096415470935
+    },
+    "thrust-roller-2": {
+      "parentInstanceId": "mgb-top",
+      "supportGapMm": 0.21077139995745514
+    },
+    "thrust-roller-10": {
+      "parentInstanceId": "mgb-top",
+      "supportGapMm": 0.21077139995745667
+    },
+    "thrust-roller-11": {
+      "parentInstanceId": "mgb-top",
+      "supportGapMm": 0.21077139995746919
+    },
+    "thrust-roller-1": {
+      "parentInstanceId": "mgb-top",
+      "supportGapMm": 0.21077139995745897
+    },
+    "thrust-roller-0": {
+      "parentInstanceId": "mgb-top",
+      "supportGapMm": 0.1998096415470935
+    },
+    "bevel-pinion": {
+      "parentInstanceId": "freewheel-core",
+      "supportGapMm": 0
+    },
+    "freewheel-sprags": {
+      "parentInstanceId": "freewheel-core",
+      "supportGapMm": 0
+    },
+    "engine-fuel-line-0": {
+      "parentInstanceId": "engine-fcu",
+      "supportGapMm": 0.9981689453125
+    },
+    "engine-fuel-line-1": {
+      "parentInstanceId": "engine-fcu",
+      "supportGapMm": 0.9981689453125
+    },
+    "engine-case-0--1": {
+      "parentInstanceId": "engine-fcu",
+      "supportGapMm": 0
+    },
+    "engine-case-0-1": {
+      "parentInstanceId": "engine-fcu",
+      "supportGapMm": 0
+    },
+    "tail-blade-0": {
+      "parentInstanceId": "tail-grip-0",
+      "supportGapMm": 0
+    },
+    "tail-blade-1": {
+      "parentInstanceId": "tail-grip-1",
+      "supportGapMm": 0
+    },
+    "servo-foot-1": {
+      "parentInstanceId": "mgb-bearing-seat",
+      "supportGapMm": 0
+    },
+    "bearing-seat-bolt-5": {
+      "parentInstanceId": "mgb-bearing-seat",
+      "supportGapMm": 0
+    },
+    "bearing-seat-bolt-6": {
+      "parentInstanceId": "mgb-bearing-seat",
+      "supportGapMm": 0
+    },
+    "bearing-seat-bolt-7": {
+      "parentInstanceId": "mgb-bearing-seat",
+      "supportGapMm": 0
+    },
+    "bearing-seat-bolt-4": {
+      "parentInstanceId": "mgb-bearing-seat",
+      "supportGapMm": 0
+    },
+    "bearing-seat-bolt-8": {
+      "parentInstanceId": "mgb-bearing-seat",
+      "supportGapMm": 0
+    },
+    "bearing-seat-bolt-3": {
+      "parentInstanceId": "mgb-bearing-seat",
+      "supportGapMm": 0
+    },
+    "mast": {
+      "parentInstanceId": "mgb-bearing-seat",
+      "supportGapMm": 0
+    },
+    "servo-foot-2": {
+      "parentInstanceId": "mgb-bearing-seat",
+      "supportGapMm": 0
+    },
+    "scissor-0-0": {
+      "parentInstanceId": "mgb-bearing-seat",
+      "supportGapMm": 0.03868282602090467
+    },
+    "bearing-seat-bolt-9": {
+      "parentInstanceId": "mgb-bearing-seat",
+      "supportGapMm": 0
+    },
+    "bearing-seat-bolt-2": {
+      "parentInstanceId": "mgb-bearing-seat",
+      "supportGapMm": 0
+    },
+    "bearing-seat-bolt-10": {
+      "parentInstanceId": "mgb-bearing-seat",
+      "supportGapMm": 0
+    },
+    "bearing-seat-bolt-1": {
+      "parentInstanceId": "mgb-bearing-seat",
+      "supportGapMm": 0
+    },
+    "servo-foot-0": {
+      "parentInstanceId": "mgb-bearing-seat",
+      "supportGapMm": 0
+    },
+    "bearing-seat-bolt-11": {
+      "parentInstanceId": "mgb-bearing-seat",
+      "supportGapMm": 0
+    },
+    "bearing-seat-bolt-0": {
+      "parentInstanceId": "mgb-bearing-seat",
+      "supportGapMm": 0
+    },
+    "freewheel-bell": {
+      "parentInstanceId": "freewheel-sprags",
+      "supportGapMm": 0
+    },
+    "engine-meter": {
+      "parentInstanceId": "engine-fuel-line-0",
+      "supportGapMm": 0.9981689453125
+    },
+    "engine-case-1--1": {
+      "parentInstanceId": "engine-case-0--1",
+      "supportGapMm": 0
+    },
+    "engine-case-1-1": {
+      "parentInstanceId": "engine-case-0--1",
+      "supportGapMm": 0
+    },
+    "inlet-lip": {
+      "parentInstanceId": "engine-case-0--1",
+      "supportGapMm": 0
+    },
+    "engine-stud-0--1-4": {
+      "parentInstanceId": "engine-case-0--1",
+      "supportGapMm": 0
+    },
+    "particle-separator": {
+      "parentInstanceId": "engine-case-0--1",
+      "supportGapMm": 0.44964384200015173
+    },
+    "stator-0": {
+      "parentInstanceId": "engine-case-0--1",
+      "supportGapMm": 0.4996042688890571
+    },
+    "stator-1": {
+      "parentInstanceId": "engine-case-0--1",
+      "supportGapMm": 0.4996042688890571
+    },
+    "stator-2": {
+      "parentInstanceId": "engine-case-0--1",
+      "supportGapMm": 0.4996042688890555
+    },
+    "engine-stud-0--1-3": {
+      "parentInstanceId": "engine-case-0--1",
+      "supportGapMm": 0
+    },
+    "engine-stud-0--1-2": {
+      "parentInstanceId": "engine-case-0--1",
+      "supportGapMm": 0
+    },
+    "engine-stud-0--1-1": {
+      "parentInstanceId": "engine-case-0--1",
+      "supportGapMm": 0
+    },
+    "engine-stud-0--1-0": {
+      "parentInstanceId": "engine-case-0--1",
+      "supportGapMm": 0
+    },
+    "engine-stud-0-1-4": {
+      "parentInstanceId": "engine-case-0-1",
+      "supportGapMm": 0
+    },
+    "engine-stud-0-1-3": {
+      "parentInstanceId": "engine-case-0-1",
+      "supportGapMm": 0
+    },
+    "engine-stud-0-1-2": {
+      "parentInstanceId": "engine-case-0-1",
+      "supportGapMm": 0
+    },
+    "engine-stud-0-1-1": {
+      "parentInstanceId": "engine-case-0-1",
+      "supportGapMm": 0
+    },
+    "engine-stud-0-1-0": {
+      "parentInstanceId": "engine-case-0-1",
+      "supportGapMm": 0
+    },
+    "tail-tip-0": {
+      "parentInstanceId": "tail-blade-0",
+      "supportGapMm": 0.70001220703125
+    },
+    "tail-tip-1": {
+      "parentInstanceId": "tail-blade-1",
+      "supportGapMm": 0.70001220703125
+    },
+    "servo-barrel-1": {
+      "parentInstanceId": "servo-foot-1",
+      "supportGapMm": 0
+    },
+    "hub-flange": {
+      "parentInstanceId": "mast",
+      "supportGapMm": 0
+    },
+    "uniball": {
+      "parentInstanceId": "mast",
+      "supportGapMm": 0.06991283832863422
+    },
+    "scissor-collar": {
+      "parentInstanceId": "mast",
+      "supportGapMm": 0.06991283832863418
+    },
+    "servo-barrel-2": {
+      "parentInstanceId": "servo-foot-2",
+      "supportGapMm": 0
+    },
+    "scissor-0-1": {
+      "parentInstanceId": "scissor-0-0",
+      "supportGapMm": 0.005964392215574718
+    },
+    "servo-barrel-0": {
+      "parentInstanceId": "servo-foot-0",
+      "supportGapMm": 0
+    },
+    "engine-coupling": {
+      "parentInstanceId": "freewheel-bell",
+      "supportGapMm": 0
+    },
+    "engine-case-2--1": {
+      "parentInstanceId": "engine-meter",
+      "supportGapMm": 0
+    },
+    "engine-case-2-1": {
+      "parentInstanceId": "engine-meter",
+      "supportGapMm": 0
+    },
+    "engine-igniter": {
+      "parentInstanceId": "engine-case-1--1",
+      "supportGapMm": 0
+    },
+    "engine-stud-1--1-4": {
+      "parentInstanceId": "engine-case-1--1",
+      "supportGapMm": 0
+    },
+    "combustor-diffuser": {
+      "parentInstanceId": "engine-case-1--1",
+      "supportGapMm": 0.4996042688890587
+    },
+    "fuel-rail": {
+      "parentInstanceId": "engine-case-1--1",
+      "supportGapMm": 0.4996042688890587
+    },
+    "injector-5": {
+      "parentInstanceId": "engine-case-1--1",
+      "supportGapMm": 0.9992290409448185
+    },
+    "injector-6": {
+      "parentInstanceId": "engine-case-1--1",
+      "supportGapMm": 1.0101963763597275
+    },
+    "engine-stud-1--1-3": {
+      "parentInstanceId": "engine-case-1--1",
+      "supportGapMm": 0
+    },
+    "injector-7": {
+      "parentInstanceId": "engine-case-1--1",
+      "supportGapMm": 1.1086135409581925
+    },
+    "engine-stud-1--1-2": {
+      "parentInstanceId": "engine-case-1--1",
+      "supportGapMm": 0
+    },
+    "injector-8": {
+      "parentInstanceId": "engine-case-1--1",
+      "supportGapMm": 1.1086135409582156
+    },
+    "engine-stud-1--1-1": {
+      "parentInstanceId": "engine-case-1--1",
+      "supportGapMm": 0
+    },
+    "injector-9": {
+      "parentInstanceId": "engine-case-1--1",
+      "supportGapMm": 1.0101963763595936
+    },
+    "injector-0": {
+      "parentInstanceId": "engine-case-1--1",
+      "supportGapMm": 0.9992290409448177
+    },
+    "engine-stud-1--1-0": {
+      "parentInstanceId": "engine-case-1--1",
+      "supportGapMm": 0
+    },
+    "engine-stud-1-1-4": {
+      "parentInstanceId": "engine-case-1-1",
+      "supportGapMm": 0
+    },
+    "injector-4": {
+      "parentInstanceId": "engine-case-1-1",
+      "supportGapMm": 1.0101963763595936
+    },
+    "engine-stud-1-1-3": {
+      "parentInstanceId": "engine-case-1-1",
+      "supportGapMm": 0
+    },
+    "injector-3": {
+      "parentInstanceId": "engine-case-1-1",
+      "supportGapMm": 1.1086135409579978
+    },
+    "engine-stud-1-1-2": {
+      "parentInstanceId": "engine-case-1-1",
+      "supportGapMm": 0
+    },
+    "injector-2": {
+      "parentInstanceId": "engine-case-1-1",
+      "supportGapMm": 1.1086135409579814
+    },
+    "engine-stud-1-1-1": {
+      "parentInstanceId": "engine-case-1-1",
+      "supportGapMm": 0
+    },
+    "injector-1": {
+      "parentInstanceId": "engine-case-1-1",
+      "supportGapMm": 1.0101963763595936
+    },
+    "engine-stud-1-1-0": {
+      "parentInstanceId": "engine-case-1-1",
+      "supportGapMm": 0
+    },
+    "n1-compressor-0": {
+      "parentInstanceId": "particle-separator",
+      "supportGapMm": 0
+    },
+    "engine-n2": {
+      "parentInstanceId": "particle-separator",
+      "supportGapMm": 0.449456831386649
+    },
+    "servo-port-1": {
+      "parentInstanceId": "servo-barrel-1",
+      "supportGapMm": 0.08000000000001242
+    },
+    "servo-rod-1": {
+      "parentInstanceId": "servo-barrel-1",
+      "supportGapMm": 0.04584416060337927
+    },
+    "hub-star": {
+      "parentInstanceId": "hub-flange",
+      "supportGapMm": 0
+    },
+    "mast-lock-ring": {
+      "parentInstanceId": "hub-flange",
+      "supportGapMm": 0
+    },
+    "uniball-race": {
+      "parentInstanceId": "uniball",
+      "supportGapMm": 0.037120857423406324
+    },
+    "scissor-2-0": {
+      "parentInstanceId": "scissor-collar",
+      "supportGapMm": 0.05914218090780008
+    },
+    "scissor-1-0": {
+      "parentInstanceId": "scissor-collar",
+      "supportGapMm": 0.059142180907795806
+    },
+    "servo-rod-2": {
+      "parentInstanceId": "servo-barrel-2",
+      "supportGapMm": 0.04584416060337761
+    },
+    "servo-port-2": {
+      "parentInstanceId": "servo-barrel-2",
+      "supportGapMm": 0.07999999999998231
+    },
+    "swash-lower": {
+      "parentInstanceId": "scissor-0-1",
+      "supportGapMm": 0.038682826020902894
+    },
+    "servo-rod-0": {
+      "parentInstanceId": "servo-barrel-0",
+      "supportGapMm": 0.045844160603378446
+    },
+    "servo-port-0": {
+      "parentInstanceId": "servo-barrel-0",
+      "supportGapMm": 0.08000000000000099
+    },
+    "engine-flex": {
+      "parentInstanceId": "engine-coupling",
+      "supportGapMm": 0
+    },
+    "exhaust-stack": {
+      "parentInstanceId": "engine-case-2--1",
+      "supportGapMm": 0
+    },
+    "engine-stud-2--1-4": {
+      "parentInstanceId": "engine-case-2--1",
+      "supportGapMm": 0
+    },
+    "exhaust-frame": {
+      "parentInstanceId": "engine-case-2--1",
+      "supportGapMm": 0.5495698661182211
+    },
+    "turbine-stator-0": {
+      "parentInstanceId": "engine-case-2--1",
+      "supportGapMm": 0.599529696851436
+    },
+    "turbine-stator-1": {
+      "parentInstanceId": "engine-case-2--1",
+      "supportGapMm": 0.5995296968514369
+    },
+    "engine-stud-2--1-3": {
+      "parentInstanceId": "engine-case-2--1",
+      "supportGapMm": 0
+    },
+    "engine-stud-2--1-2": {
+      "parentInstanceId": "engine-case-2--1",
+      "supportGapMm": 0
+    },
+    "engine-stud-2--1-1": {
+      "parentInstanceId": "engine-case-2--1",
+      "supportGapMm": 0
+    },
+    "engine-stud-2--1-0": {
+      "parentInstanceId": "engine-case-2--1",
+      "supportGapMm": 0
+    },
+    "engine-stud-2-1-4": {
+      "parentInstanceId": "engine-case-2-1",
+      "supportGapMm": 0
+    },
+    "engine-stud-2-1-3": {
+      "parentInstanceId": "engine-case-2-1",
+      "supportGapMm": 0
+    },
+    "engine-stud-2-1-2": {
+      "parentInstanceId": "engine-case-2-1",
+      "supportGapMm": 0
+    },
+    "engine-stud-2-1-1": {
+      "parentInstanceId": "engine-case-2-1",
+      "supportGapMm": 0
+    },
+    "engine-stud-2-1-0": {
+      "parentInstanceId": "engine-case-2-1",
+      "supportGapMm": 0
+    },
+    "n1-impeller": {
+      "parentInstanceId": "combustor-diffuser",
+      "supportGapMm": 0
+    },
+    "flame-tube": {
+      "parentInstanceId": "fuel-rail",
+      "supportGapMm": 1.3489529987529993
+    },
+    "n1-compressor-1": {
+      "parentInstanceId": "n1-compressor-0",
+      "supportGapMm": 0
+    },
+    "n1-turbine": {
+      "parentInstanceId": "engine-n2",
+      "supportGapMm": 0.44945683138665576
+    },
+    "n2-turbine": {
+      "parentInstanceId": "engine-n2",
+      "supportGapMm": 0.4494568313866331
+    },
+    "n1-compressor-2": {
+      "parentInstanceId": "engine-n2",
+      "supportGapMm": 0.4494568313866975
+    },
+    "engine-n1": {
+      "parentInstanceId": "engine-n2",
+      "supportGapMm": 0.449456831386689
+    },
+    "servo-head-1": {
+      "parentInstanceId": "servo-rod-1",
+      "supportGapMm": 0
+    },
+    "flap-seat-2": {
+      "parentInstanceId": "hub-star",
+      "supportGapMm": 2.73839349154384e-15
+    },
+    "flap-pin-2": {
+      "parentInstanceId": "hub-star",
+      "supportGapMm": 0
+    },
+    "flap-seat-3": {
+      "parentInstanceId": "hub-star",
+      "supportGapMm": 5.778406411482319e-15
+    },
+    "flap-seat-1": {
+      "parentInstanceId": "hub-star",
+      "supportGapMm": 5.778406411482319e-15
+    },
+    "flap-pin-3": {
+      "parentInstanceId": "hub-star",
+      "supportGapMm": 0
+    },
+    "flap-pin-1": {
+      "parentInstanceId": "hub-star",
+      "supportGapMm": 0
+    },
+    "flap-pin-0": {
+      "parentInstanceId": "hub-star",
+      "supportGapMm": 0
+    },
+    "flap-seat-0": {
+      "parentInstanceId": "hub-star",
+      "supportGapMm": 5.329070518200751e-15
+    },
+    "mast-locknut": {
+      "parentInstanceId": "mast-lock-ring",
+      "supportGapMm": 0
+    },
+    "swash-upper": {
+      "parentInstanceId": "uniball-race",
+      "supportGapMm": 0
+    },
+    "scissor-2-1": {
+      "parentInstanceId": "scissor-2-0",
+      "supportGapMm": 0.07993624073043179
+    },
+    "scissor-1-1": {
+      "parentInstanceId": "scissor-1-0",
+      "supportGapMm": 0.07993624073008337
+    },
+    "servo-head-2": {
+      "parentInstanceId": "servo-rod-2",
+      "supportGapMm": 0
+    },
+    "swash-race-fixed": {
+      "parentInstanceId": "swash-lower",
+      "supportGapMm": 0
+    },
+    "servo-head-0": {
+      "parentInstanceId": "swash-lower",
+      "supportGapMm": 0
+    },
+    "turbine-cone": {
+      "parentInstanceId": "exhaust-frame",
+      "supportGapMm": 0
+    },
+    "lag-pack-2": {
+      "parentInstanceId": "flap-seat-2",
+      "supportGapMm": 0
+    },
+    "lag-pack-3": {
+      "parentInstanceId": "flap-seat-3",
+      "supportGapMm": 0
+    },
+    "lag-pack-1": {
+      "parentInstanceId": "flap-seat-1",
+      "supportGapMm": 0
+    },
+    "lag-pack-0": {
+      "parentInstanceId": "flap-seat-0",
+      "supportGapMm": 0
+    },
+    "hub-cap": {
+      "parentInstanceId": "mast-locknut",
+      "supportGapMm": 0
+    },
+    "pitch-ball-base-2": {
+      "parentInstanceId": "swash-upper",
+      "supportGapMm": 0
+    },
+    "swash-race-mobile": {
+      "parentInstanceId": "swash-upper",
+      "supportGapMm": 0
+    },
+    "pitch-ball-base-3": {
+      "parentInstanceId": "swash-upper",
+      "supportGapMm": 0
+    },
+    "pitch-ball-base-1": {
+      "parentInstanceId": "swash-upper",
+      "supportGapMm": 0
+    },
+    "pitch-ball-base-0": {
+      "parentInstanceId": "swash-upper",
+      "supportGapMm": 0
+    },
+    "race-ball-8": {
+      "parentInstanceId": "swash-race-fixed",
+      "supportGapMm": 0
+    },
+    "race-ball-9": {
+      "parentInstanceId": "swash-race-fixed",
+      "supportGapMm": 3.1776437161565096e-14
+    },
+    "race-ball-7": {
+      "parentInstanceId": "swash-race-fixed",
+      "supportGapMm": 0
+    },
+    "race-ball-10": {
+      "parentInstanceId": "swash-race-fixed",
+      "supportGapMm": 4.7880612434482496e-15
+    },
+    "race-ball-6": {
+      "parentInstanceId": "swash-race-fixed",
+      "supportGapMm": 2.094764613337708e-15
+    },
+    "race-ball-11": {
+      "parentInstanceId": "swash-race-fixed",
+      "supportGapMm": 0
+    },
+    "race-ball-5": {
+      "parentInstanceId": "swash-race-fixed",
+      "supportGapMm": 2.842170943040401e-14
+    },
+    "race-ball-12": {
+      "parentInstanceId": "swash-race-fixed",
+      "supportGapMm": 0
+    },
+    "race-ball-4": {
+      "parentInstanceId": "swash-race-fixed",
+      "supportGapMm": 0
+    },
+    "race-ball-3": {
+      "parentInstanceId": "swash-race-fixed",
+      "supportGapMm": 0
+    },
+    "race-ball-13": {
+      "parentInstanceId": "swash-race-fixed",
+      "supportGapMm": 0
+    },
+    "race-ball-14": {
+      "parentInstanceId": "swash-race-fixed",
+      "supportGapMm": 6.475099953919907e-15
+    },
+    "race-ball-2": {
+      "parentInstanceId": "swash-race-fixed",
+      "supportGapMm": 2.094764613337708e-15
+    },
+    "race-ball-15": {
+      "parentInstanceId": "swash-race-fixed",
+      "supportGapMm": 0
+    },
+    "race-ball-1": {
+      "parentInstanceId": "swash-race-fixed",
+      "supportGapMm": 5.859285502108464e-14
+    },
+    "race-ball-0": {
+      "parentInstanceId": "swash-race-fixed",
+      "supportGapMm": 0
+    },
+    "pitch-bearing-2": {
+      "parentInstanceId": "lag-pack-2",
+      "supportGapMm": 0
+    },
+    "pitch-bearing-3": {
+      "parentInstanceId": "lag-pack-3",
+      "supportGapMm": 0
+    },
+    "pitch-bearing-1": {
+      "parentInstanceId": "lag-pack-1",
+      "supportGapMm": 0
+    },
+    "pitch-bearing-0": {
+      "parentInstanceId": "lag-pack-0",
+      "supportGapMm": 0
+    },
+    "link-eye-2-0": {
+      "parentInstanceId": "pitch-ball-base-2",
+      "supportGapMm": 0.06984959397963043
+    },
+    "link-eye-3-0": {
+      "parentInstanceId": "pitch-ball-base-3",
+      "supportGapMm": 0.06984959397960462
+    },
+    "link-eye-1-0": {
+      "parentInstanceId": "pitch-ball-base-1",
+      "supportGapMm": 0.06984959397960462
+    },
+    "link-eye-0-0": {
+      "parentInstanceId": "pitch-ball-base-0",
+      "supportGapMm": 0.06984959397963043
+    },
+    "swash-cage": {
+      "parentInstanceId": "race-ball-8",
+      "supportGapMm": 0.05999755859375
+    },
+    "pitch-horn-2": {
+      "parentInstanceId": "pitch-bearing-2",
+      "supportGapMm": 0
+    },
+    "pitch-horn-3": {
+      "parentInstanceId": "pitch-bearing-3",
+      "supportGapMm": 0
+    },
+    "pitch-horn-1": {
+      "parentInstanceId": "pitch-bearing-1",
+      "supportGapMm": 0
+    },
+    "pitch-horn-0": {
+      "parentInstanceId": "pitch-bearing-0",
+      "supportGapMm": 0
+    },
+    "pitch-link-2": {
+      "parentInstanceId": "link-eye-2-0",
+      "supportGapMm": 0
+    },
+    "pitch-link-3": {
+      "parentInstanceId": "link-eye-3-0",
+      "supportGapMm": 0
+    },
+    "pitch-link-1": {
+      "parentInstanceId": "link-eye-1-0",
+      "supportGapMm": 0
+    },
+    "pitch-link-0": {
+      "parentInstanceId": "link-eye-0-0",
+      "supportGapMm": 0
+    },
+    "grip-barrel-2": {
+      "parentInstanceId": "pitch-horn-2",
+      "supportGapMm": 0
+    },
+    "pitch-ball-horn-2": {
+      "parentInstanceId": "pitch-horn-2",
+      "supportGapMm": 1.2750557420399618e-15
+    },
+    "pitch-ball-horn-3": {
+      "parentInstanceId": "pitch-horn-3",
+      "supportGapMm": 1.2750557420399618e-15
+    },
+    "grip-barrel-3": {
+      "parentInstanceId": "pitch-horn-3",
+      "supportGapMm": 0
+    },
+    "grip-barrel-1": {
+      "parentInstanceId": "pitch-horn-1",
+      "supportGapMm": 0
+    },
+    "pitch-ball-horn-1": {
+      "parentInstanceId": "pitch-horn-1",
+      "supportGapMm": 8.561688112746087e-17
+    },
+    "pitch-ball-horn-0": {
+      "parentInstanceId": "pitch-horn-0",
+      "supportGapMm": 0
+    },
+    "grip-barrel-0": {
+      "parentInstanceId": "pitch-horn-0",
+      "supportGapMm": 0
+    },
+    "link-eye-2-1": {
+      "parentInstanceId": "pitch-link-2",
+      "supportGapMm": 0
+    },
+    "link-eye-3-1": {
+      "parentInstanceId": "pitch-link-3",
+      "supportGapMm": 0
+    },
+    "link-eye-1-1": {
+      "parentInstanceId": "pitch-link-1",
+      "supportGapMm": 0
+    },
+    "link-eye-0-1": {
+      "parentInstanceId": "pitch-link-0",
+      "supportGapMm": 0
+    },
+    "grip-saddle-2": {
+      "parentInstanceId": "grip-barrel-2",
+      "supportGapMm": 0
+    },
+    "grip-saddle-3": {
+      "parentInstanceId": "grip-barrel-3",
+      "supportGapMm": 0
+    },
+    "grip-saddle-1": {
+      "parentInstanceId": "grip-barrel-1",
+      "supportGapMm": 0
+    },
+    "grip-saddle-0": {
+      "parentInstanceId": "grip-barrel-0",
+      "supportGapMm": 0
+    },
+    "blade-root-2": {
+      "parentInstanceId": "grip-saddle-2",
+      "supportGapMm": 0
+    },
+    "grip-ear-2--1": {
+      "parentInstanceId": "grip-saddle-2",
+      "supportGapMm": 0
+    },
+    "grip-ear-2-1": {
+      "parentInstanceId": "grip-saddle-2",
+      "supportGapMm": 0
+    },
+    "grip-ear-3--1": {
+      "parentInstanceId": "grip-saddle-3",
+      "supportGapMm": 0
+    },
+    "grip-ear-3-1": {
+      "parentInstanceId": "grip-saddle-3",
+      "supportGapMm": 0
+    },
+    "blade-root-3": {
+      "parentInstanceId": "grip-saddle-3",
+      "supportGapMm": 0
+    },
+    "grip-ear-1--1": {
+      "parentInstanceId": "grip-saddle-1",
+      "supportGapMm": 0
+    },
+    "grip-ear-1-1": {
+      "parentInstanceId": "grip-saddle-1",
+      "supportGapMm": 0
+    },
+    "blade-root-1": {
+      "parentInstanceId": "grip-saddle-1",
+      "supportGapMm": 0
+    },
+    "grip-ear-0--1": {
+      "parentInstanceId": "grip-saddle-0",
+      "supportGapMm": 0
+    },
+    "grip-ear-0-1": {
+      "parentInstanceId": "grip-saddle-0",
+      "supportGapMm": 0
+    },
+    "blade-root-0": {
+      "parentInstanceId": "grip-saddle-0",
+      "supportGapMm": 0
+    },
+    "blade-cuff-2": {
+      "parentInstanceId": "blade-root-2",
+      "supportGapMm": 0
+    },
+    "root-bolt-2-1": {
+      "parentInstanceId": "blade-root-2",
+      "supportGapMm": 0.12935358336892078
+    },
+    "root-bolt-2-0": {
+      "parentInstanceId": "blade-root-2",
+      "supportGapMm": 0.1293685503564056
+    },
+    "root-nut-2-1": {
+      "parentInstanceId": "grip-ear-2--1",
+      "supportGapMm": 0
+    },
+    "root-nut-2-0": {
+      "parentInstanceId": "grip-ear-2--1",
+      "supportGapMm": 0
+    },
+    "root-bolt-3-1": {
+      "parentInstanceId": "grip-ear-3--1",
+      "supportGapMm": 0.12935358336890898
+    },
+    "root-bolt-3-0": {
+      "parentInstanceId": "grip-ear-3--1",
+      "supportGapMm": 0.1293685503563984
+    },
+    "root-nut-3-1": {
+      "parentInstanceId": "grip-ear-3--1",
+      "supportGapMm": 0
+    },
+    "root-nut-3-0": {
+      "parentInstanceId": "grip-ear-3--1",
+      "supportGapMm": 0
+    },
+    "blade-cuff-3": {
+      "parentInstanceId": "blade-root-3",
+      "supportGapMm": 0
+    },
+    "root-bolt-1-0": {
+      "parentInstanceId": "grip-ear-1--1",
+      "supportGapMm": 0.1293685503563984
+    },
+    "root-bolt-1-1": {
+      "parentInstanceId": "grip-ear-1--1",
+      "supportGapMm": 0.12935358336890898
+    },
+    "root-nut-1-0": {
+      "parentInstanceId": "grip-ear-1--1",
+      "supportGapMm": 0
+    },
+    "root-nut-1-1": {
+      "parentInstanceId": "grip-ear-1--1",
+      "supportGapMm": 0
+    },
+    "blade-cuff-1": {
+      "parentInstanceId": "blade-root-1",
+      "supportGapMm": 0
+    },
+    "root-bolt-0-0": {
+      "parentInstanceId": "grip-ear-0--1",
+      "supportGapMm": 0.1293685503563984
+    },
+    "root-nut-0-0": {
+      "parentInstanceId": "grip-ear-0--1",
+      "supportGapMm": 0
+    },
+    "root-bolt-0-1": {
+      "parentInstanceId": "grip-ear-0--1",
+      "supportGapMm": 0.12935358336890898
+    },
+    "root-nut-0-1": {
+      "parentInstanceId": "grip-ear-0--1",
+      "supportGapMm": 0
+    },
+    "blade-cuff-0": {
+      "parentInstanceId": "blade-root-0",
+      "supportGapMm": 0
+    },
+    "blade-2": {
+      "parentInstanceId": "blade-cuff-2",
+      "supportGapMm": 0.20001220703125
+    },
+    "blade-3": {
+      "parentInstanceId": "blade-cuff-3",
+      "supportGapMm": 0.20001220703125
+    },
+    "blade-1": {
+      "parentInstanceId": "blade-cuff-1",
+      "supportGapMm": 0.20001220703125
+    },
+    "blade-0": {
+      "parentInstanceId": "blade-cuff-0",
+      "supportGapMm": 0.20001220703125
+    },
+    "blade-band-2": {
+      "parentInstanceId": "blade-2",
+      "supportGapMm": 0.2001953125
+    },
+    "blade-band-3": {
+      "parentInstanceId": "blade-3",
+      "supportGapMm": 0.2001953125
+    },
+    "blade-band-1": {
+      "parentInstanceId": "blade-1",
+      "supportGapMm": 0.2001953125
+    },
+    "blade-band-0": {
+      "parentInstanceId": "blade-0",
+      "supportGapMm": 0.2001953125
+    },
+    "blade-tip-2": {
+      "parentInstanceId": "blade-band-2",
+      "supportGapMm": 0.2001953125
+    },
+    "blade-tip-3": {
+      "parentInstanceId": "blade-band-3",
+      "supportGapMm": 0.2001953125
+    },
+    "blade-tip-1": {
+      "parentInstanceId": "blade-band-1",
+      "supportGapMm": 0.2001953125
+    },
+    "blade-tip-0": {
+      "parentInstanceId": "blade-band-0",
+      "supportGapMm": 0.2001953125
+    }
+  },
+  "coaxialPairs": 22,
+  "coaxialErrors": [],
+  "sweeps": [
+    {
+      "scope": "ALL",
+      "parts": 693,
+      "steps": 100,
+      "samples": 385,
+      "candidates": 349592,
+      "hits": 0,
+      "withdrawals": 22,
+      "minTerminalGapMm": 6.494900294122873,
+      "gapSearchCapped": false,
+      "elapsedMs": 40330
+    },
+    {
+      "scope": "main_rotor_hub",
+      "parts": 77,
+      "steps": 100,
+      "samples": 126,
+      "candidates": 5764,
+      "hits": 0,
+      "withdrawals": 12,
+      "minTerminalGapMm": 39.00018382068328,
+      "gapSearchCapped": false,
+      "elapsedMs": 909
+    },
+    {
+      "scope": "swashplate_controls",
+      "parts": 88,
+      "steps": 100,
+      "samples": 134,
+      "candidates": 9367,
+      "hits": 0,
+      "withdrawals": 4,
+      "minTerminalGapMm": 18.989820328940425,
+      "gapSearchCapped": false,
+      "elapsedMs": 1195
+    },
+    {
+      "scope": "main_gearbox",
+      "parts": 75,
+      "steps": 100,
+      "samples": 116,
+      "candidates": 12242,
+      "hits": 0,
+      "withdrawals": 4,
+      "minTerminalGapMm": 10.684281924621333,
+      "gapSearchCapped": false,
+      "elapsedMs": 1506
+    },
+    {
+      "scope": "turboshaft_engine",
+      "parts": 74,
+      "steps": 100,
+      "samples": 134,
+      "candidates": 14579,
+      "hits": 0,
+      "withdrawals": 1,
+      "minTerminalGapMm": 21.973496982293636,
+      "gapSearchCapped": false,
+      "elapsedMs": 1657
+    },
+    {
+      "scope": "tail_drive_rotor",
+      "parts": 59,
+      "steps": 100,
+      "samples": 118,
+      "candidates": 4453,
+      "hits": 0,
+      "withdrawals": 1,
+      "minTerminalGapMm": 8.999999999999996,
+      "gapSearchCapped": false,
+      "elapsedMs": 741
+    },
+    {
+      "scope": "landing_skids_fuel",
+      "parts": 50,
+      "steps": 100,
+      "samples": 114,
+      "candidates": 3880,
+      "hits": 0,
+      "withdrawals": 0,
+      "minTerminalGapMm": 7.349212646484375,
+      "gapSearchCapped": false,
+      "elapsedMs": 609
+    },
+    {
+      "scope": "airframe_keel",
+      "parts": 61,
+      "steps": 100,
+      "samples": 126,
+      "candidates": 8180,
+      "hits": 0,
+      "withdrawals": 0,
+      "minTerminalGapMm": 6.494900294122873,
+      "gapSearchCapped": false,
+      "elapsedMs": 2597
+    },
+    {
+      "scope": "fuselage_cowlings",
+      "parts": 146,
+      "steps": 100,
+      "samples": 152,
+      "candidates": 19296,
+      "hits": 0,
+      "withdrawals": 0,
+      "minTerminalGapMm": 10.532344486556207,
+      "gapSearchCapped": false,
+      "elapsedMs": 4891
+    },
+    {
+      "scope": "cockpit_interior",
+      "parts": 63,
+      "steps": 100,
+      "samples": 134,
+      "candidates": 5100,
+      "hits": 0,
+      "withdrawals": 0,
+      "minTerminalGapMm": 56,
+      "gapSearchCapped": false,
+      "elapsedMs": 1007
+    }
+  ],
+  "poses": [
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": -0.2,
+        "cyclicPitch": -1,
+        "cyclicRoll": -1,
+        "pedal": -1,
+        "rotorAngle": 0.003
+      },
+      "candidates": 1821,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": 1,
+        "cyclicPitch": -1,
+        "cyclicRoll": -1,
+        "pedal": -1,
+        "rotorAngle": 0.2647993877991494
+      },
+      "candidates": 1838,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": -0.2,
+        "cyclicPitch": 1,
+        "cyclicRoll": -1,
+        "pedal": -1,
+        "rotorAngle": 0.5265987755982988
+      },
+      "candidates": 1848,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": 1,
+        "cyclicPitch": 1,
+        "cyclicRoll": -1,
+        "pedal": -1,
+        "rotorAngle": 0.7883981633974483
+      },
+      "candidates": 1900,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": -0.2,
+        "cyclicPitch": -1,
+        "cyclicRoll": 1,
+        "pedal": -1,
+        "rotorAngle": 1.0501975511965975
+      },
+      "candidates": 1854,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": 1,
+        "cyclicPitch": -1,
+        "cyclicRoll": 1,
+        "pedal": -1,
+        "rotorAngle": 1.311996938995747
+      },
+      "candidates": 1845,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": -0.2,
+        "cyclicPitch": 1,
+        "cyclicRoll": 1,
+        "pedal": -1,
+        "rotorAngle": 1.5737963267948964
+      },
+      "candidates": 1816,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": 1,
+        "cyclicPitch": 1,
+        "cyclicRoll": 1,
+        "pedal": -1,
+        "rotorAngle": 1.8355957145940458
+      },
+      "candidates": 1834,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": -0.2,
+        "cyclicPitch": -1,
+        "cyclicRoll": -1,
+        "pedal": 1,
+        "rotorAngle": 2.0973951023931954
+      },
+      "candidates": 1851,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": 1,
+        "cyclicPitch": -1,
+        "cyclicRoll": -1,
+        "pedal": 1,
+        "rotorAngle": 2.359194490192345
+      },
+      "candidates": 1902,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": -0.2,
+        "cyclicPitch": 1,
+        "cyclicRoll": -1,
+        "pedal": 1,
+        "rotorAngle": 2.6209938779914945
+      },
+      "candidates": 1853,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": 1,
+        "cyclicPitch": 1,
+        "cyclicRoll": -1,
+        "pedal": 1,
+        "rotorAngle": 2.8827932657906437
+      },
+      "candidates": 1843,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": -0.2,
+        "cyclicPitch": -1,
+        "cyclicRoll": 1,
+        "pedal": 1,
+        "rotorAngle": 3.1445926535897932
+      },
+      "candidates": 1821,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": 1,
+        "cyclicPitch": -1,
+        "cyclicRoll": 1,
+        "pedal": 1,
+        "rotorAngle": 3.406392041388943
+      },
+      "candidates": 1838,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": -0.2,
+        "cyclicPitch": 1,
+        "cyclicRoll": 1,
+        "pedal": 1,
+        "rotorAngle": 3.668191429188092
+      },
+      "candidates": 1846,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": 1,
+        "cyclicPitch": 1,
+        "cyclicRoll": 1,
+        "pedal": 1,
+        "rotorAngle": 3.929990816987241
+      },
+      "candidates": 1899,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": -0.2,
+        "cyclicPitch": -1,
+        "cyclicRoll": -1,
+        "pedal": -1,
+        "rotorAngle": 4.191790204786391
+      },
+      "candidates": 1856,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": 1,
+        "cyclicPitch": -1,
+        "cyclicRoll": -1,
+        "pedal": -1,
+        "rotorAngle": 4.453589592585541
+      },
+      "candidates": 1847,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": -0.2,
+        "cyclicPitch": 1,
+        "cyclicRoll": -1,
+        "pedal": -1,
+        "rotorAngle": 4.71538898038469
+      },
+      "candidates": 1816,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": 1,
+        "cyclicPitch": 1,
+        "cyclicRoll": -1,
+        "pedal": -1,
+        "rotorAngle": 4.977188368183839
+      },
+      "candidates": 1834,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": -0.2,
+        "cyclicPitch": -1,
+        "cyclicRoll": 1,
+        "pedal": -1,
+        "rotorAngle": 5.238987755982989
+      },
+      "candidates": 1849,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": 1,
+        "cyclicPitch": -1,
+        "cyclicRoll": 1,
+        "pedal": -1,
+        "rotorAngle": 5.500787143782138
+      },
+      "candidates": 1901,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": -0.2,
+        "cyclicPitch": 1,
+        "cyclicRoll": 1,
+        "pedal": -1,
+        "rotorAngle": 5.762586531581287
+      },
+      "candidates": 1851,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": 1,
+        "cyclicPitch": 1,
+        "cyclicRoll": 1,
+        "pedal": -1,
+        "rotorAngle": 6.024385919380436
+      },
+      "candidates": 1841,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "leftDoor": 0.1
+      },
+      "candidates": 1777,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": 1,
+        "cyclicPitch": 1,
+        "cyclicRoll": 1,
+        "pedal": 1,
+        "rotorAngle": 0,
+        "leftDoor": 0,
+        "rightDoor": 0,
+        "slidingDoor": 0
+      },
+      "candidates": 1814,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": 1,
+        "cyclicPitch": 1,
+        "cyclicRoll": 1,
+        "pedal": 1,
+        "rotorAngle": 0.3141592653589793,
+        "leftDoor": 0.05,
+        "rightDoor": 0.05,
+        "slidingDoor": 0.05
+      },
+      "candidates": 1846,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": 1,
+        "cyclicPitch": 1,
+        "cyclicRoll": 1,
+        "pedal": 1,
+        "rotorAngle": 0.6283185307179586,
+        "leftDoor": 0.1,
+        "rightDoor": 0.1,
+        "slidingDoor": 0.1
+      },
+      "candidates": 1890,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": 1,
+        "cyclicPitch": 1,
+        "cyclicRoll": 1,
+        "pedal": 1,
+        "rotorAngle": 0.9424777960769379,
+        "leftDoor": 0.15,
+        "rightDoor": 0.15,
+        "slidingDoor": 0.15
+      },
+      "candidates": 1879,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": 1,
+        "cyclicPitch": 1,
+        "cyclicRoll": 1,
+        "pedal": 1,
+        "rotorAngle": 1.2566370614359172,
+        "leftDoor": 0.2,
+        "rightDoor": 0.2,
+        "slidingDoor": 0.2
+      },
+      "candidates": 1846,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": 1,
+        "cyclicPitch": 1,
+        "cyclicRoll": 1,
+        "pedal": 1,
+        "rotorAngle": 1.5707963267948966,
+        "leftDoor": 0.25,
+        "rightDoor": 0.25,
+        "slidingDoor": 0.25
+      },
+      "candidates": 1817,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": 1,
+        "cyclicPitch": 1,
+        "cyclicRoll": 1,
+        "pedal": 1,
+        "rotorAngle": 1.8849555921538759,
+        "leftDoor": 0.3,
+        "rightDoor": 0.3,
+        "slidingDoor": 0.3
+      },
+      "candidates": 1849,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": 1,
+        "cyclicPitch": 1,
+        "cyclicRoll": 1,
+        "pedal": 1,
+        "rotorAngle": 2.199114857512855,
+        "leftDoor": 0.35,
+        "rightDoor": 0.35,
+        "slidingDoor": 0.35
+      },
+      "candidates": 1890,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": 1,
+        "cyclicPitch": 1,
+        "cyclicRoll": 1,
+        "pedal": 1,
+        "rotorAngle": 2.5132741228718345,
+        "leftDoor": 0.4,
+        "rightDoor": 0.4,
+        "slidingDoor": 0.4
+      },
+      "candidates": 1880,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": 1,
+        "cyclicPitch": 1,
+        "cyclicRoll": 1,
+        "pedal": 1,
+        "rotorAngle": 2.827433388230814,
+        "leftDoor": 0.45,
+        "rightDoor": 0.45,
+        "slidingDoor": 0.45
+      },
+      "candidates": 1849,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": 1,
+        "cyclicPitch": 1,
+        "cyclicRoll": 1,
+        "pedal": 1,
+        "rotorAngle": 3.141592653589793,
+        "leftDoor": 0.5,
+        "rightDoor": 0.5,
+        "slidingDoor": 0.5
+      },
+      "candidates": 1826,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": 1,
+        "cyclicPitch": 1,
+        "cyclicRoll": 1,
+        "pedal": 1,
+        "rotorAngle": 3.455751918948772,
+        "leftDoor": 0.55,
+        "rightDoor": 0.55,
+        "slidingDoor": 0.55
+      },
+      "candidates": 1850,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": 1,
+        "cyclicPitch": 1,
+        "cyclicRoll": 1,
+        "pedal": 1,
+        "rotorAngle": 3.7699111843077517,
+        "leftDoor": 0.6,
+        "rightDoor": 0.6,
+        "slidingDoor": 0.6
+      },
+      "candidates": 1886,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": 1,
+        "cyclicPitch": 1,
+        "cyclicRoll": 1,
+        "pedal": 1,
+        "rotorAngle": 4.084070449666731,
+        "leftDoor": 0.65,
+        "rightDoor": 0.65,
+        "slidingDoor": 0.65
+      },
+      "candidates": 1875,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": 1,
+        "cyclicPitch": 1,
+        "cyclicRoll": 1,
+        "pedal": 1,
+        "rotorAngle": 4.39822971502571,
+        "leftDoor": 0.7,
+        "rightDoor": 0.7,
+        "slidingDoor": 0.7
+      },
+      "candidates": 1842,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": 1,
+        "cyclicPitch": 1,
+        "cyclicRoll": 1,
+        "pedal": 1,
+        "rotorAngle": 4.71238898038469,
+        "leftDoor": 0.75,
+        "rightDoor": 0.75,
+        "slidingDoor": 0.75
+      },
+      "candidates": 1813,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": 1,
+        "cyclicPitch": 1,
+        "cyclicRoll": 1,
+        "pedal": 1,
+        "rotorAngle": 5.026548245743669,
+        "leftDoor": 0.8,
+        "rightDoor": 0.8,
+        "slidingDoor": 0.8
+      },
+      "candidates": 1845,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": 1,
+        "cyclicPitch": 1,
+        "cyclicRoll": 1,
+        "pedal": 1,
+        "rotorAngle": 5.340707511102648,
+        "leftDoor": 0.85,
+        "rightDoor": 0.85,
+        "slidingDoor": 0.85
+      },
+      "candidates": 1888,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": 1,
+        "cyclicPitch": 1,
+        "cyclicRoll": 1,
+        "pedal": 1,
+        "rotorAngle": 5.654866776461628,
+        "leftDoor": 0.9,
+        "rightDoor": 0.9,
+        "slidingDoor": 0.9
+      },
+      "candidates": 1874,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": 1,
+        "cyclicPitch": 1,
+        "cyclicRoll": 1,
+        "pedal": 1,
+        "rotorAngle": 5.969026041820607,
+        "leftDoor": 0.95,
+        "rightDoor": 0.95,
+        "slidingDoor": 0.95
+      },
+      "candidates": 1843,
+      "overlaps": 0
+    },
+    {
+      "input": {
+        "rotorRpm": 420,
+        "n1Pct": 98,
+        "n2Pct": 100,
+        "collective": 1,
+        "cyclicPitch": 1,
+        "cyclicRoll": 1,
+        "pedal": 1,
+        "rotorAngle": 6.283185307179586,
+        "leftDoor": 1,
+        "rightDoor": 1,
+        "slidingDoor": 1
+      },
+      "candidates": 1818,
+      "overlaps": 0
+    }
+  ],
+  "film": [
+    {
+      "frame": 0,
+      "candidates": 1819,
+      "overlaps": 0
+    },
+    {
+      "frame": 1,
+      "candidates": 1819,
+      "overlaps": 0
+    },
+    {
+      "frame": 2,
+      "candidates": 1822,
+      "overlaps": 0
+    },
+    {
+      "frame": 3,
+      "candidates": 1833,
+      "overlaps": 0
+    },
+    {
+      "frame": 4,
+      "candidates": 1849,
+      "overlaps": 0
+    },
+    {
+      "frame": 5,
+      "candidates": 1864,
+      "overlaps": 0
+    },
+    {
+      "frame": 6,
+      "candidates": 1868,
+      "overlaps": 0
+    },
+    {
+      "frame": 7,
+      "candidates": 1870,
+      "overlaps": 0
+    },
+    {
+      "frame": 8,
+      "candidates": 1876,
+      "overlaps": 0
+    },
+    {
+      "frame": 9,
+      "candidates": 1862,
+      "overlaps": 0
+    },
+    {
+      "frame": 10,
+      "candidates": 1866,
+      "overlaps": 0
+    },
+    {
+      "frame": 11,
+      "candidates": 1855,
+      "overlaps": 0
+    },
+    {
+      "frame": 12,
+      "candidates": 1847,
+      "overlaps": 0
+    },
+    {
+      "frame": 13,
+      "candidates": 1837,
+      "overlaps": 0
+    },
+    {
+      "frame": 14,
+      "candidates": 1835,
+      "overlaps": 0
+    },
+    {
+      "frame": 15,
+      "candidates": 1830,
+      "overlaps": 0
+    },
+    {
+      "frame": 16,
+      "candidates": 1822,
+      "overlaps": 0
+    },
+    {
+      "frame": 17,
+      "candidates": 1826,
+      "overlaps": 0
+    },
+    {
+      "frame": 18,
+      "candidates": 1825,
+      "overlaps": 0
+    },
+    {
+      "frame": 19,
+      "candidates": 1826,
+      "overlaps": 0
+    },
+    {
+      "frame": 20,
+      "candidates": 1812,
+      "overlaps": 0
+    },
+    {
+      "frame": 21,
+      "candidates": 1811,
+      "overlaps": 0
+    },
+    {
+      "frame": 22,
+      "candidates": 1809,
+      "overlaps": 0
+    },
+    {
+      "frame": 23,
+      "candidates": 1803,
+      "overlaps": 0
+    },
+    {
+      "frame": 24,
+      "candidates": 1806,
+      "overlaps": 0
+    },
+    {
+      "frame": 25,
+      "candidates": 1812,
+      "overlaps": 0
+    },
+    {
+      "frame": 26,
+      "candidates": 1813,
+      "overlaps": 0
+    },
+    {
+      "frame": 27,
+      "candidates": 1822,
+      "overlaps": 0
+    },
+    {
+      "frame": 28,
+      "candidates": 1825,
+      "overlaps": 0
+    },
+    {
+      "frame": 29,
+      "candidates": 1831,
+      "overlaps": 0
+    },
+    {
+      "frame": 30,
+      "candidates": 1829,
+      "overlaps": 0
+    },
+    {
+      "frame": 31,
+      "candidates": 1827,
+      "overlaps": 0
+    },
+    {
+      "frame": 32,
+      "candidates": 1831,
+      "overlaps": 0
+    },
+    {
+      "frame": 33,
+      "candidates": 1837,
+      "overlaps": 0
+    },
+    {
+      "frame": 34,
+      "candidates": 1854,
+      "overlaps": 0
+    },
+    {
+      "frame": 35,
+      "candidates": 1866,
+      "overlaps": 0
+    },
+    {
+      "frame": 36,
+      "candidates": 1867,
+      "overlaps": 0
+    },
+    {
+      "frame": 37,
+      "candidates": 1868,
+      "overlaps": 0
+    },
+    {
+      "frame": 38,
+      "candidates": 1874,
+      "overlaps": 0
+    },
+    {
+      "frame": 39,
+      "candidates": 1872,
+      "overlaps": 0
+    },
+    {
+      "frame": 40,
+      "candidates": 1860,
+      "overlaps": 0
+    },
+    {
+      "frame": 41,
+      "candidates": 1854,
+      "overlaps": 0
+    },
+    {
+      "frame": 42,
+      "candidates": 1843,
+      "overlaps": 0
+    },
+    {
+      "frame": 43,
+      "candidates": 1837,
+      "overlaps": 0
+    },
+    {
+      "frame": 44,
+      "candidates": 1832,
+      "overlaps": 0
+    },
+    {
+      "frame": 45,
+      "candidates": 1824,
+      "overlaps": 0
+    },
+    {
+      "frame": 46,
+      "candidates": 1820,
+      "overlaps": 0
+    },
+    {
+      "frame": 47,
+      "candidates": 1825,
+      "overlaps": 0
+    },
+    {
+      "frame": 48,
+      "candidates": 1823,
+      "overlaps": 0
+    },
+    {
+      "frame": 49,
+      "candidates": 1819,
+      "overlaps": 0
+    },
+    {
+      "frame": 50,
+      "candidates": 1806,
+      "overlaps": 0
+    },
+    {
+      "frame": 51,
+      "candidates": 1809,
+      "overlaps": 0
+    },
+    {
+      "frame": 52,
+      "candidates": 1807,
+      "overlaps": 0
+    },
+    {
+      "frame": 53,
+      "candidates": 1803,
+      "overlaps": 0
+    },
+    {
+      "frame": 54,
+      "candidates": 1807,
+      "overlaps": 0
+    },
+    {
+      "frame": 55,
+      "candidates": 1806,
+      "overlaps": 0
+    },
+    {
+      "frame": 56,
+      "candidates": 1807,
+      "overlaps": 0
+    },
+    {
+      "frame": 57,
+      "candidates": 1819,
+      "overlaps": 0
+    },
+    {
+      "frame": 58,
+      "candidates": 1819,
+      "overlaps": 0
+    },
+    {
+      "frame": 59,
+      "candidates": 1829,
+      "overlaps": 0
+    },
+    {
+      "frame": 60,
+      "candidates": 1820,
+      "overlaps": 0
+    },
+    {
+      "frame": 61,
+      "candidates": 1823,
+      "overlaps": 0
+    },
+    {
+      "frame": 62,
+      "candidates": 1827,
+      "overlaps": 0
+    },
+    {
+      "frame": 63,
+      "candidates": 1840,
+      "overlaps": 0
+    },
+    {
+      "frame": 64,
+      "candidates": 1854,
+      "overlaps": 0
+    },
+    {
+      "frame": 65,
+      "candidates": 1864,
+      "overlaps": 0
+    },
+    {
+      "frame": 66,
+      "candidates": 1866,
+      "overlaps": 0
+    },
+    {
+      "frame": 67,
+      "candidates": 1871,
+      "overlaps": 0
+    },
+    {
+      "frame": 68,
+      "candidates": 1871,
+      "overlaps": 0
+    },
+    {
+      "frame": 69,
+      "candidates": 1865,
+      "overlaps": 0
+    },
+    {
+      "frame": 70,
+      "candidates": 1861,
+      "overlaps": 0
+    },
+    {
+      "frame": 71,
+      "candidates": 1851,
+      "overlaps": 0
+    },
+    {
+      "frame": 72,
+      "candidates": 1841,
+      "overlaps": 0
+    },
+    {
+      "frame": 73,
+      "candidates": 1836,
+      "overlaps": 0
+    },
+    {
+      "frame": 74,
+      "candidates": 1832,
+      "overlaps": 0
+    },
+    {
+      "frame": 75,
+      "candidates": 1823,
+      "overlaps": 0
+    },
+    {
+      "frame": 76,
+      "candidates": 1823,
+      "overlaps": 0
+    },
+    {
+      "frame": 77,
+      "candidates": 1826,
+      "overlaps": 0
+    },
+    {
+      "frame": 78,
+      "candidates": 1822,
+      "overlaps": 0
+    },
+    {
+      "frame": 79,
+      "candidates": 1819,
+      "overlaps": 0
+    },
+    {
+      "frame": 80,
+      "candidates": 1807,
+      "overlaps": 0
+    },
+    {
+      "frame": 81,
+      "candidates": 1806,
+      "overlaps": 0
+    },
+    {
+      "frame": 82,
+      "candidates": 1802,
+      "overlaps": 0
+    },
+    {
+      "frame": 83,
+      "candidates": 1802,
+      "overlaps": 0
+    },
+    {
+      "frame": 84,
+      "candidates": 1801,
+      "overlaps": 0
+    },
+    {
+      "frame": 85,
+      "candidates": 1805,
+      "overlaps": 0
+    },
+    {
+      "frame": 86,
+      "candidates": 1809,
+      "overlaps": 0
+    },
+    {
+      "frame": 87,
+      "candidates": 1822,
+      "overlaps": 0
+    },
+    {
+      "frame": 88,
+      "candidates": 1822,
+      "overlaps": 0
+    },
+    {
+      "frame": 89,
+      "candidates": 1834,
+      "overlaps": 0
+    },
+    {
+      "frame": 90,
+      "candidates": 1829,
+      "overlaps": 0
+    },
+    {
+      "frame": 91,
+      "candidates": 1828,
+      "overlaps": 0
+    },
+    {
+      "frame": 92,
+      "candidates": 1832,
+      "overlaps": 0
+    },
+    {
+      "frame": 93,
+      "candidates": 1848,
+      "overlaps": 0
+    },
+    {
+      "frame": 94,
+      "candidates": 1863,
+      "overlaps": 0
+    },
+    {
+      "frame": 95,
+      "candidates": 1871,
+      "overlaps": 0
+    },
+    {
+      "frame": 96,
+      "candidates": 1873,
+      "overlaps": 0
+    },
+    {
+      "frame": 97,
+      "candidates": 1881,
+      "overlaps": 0
+    },
+    {
+      "frame": 98,
+      "candidates": 1875,
+      "overlaps": 0
+    },
+    {
+      "frame": 99,
+      "candidates": 1871,
+      "overlaps": 0
+    },
+    {
+      "frame": 100,
+      "candidates": 1861,
+      "overlaps": 0
+    },
+    {
+      "frame": 101,
+      "candidates": 1848,
+      "overlaps": 0
+    },
+    {
+      "frame": 102,
+      "candidates": 1838,
+      "overlaps": 0
+    },
+    {
+      "frame": 103,
+      "candidates": 1834,
+      "overlaps": 0
+    },
+    {
+      "frame": 104,
+      "candidates": 1833,
+      "overlaps": 0
+    },
+    {
+      "frame": 105,
+      "candidates": 1825,
+      "overlaps": 0
+    },
+    {
+      "frame": 106,
+      "candidates": 1823,
+      "overlaps": 0
+    },
+    {
+      "frame": 107,
+      "candidates": 1826,
+      "overlaps": 0
+    },
+    {
+      "frame": 108,
+      "candidates": 1822,
+      "overlaps": 0
+    },
+    {
+      "frame": 109,
+      "candidates": 1819,
+      "overlaps": 0
+    },
+    {
+      "frame": 110,
+      "candidates": 1809,
+      "overlaps": 0
+    },
+    {
+      "frame": 111,
+      "candidates": 1808,
+      "overlaps": 0
+    },
+    {
+      "frame": 112,
+      "candidates": 1807,
+      "overlaps": 0
+    },
+    {
+      "frame": 113,
+      "candidates": 1807,
+      "overlaps": 0
+    },
+    {
+      "frame": 114,
+      "candidates": 1804,
+      "overlaps": 0
+    },
+    {
+      "frame": 115,
+      "candidates": 1804,
+      "overlaps": 0
+    },
+    {
+      "frame": 116,
+      "candidates": 1813,
+      "overlaps": 0
+    },
+    {
+      "frame": 117,
+      "candidates": 1818,
+      "overlaps": 0
+    },
+    {
+      "frame": 118,
+      "candidates": 1822,
+      "overlaps": 0
+    },
+    {
+      "frame": 119,
+      "candidates": 1819,
+      "overlaps": 0
+    }
+  ],
+  "minTerminalGapMm": 6.494900294122873,
+  "elapsedMs": 196377,
+  "peakRssBytes": 1017790464
+}

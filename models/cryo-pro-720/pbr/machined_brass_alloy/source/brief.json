@@ -1,0 +1,18 @@
+{
+  "input": "text",
+  "prompt": "machined_brass_alloy",
+  "sizeM": [
+    0.08,
+    0.08
+  ],
+  "seed": 72024,
+  "params": {
+    "family": 7,
+    "rough": 0.33609616707428364,
+    "grain": 0.2111221446289914,
+    "gain": 0.9893218046834227,
+    "red": 0.9,
+    "green": 0.62,
+    "blue": 0.24
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4080 SUPER (0x00002702)), NVIDIA)",
+  "errors": [],
+  "external": [],
+  "shots": [
+    "captures/01_lab_clean_rubik_hero.png",
+    "captures/02_rubik_twist_mid_turn.png",
+    "captures/03_rubik_inhand_tumble.png",
+    "captures/04_cad_workbench_assembled.png",
+    "captures/05_exploded_stage3_half.png",
+    "captures/06_exploded_full_100.png",
+    "captures/07_subassembly_local_explode.png",
+    "captures/08_disassembly_tray_and_ghost.png",
+    "captures/09_section_cut_fasteners_intact.png",
+    "captures/10_quad_orthographic_views.png",
+    "captures/11_pbr_macro_grazing_closeup.png"
+  ],
+  "mechanics": {
+    "partCount": 567,
+    "jointCount": 73,
+    "pinCount": 50,
+    "maxOffAxisJointAngle_rad": 1.1102230246251563e-16,
+    "maxPinAxisMisalignment_rad": 0,
+    "maxPinOffset_mm": 0,
+    "maxLinkagePinError_mm": 5.684341886080802e-14,
+    "maxCoplanarityError_mm": 1.0769163338864018e-14,
+    "maxPadPenetration_mm": 0,
+    "jointLimitViolations": 0,
+    "nonFiniteMatrices": 0,
+    "reachMisses": [],
+    "brokenChains": [],
+    "maxDrivingPadGap_mm": 0,
+    "ok": true
+  },
+  "timings": {
+    "frames": 24,
+    "wall_ms": 978.4000015258789
+  },
+  "summary": {
+    "total": 567,
+    "partCount": 567,
+    "uniquePartNumbers": 120,
+    "subassemblies": {
+      "lab_pedestal": 21,
+      "octa_forearm_bay": 185,
+      "wrist_gimbal": 23,
+      "palm_arch_chassis": 29,
+      "finger_thumb": 45,
+      "finger_index": 42,
+      "finger_middle": 42,
+      "finger_ring": 42,
+      "finger_pinky": 45,
+      "rubiks_speedcube": 93
+    },
+    "installed": 567,
+    "removed": 0
+  }
+}

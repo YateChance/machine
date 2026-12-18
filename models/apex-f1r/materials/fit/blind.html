@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: blob:; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>材质盲评 · Procedural PBR</title>
+<style>
+:root{color-scheme:light;--paper:#f5f6f2;--ink:#192923;--muted:#57665e;--line:#dce1dc;--green:#09664a;--soft:#e1f1e9}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.6 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+header{border-bottom:1px solid var(--line)}
+main,header>div{max-width:1460px;margin:auto;padding-inline:clamp(14px,4vw,58px)}
+.row,.brand,.tools,.switch{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.row{justify-content:space-between}
+header .row{min-height:64px;padding-block:10px}
+.brand{font-weight:700}
+.brand svg{fill:var(--green)}
+h1,p,figure{margin:0}
+h1{font-size:clamp(21px,2.3vw,31px);line-height:1.4;letter-spacing:-.02em}
+p,small{color:var(--muted);font-size:13px}
+.lead{padding-block:26px 18px}
+.lead p{margin-top:6px}
+button{cursor:pointer;border:1px solid var(--line);background:white;padding:8px 15px;min-height:38px;color:inherit;font:inherit;border-radius:8px}
+button:not(:disabled):hover{border-color:var(--green);background:var(--soft);color:var(--green)}
+button:focus-visible{outline:3px solid #399e84;outline-offset:3px}
+button:disabled{cursor:default;opacity:.45}
+.primary,button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:white}
+.note{font-size:13px;color:var(--muted)}
+.panel{border:1px solid var(--line);border-radius:14px;padding:clamp(12px,2vw,22px);background:white}
+.switch{background:#eef1ee;border-radius:8px;gap:2px;padding:3px}
+.switch button{font-size:13px;padding:5px 12px;min-height:30px;background:transparent;border:0;border-radius:6px}
+.switch button[aria-pressed=true]{background:var(--ink);color:white}
+#relink,#clear{background:none;font-size:13px;color:var(--green);border:none;padding:2px 3px;min-height:28px}
+.gallery,.choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.gallery{margin-block:14px 18px}
+figcaption{min-height:32px;font-weight:600;display:flex;justify-content:space-between;align-items:center}
+.frame{background:#e9ece7;overflow:hidden;border-radius:8px}
+canvas{display:block;width:min(100%,calc(55vh * var(--ratio)));aspect-ratio:var(--ratio);margin:auto}
+.choices button{padding:11px 6px;font-weight:600;min-height:46px}
+.choices button[aria-pressed=true]:before{content:"✓ ";font-size:15px}
+.foot{padding:15px 0}
+#message{margin-block:8px;color:#a14023}
+progress{accent-color:var(--green);width:120px;height:8px}
+footer{padding-bottom:26px}
+@media(max-width:740px){
+  header .row{min-height:54px}.brand{gap:5px;font-size:12px}.brand svg{width:21px}
+  .lead{padding-block:16px 12px}.tools{gap:6px}
+  .gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-block:6px 12px}
+  .reference{grid-column:1/-1;grid-row:1}
+  canvas{width:min(100%,calc(26vh * var(--ratio)))}
+  .choices{gap:6px;font-size:13px}.choices button{padding:8px 2px}
+  .foot .tools{flex:1;justify-content:end}
+}
+</style>
+</head>
+<body>
+<header><div class="row">
+  <div class="brand"><svg width="27" height="27" viewBox="0 0 28 28" aria-hidden="true"><path d="M1 7 14 0l13 7-13 7zM1 14l4-2.2 9 4.9 9-4.9 4 2.2-13 7zM1 21l4-2.2 9 4.9 9-4.9 4 2.2-13 7z"/></svg>Procedural PBR</div>
+  <button class="primary" id="save" disabled>导出选票 JSON</button>
+</div></header>
+<main>
+<div class="row lead">
+  <div><h1>哪一份材质更接近参考图？</h1>
+    <p>比较纹理、颜色和细节。切换灯位查看光照变化，每组只投一票。</p>
+  </div>
+  <div class="tools"><progress id="progress" aria-label="已作答组数" value="0" max="1"></progress><span id="count" role="status">正在载入图像…</span></div>
+</div>
+<section class="panel">
+  <div class="row">
+    <strong id="index" aria-live="polite">材质盲评</strong>
+    <div class="switch" role="group" aria-label="候选灯位">
+      <button id="first" aria-pressed="true">左上光</button>
+      <button id="second" aria-pressed="false">右上光</button>
+    </div>
+  </div>
+  <div class="gallery">
+    <figure><figcaption>A</figcaption><div class="frame"><canvas id="a" aria-label="候选 A"></canvas></div></figure>
+    <figure class="reference"><figcaption>参考选区
+      <button id="relink">重新选择原图</button><input type="file" id="file" accept="image/png,image/jpeg,image/webp" hidden>
+    </figcaption><div class="frame"><canvas id="target" aria-label="参考图选区"></canvas></div></figure>
+    <figure><figcaption>B</figcaption><div class="frame"><canvas id="b" aria-label="候选 B"></canvas></div></figure>
+  </div>
+  <div id="message" role="alert"></div>
+  <div class="choices" role="group" aria-label="本组选择">
+    <button id="left" disabled>A 更接近</button>
+    <button id="tie" disabled>差不多</button>
+    <button id="right" disabled>B 更接近</button>
+  </div>
+</section>
+<div class="row foot">
+  <div class="tools"><span id="answer" class="note" aria-live="polite"></span><button id="clear" disabled>撤销本票</button></div>
+  <div class="tools"><button id="previous" disabled>上一组</button><button id="next" disabled>下一组</button></div>
+</div>
+<footer>
+  <p>左右位置随机，可跳过或返回修改。导出只记录已答的组，包含参考文件指纹和候选误差，不含照片、路径或姓名。</p>
+  <p>选票仅保存在当前页面，刷新或关闭前请导出。同一次作答请只保留最近一次导出。</p>
+  <p id="missing"></p>
+</footer>
+</main>
+<script>
+'use strict'
+const {schema,reference,candidates}={"schema":"pbr-fit-votes/v1","reference":{"width":1344,"height":756,"crop":[455,574,50,41],"url":"../../refs/apex_f1r_hero_ref.jpg","sha256":"3386de091ab6ad4d75c1fa919e6e86b9bb4fc156578a4597bd0c640458ebfbdc"},"candidates":[{"views":["views/final-0-0.png","views/final-0-1.png"],"vector":{"global":0.276955157112256,"local":0.5051905670892667,"regional":0.22310214824822736,"special":0.276955157112256,"detail":0.22837166730664066,"distant":0.2697390770626094}},{"views":["views/final-3-0.png","views/final-3-1.png"],"vector":{"global":0.2749229832248218,"local":0.5306773433484193,"regional":0.220482920978804,"special":0.2749229832248218,"detail":0.2236479159315536,"distant":0.2632315858870259}},{"views":["views/final-2-0.png","views/final-2-1.png"],"vector":{"global":0.27598839279603393,"local":0.43756422144562446,"regional":0.2823320347548402,"special":0.27598839279603393,"detail":0.24041150932371624,"distant":0.2735233877464988}}]}
+const $=id=>document.getElementById(id)
+const hex=bytes=>Array.from(bytes,x=>x.toString(16).padStart(2,'0')).join('')
+const session=hex(crypto.getRandomValues(new Uint8Array(16)))
+const [x,y,w,h]=reference.crop
+document.documentElement.style.setProperty('--ratio',w/h)
+let position=0,light=0,ready=false
+const items=[],pairs=[],buttons=['left','tie','right']
+function shuffle(list){
+  for(let i=list.length-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1))
+    ;[list[i],list[j]]=[list[j],list[i]]
+  }
+}
+async function image(path){
+  if(!path)throw Error('Missing image')
+  const url=new URL(path,location.href)
+  if(url.protocol==='file:'?url.host:url.protocol!=='blob:'&&url.origin!==location.origin)
+    throw Error('Expected a local image')
+  const img=new Image()
+  img.src=url.href
+  await img.decode()
+  return img
+}
+function display(id,img,crop){
+  const canvas=$(id)
+  const [left,top,width,height]=crop||[0,0,img.naturalWidth,img.naturalHeight]
+  const scale=Math.min(1,2048/Math.max(width,height))
+  canvas.width=Math.round(width*scale)
+  canvas.height=Math.round(height*scale)
+  canvas.getContext('2d').drawImage(img,left,top,width,height,0,0,canvas.width,canvas.height)
+}
+function render(){
+  const pair=pairs[position],votes=pairs.filter(p=>p.choice).length
+  $('count').textContent='已答 '+votes+' / '+pairs.length+' 组'
+  $('progress').max=pairs.length||1
+  $('progress').value=votes
+  $('index').textContent=pair?'第 '+(position+1)+' / '+pairs.length+' 组':'暂无可比较的候选'
+  $('save').disabled=!votes
+  $('previous').disabled=position===0
+  $('next').disabled=position+1>=pairs.length
+  $('clear').disabled=!pair?.choice
+  $('first').setAttribute('aria-pressed',String(light===0))
+  $('second').setAttribute('aria-pressed',String(light===1))
+  for(const choice of buttons){
+    $(choice).disabled=!pair||!ready
+    $(choice).setAttribute('aria-pressed',String(choice===pair?.choice))
+  }
+  if(!pair)return
+  $('answer').textContent=pair.choice?'已选 · '+$(pair.choice).textContent:'本组未作答'
+  display('a',items[pair.left].images[light])
+  display('b',items[pair.right].images[light])
+}
+async function loadPairs(){
+  const results=await Promise.allSettled(candidates.map(async c=>({
+    vector:c.vector,images:await Promise.all(c.views.map(image))
+  })))
+  for(const result of results)if(result.status==='fulfilled')items.push(result.value)
+  shuffle(items)
+  for(let i=0;i<items.length;i++)for(let j=i+1;j<items.length;j++)
+    pairs.push(Math.random()<.5?{left:i,right:j}:{left:j,right:i})
+  shuffle(pairs)
+  if(!pairs.length)$('missing').textContent='至少需要两份有完整双灯图的终稿，请检查报告的 views 目录。'
+  else if(items.length<candidates.length)$('missing').textContent='已跳过双灯图缺失或损坏的候选。'
+  render()
+}
+async function loadReference(file){
+  $('relink').disabled=true
+  let objectURL
+  try{
+    if(file){
+      if(file.size>64*1024*1024)throw Error('请选择 64 MiB 以内的原始参考文件。')
+      if(!crypto.subtle)throw Error('此浏览器无法校验文件，请在本机浏览器中打开。')
+      const hash=hex(new Uint8Array(await crypto.subtle.digest('SHA-256',await file.arrayBuffer())))
+      if(hash!==reference.sha256)throw Error('文件指纹不符，请选择拟合时的原始参考文件。')
+      objectURL=URL.createObjectURL(file)
+    }
+    const img=await image(objectURL||reference.url)
+    if(img.naturalWidth!==reference.width||img.naturalHeight!==reference.height)
+      throw Error('参考图尺寸不匹配，请重新选择原图。')
+    display('target',img,reference.crop)
+    ready=true
+    $('message').textContent=''
+    if(pairs.length)render()
+  }catch(e){
+    $('message').textContent=file?e.message:'无法显示参考选区，请点击「重新选择原图」载入原始文件。'
+  }finally{
+    if(objectURL)URL.revokeObjectURL(objectURL)
+    $('relink').disabled=false
+  }
+}
+$('relink').onclick=()=>$('file').click()
+$('file').onchange=e=>{
+  const file=e.target.files[0]
+  e.target.value=''
+  if(file)loadReference(file)
+}
+for(const choice of buttons)$(choice).onclick=()=>{pairs[position].choice=choice;render()}
+$('previous').onclick=()=>{position--;render()}
+$('next').onclick=()=>{position++;render()}
+$('clear').onclick=()=>{delete pairs[position].choice;render()}
+$('first').onclick=()=>{light=0;render()}
+$('second').onclick=()=>{light=1;render()}
+$('save').onclick=()=>{
+  const votes=pairs.filter(p=>p.choice)
+  const output={schema,session,reference:reference.sha256,candidates:items.map(i=>i.vector),votes}
+  const link=document.createElement('a')
+  link.download='fit-votes-'+session.slice(0,8)+'.json'
+  link.href=URL.createObjectURL(new Blob([JSON.stringify(output,null,2)],{type:'application/json'}))
+  link.click()
+  setTimeout(()=>URL.revokeObjectURL(link.href),30000)
+}
+loadPairs()
+loadReference()
+</script>
+</body>
+</html>

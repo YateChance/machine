@@ -1,0 +1,23 @@
+{
+  "input": "text",
+  "prompt": "magnesium_cast_gold",
+  "sizeM": [
+    0.135,
+    0.135
+  ],
+  "seed": 403,
+  "params": {
+    "family": 3,
+    "red": 0.64,
+    "green": 0.444,
+    "blue": 0.212,
+    "rough": 0.30497257732078437,
+    "metal": 0.84,
+    "grain": 0.16962884518838256,
+    "gain": 0.8686419490212575
+  },
+  "assumptions": [
+    "Hero crop is a shading reference, not calibrated reflectance."
+  ],
+  "invariants": []
+}

@@ -1,0 +1,18 @@
+{
+  "input": "text",
+  "prompt": "matte_rubber_foam",
+  "sizeM": [
+    0.08,
+    0.08
+  ],
+  "seed": 72022,
+  "params": {
+    "family": 5,
+    "rough": 0.7760961670742835,
+    "grain": 0.3477305911536329,
+    "gain": 0.9893218046834227,
+    "red": 0.028,
+    "green": 0.033,
+    "blue": 0.039
+  }
+}

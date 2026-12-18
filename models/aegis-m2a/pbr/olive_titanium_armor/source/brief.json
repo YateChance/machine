@@ -1,0 +1,22 @@
+{
+  "input": "text",
+  "prompt": "olive_titanium_armor",
+  "sizeM": [
+    0.256,
+    0.256
+  ],
+  "seed": 7040,
+  "params": {
+    "family": 8,
+    "red": 0.204,
+    "green": 0.21,
+    "blue": 0.158,
+    "rough": 0.54,
+    "metal": 0.38,
+    "grain": 0.9126819617259317,
+    "gain": 0.9802475420641714
+  },
+  "assumptions": [
+    "Studio light, estimated linear reflectance, 256 mm square"
+  ]
+}

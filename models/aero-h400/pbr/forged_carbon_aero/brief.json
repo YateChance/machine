@@ -1,0 +1,23 @@
+{
+  "input": "text",
+  "prompt": "forged_carbon_aero",
+  "sizeM": [
+    0.082,
+    0.082
+  ],
+  "seed": 401,
+  "params": {
+    "family": 1,
+    "red": 0.026,
+    "green": 0.03,
+    "blue": 0.034,
+    "rough": 0.3467336345372722,
+    "metal": 0.15,
+    "grain": 1.105792730871984,
+    "gain": 1.0344455757155082
+  },
+  "assumptions": [
+    "Hero crop is a shading reference, not calibrated reflectance."
+  ],
+  "invariants": []
+}

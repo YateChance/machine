@@ -1,0 +1,23 @@
+{
+  "input": "text",
+  "prompt": "machined_titanium_alloy",
+  "sizeM": [
+    0.11,
+    0.11
+  ],
+  "seed": 402,
+  "params": {
+    "family": 2,
+    "red": 0.66,
+    "green": 0.71,
+    "blue": 0.78,
+    "rough": 0.2817210780615336,
+    "metal": 0.93,
+    "grain": 0.2857666607871419,
+    "gain": 1.0344455757155082
+  },
+  "assumptions": [
+    "Hero crop is a shading reference, not calibrated reflectance."
+  ],
+  "invariants": []
+}

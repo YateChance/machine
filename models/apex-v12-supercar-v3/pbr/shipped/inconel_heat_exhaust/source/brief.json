@@ -1,0 +1,19 @@
+{
+  "input": "text",
+  "prompt": "镍基合金 · 淡蓝至琥珀回火色与拉丝",
+  "sizeM": [
+    0.064,
+    0.064
+  ],
+  "seed": 625,
+  "params": {
+    "family": 4,
+    "red": 0.53,
+    "green": 0.48,
+    "blue": 0.47,
+    "gain": 1,
+    "rough": 0.27,
+    "metal": 0.91,
+    "grain": 0.23
+  }
+}

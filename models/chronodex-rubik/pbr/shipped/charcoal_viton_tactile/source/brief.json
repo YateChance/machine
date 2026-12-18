@@ -1,0 +1,22 @@
+{
+  "input": "text",
+  "prompt": "炭灰氟橡胶微凹点阵",
+  "sizeM": [
+    0.024,
+    0.024
+  ],
+  "seed": 478,
+  "params": {
+    "kind": 5,
+    "red": 55,
+    "green": 57,
+    "blue": 64,
+    "metal": 0.01,
+    "grain": 1.1,
+    "exposure": 1.054540671868017,
+    "gloss": 0.729
+  },
+  "assumptions": [
+    "24 mm square swatch; roughness and metalness constrained by engineering specification"
+  ]
+}

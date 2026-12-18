@@ -1,0 +1,17 @@
+{
+  "offlineBytes": 2335768,
+  "sha256": "4496a8d8fe0df38b4d56381bedc1f7d9b4e7673686c0f1e7d877c81030be36f5",
+  "fonts": [
+    "refs/inter.woff2",
+    "refs/han.woff2",
+    "refs/aviation.woff2"
+  ],
+  "fontReport": {
+    "ok": true,
+    "requiredCount": 617,
+    "missingCodePoints": [],
+    "missingChars": []
+  },
+  "parts": 693,
+  "partNumbers": 354
+}

@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "buildId": "612f842c535e4b8e",
+  "width": 192,
+  "height": 192,
+  "sizeM": [
+    0.135,
+    0.135
+  ],
+  "seed": 403,
+  "params": {
+    "family": 3,
+    "red": 0.64,
+    "green": 0.444,
+    "blue": 0.212,
+    "rough": 0.30497257732078437,
+    "metal": 0.84,
+    "grain": 0.16962884518838256,
+    "gain": 0.8686419490212575
+  },
+  "debug": true,
+  "sourceHashes": {
+    "brief.json": "26b5b4b183e4a070b8299736715e21cefc58ee37c7bf87f49e9dedf1ecca55d3",
+    "generate.ts": "d637b5a4fb7a4c77115dbc5b20372ba4ebafac0e972a9ee1764c4052924d4f69",
+    "kit.ts": "73fe1db39b96f5fff67eac0cdb86f66639b2920949d1add59514af8d5769fdbd",
+    "bake.ts": "89b124d180ebe16c4a90d7b92f6ec3c65ae3c67de8e98483393f0fcb5b65deb4"
+  },
+  "files": {
+    "game/basecolor.png": "8315dbe532f56f63497c19acdb4bab144733f86a9a97c3cb24b528c9a2c85644",
+    "master/basecolor.png": "8315dbe532f56f63497c19acdb4bab144733f86a9a97c3cb24b528c9a2c85644",
+    "game/normal.png": "9f24b8234bed912de2a833f91acf88c126aff314116489f5b02a78bb5a002025",
+    "master/normal.png": "9f24b8234bed912de2a833f91acf88c126aff314116489f5b02a78bb5a002025",
+    "master/height.png": "366d69a2b3cae19aec31343ac316b53fa683a37e8711013c086a2219b597d412",
+    "master/ao.png": "e33d3c8060f83270ec2edbf8abbb58d490324b45ccc3e3b1378319eba5ef84ae",
+    "master/roughness.png": "d2e0b66e8190226bd55a48011a9507448611a1cf90b0ea9f70835190551c78ac",
+    "master/metallic.png": "183f353078d5686f83caf6c811b6942937c7f84b012138845afbd55eac4443ec",
+    "game/orm.png": "c0b2d2e7c76856b5b267682b655d1b08d9a71ff53d4f43b911aa7e3a5e256e98"
+  },
+  "heightEncoding": {
+    "offsetM": -0.0000013412166026682826,
+    "spanM": 0.00000267942709797353,
+    "depth": 16
+  },
+  "normal": "height",
+  "ao": "horizon, 8 directions, 0.035 m",
+  "generatedSeconds": 0.013,
+  "node": "v24.22.1",
+  "input": "text",
+  "coordinates": "pixel centres; row 0 at top, v=1; tangent +Y; tile both axes",
+  "channels": {
+    "basecolor": "RGB8 sRGB",
+    "normal": "RGB8 data",
+    "height": "gray16 unsigned normalized",
+    "roughness": "gray8 perceptual",
+    "metallic": "gray8",
+    "ao": "gray8 1=open",
+    "orm": "RGB8 AO / roughness / metallic"
+  }
+}

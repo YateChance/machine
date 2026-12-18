@@ -1,0 +1,22 @@
+{
+  "input": "text",
+  "prompt": "dark_gunmetal_steel",
+  "sizeM": [
+    0.256,
+    0.256
+  ],
+  "seed": 7041,
+  "params": {
+    "family": 3,
+    "red": 0.098,
+    "green": 0.108,
+    "blue": 0.11,
+    "rough": 0.41,
+    "metal": 0.77,
+    "grain": 0.6918801022626867,
+    "gain": 0.9079803709988482
+  },
+  "assumptions": [
+    "Studio light, estimated linear reflectance, 256 mm square"
+  ]
+}

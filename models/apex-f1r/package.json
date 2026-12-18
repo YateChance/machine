@@ -1,0 +1,24 @@
+{
+  "name": "apex-f1r",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "pbr": "bash scripts/locked.sh pbr",
+    "bake": "node scripts/booleans.mjs",
+    "build": "npm run bake && bash -c 'source templates/env.sh && node scripts/build.mjs'",
+    "test": "node templates/spatial-audit.mjs --self-test --profile ground-vehicle && node --test scripts/model.test.mjs && node scripts/audit.mjs --reuse",
+    "audit": "node scripts/audit.mjs",
+    "verify:gpu": "bash scripts/locked.sh verify"
+  },
+  "dependencies": {
+    "three": "0.187.0",
+    "three-mesh-bvh": "0.9.18",
+    "manifold-3d": "3.5.5"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "sharp": "0.35.6",
+    "playwright": "1.65.1"
+  }
+}

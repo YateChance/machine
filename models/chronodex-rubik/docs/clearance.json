@@ -1,0 +1,5 @@
+{
+  "samples": 360,
+  "method": "Sampled rigid finger and palm vertices vs rounded cubie envelopes, threshold -0.03 mm",
+  "gaps": {}
+}

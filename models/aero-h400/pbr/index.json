@@ -1,0 +1,62 @@
+[
+  {
+    "name": "pearl_white_composite",
+    "crop": [
+      547,
+      479,
+      59,
+      36
+    ],
+    "tile": 120
+  },
+  {
+    "name": "forged_carbon_aero",
+    "crop": [
+      516,
+      552,
+      37,
+      18
+    ],
+    "tile": 82
+  },
+  {
+    "name": "machined_titanium_alloy",
+    "crop": [
+      655,
+      352,
+      24,
+      20
+    ],
+    "tile": 110
+  },
+  {
+    "name": "magnesium_cast_gold",
+    "crop": [
+      612,
+      288,
+      38,
+      26
+    ],
+    "tile": 135
+  },
+  {
+    "name": "heat_tinted_titanium_exhaust",
+    "crop": [
+      818,
+      264,
+      32,
+      22
+    ],
+    "tile": 380
+  },
+  {
+    "name": "matte_elastomer_rubber",
+    "crop": [
+      616,
+      223,
+      22,
+      17
+    ],
+    "tile": 95
+  }
+]

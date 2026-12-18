@@ -1,0 +1,30 @@
+const paths={
+  cube:'M12 2 3 7v10l9 5 9-5V7z M3 7l9 5 9-5 M12 12v10 M7.5 4.5l9 5',
+  grid:'M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z',
+  cad:'M3 4h18v16H3z M8 4v16 M16 4v16 M8 9h8',
+  moon:'M20 15a8.8 8.8 0 0 1-11-11A9 9 0 1 0 20 15Z',
+  sun:'M12 2v2 M12 20v2 M2 12h2 M20 12h2 M5 5l1.5 1.5 M17.5 17.5 19 19 M5 19l1.5-1.5 M17.5 6.5 19 5 M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0Z',
+  reset:'M4 5v6h6 M4 10a8.3 8.3 0 1 1 2 8',
+  full:'M3 9V3h6 M15 3h6v6 M3 15v6h6 M15 21h6v-6',
+  fit:'M3 8V3h5 M16 3h5v5 M3 16v5h5 M16 21h5v-5 M12 7l-5 3v5l5 3 5-3v-5z',
+  glass:'m12 3 10 5-10 5L2 8z M2 12l10 5 10-5 M2 16l10 5 10-5',
+  section:'M7 4 3 7v10l4 2 M17 4l4 3v10l-4 2 M12 2 8 6v16l4-4z M12 2l4 2v16l-4-2 M9 10l3-3 M9 15l3-3',
+  camera:'M4 7h4l2-3h4l2 3h4a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Z M16 13a4 4 0 1 1-8 0 4 4 0 1 1 8 0Z',
+  zoomIn:'M12 5v14 M5 12h14',zoomOut:'M5 12h14',close:'M6 6l12 12 M6 18 18 6',
+  tune:'M3 6h8 M15 6h6 M3 12h3 M10 12h11 M3 18h11 M18 18h3 M15 6a2 2 0 1 1-4 0 2 2 0 1 1 4 0 M10 12a2 2 0 1 1-4 0 2 2 0 1 1 4 0 M18 18a2 2 0 1 1-4 0 2 2 0 1 1 4 0',
+  play:'M7 4.5 20 12 7 19.5Z',pause:'M7 5h3v14H7z M14 5h3v14h-3z',
+  expand:'M3 9V3h6 M3 3l7 7 M15 3h6v6 M21 3l-7 7 M3 15v6h6 M3 21l7-7 M15 21h6v-6 M21 21l-7-7',
+  axis:'M4 17 12 21 20 17 M12 21V9 M4 17V7l8-4 8 4v10 M4 7l8 4 8-4',
+  view:'M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z M15 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z',
+  hide:'M3 3l18 18 M2 12c1-2 3-4 5-5 M10 6c6-1 10 3 12 6l-3 4 M4 14c3 4 7 5 12 3',
+  search:'M17 10.5A6.5 6.5 0 1 1 4 10.5a6.5 6.5 0 1 1 13 0Z M15 15l6 6',
+  next:'m9 5 7 7-7 7',back:'M20 12H4 M10 6l-6 6 6 6',down:'m5 9 7 7 7-7',
+  arrow:'M6 18 18 6 M7 6h11v11',
+  info:'M22 12A10 10 0 1 1 2 12a10 10 0 1 1 20 0 M12 11v6 M12 7v.5',
+  track:'M8 6h8a6 6 0 0 1 0 12H8A6 6 0 1 1 8 6Z M9 12a2 2 0 1 1-4 0 2 2 0 1 1 4 0 M19 12a2 2 0 1 1-4 0 2 2 0 1 1 4 0',
+  wave:'M2 12h4l3-8 5 16 3-8h5',
+  layers:'M2 7l10-5 10 5-10 5L2 7Z M6 11l-4 2 10 5 10-5-4-2 M6 17l-4 2 10 4 10-4-4-2',
+  wrench:'M15 3a5 5 0 0 0-6 6l-6 7a3 3 0 0 0 5 5l7-7a6 6 0 0 0 6-7l-4 4-4-4 3-4Z'
+}
+export const icon = (name,size=18) => `<svg aria-hidden="true" width="${size}" height="${size}" viewBox="0 0 24 24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" fill="${['play','pause'].includes(name)?'currentColor':'none'}"><path d="${paths[name]}"/></svg>`
+export const button = (id,name,title,extra='') => `<button id="${id}" class="icon-button ${extra}" title="${title}" aria-label="${title}">${icon(name)}</button>`

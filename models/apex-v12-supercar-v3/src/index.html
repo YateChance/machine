@@ -1,0 +1,32 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"><title>APEX V12 GT · 工程实验室</title><style>STUDIO_CSS</style></head><body>
+<header>
+  <div class="brand" aria-label="APEX V12 GT"><svg viewBox="0 0 55 30" fill="currentColor"><path d="M0 28 19 2h11L11 28Zm17 0L36 2h8L55 28H32l6-8h4l-3-7-11 15Z"/></svg><strong>APEX</strong><span>V12 GT</span></div>
+  <nav id="modes"></nav><div class="tools" id="global"></div>
+</header>
+<aside id="tree" class="panel"></aside><aside id="properties" class="panel"></aside>
+<main id="stage">
+  <canvas id="view" aria-label="APEX V12 GT 三维机械装配体"></canvas>
+  <div id="hud">
+    <section id="telemetry">
+      <div class="live-label"><i></i><span id="telemetry-title">V12 发动机</span><button data-action="tune" aria-label="运动参数" title="运动参数"></button></div>
+      <div class="readout"><b id="rpm">1,200</b><span>RPM</span></div>
+      <div id="rev"></div>
+      <div class="curve-caption"><span id="chart-name">1 缸压力</span><strong id="pressure"></strong></div>
+      <canvas id="curve" width="480" height="122"></canvas>
+      <div class="curve-axis"><span>0°</span><span>360°</span><span>720°</span></div>
+      <div id="drive-data"><div class="row"><span>内轮 / 外轮</span><strong id="ackermann"></strong></div><div class="row"><span>挡位 / 总速比</span><strong id="gear-ratio"></strong></div></div>
+    </section>
+    <div id="compass"><canvas id="axes" width="228" height="208" aria-label="切换正交方向"></canvas><button data-action="preset" id="preset"></button></div>
+    <div id="rail" class="tools"></div>
+    <svg id="leaders" width="100%" height="100%"></svg><div id="labels"></div>
+    <div id="selection"></div><div id="quad"></div>
+    <div id="controls"></div><div id="dock-tools"></div>
+    <div id="motion-panel" class="popover"></div><div id="view-menu" class="popover"></div>
+    <div id="mode-panel" class="popover"></div><div id="tray"></div>
+    <div id="toast" role="status"></div><div id="tour-cursor"></div>
+  </div>
+</main>
+<footer><div id="catalog-header"><b>子总成</b><span id="count"></span><div class="line"></div><button type="button" data-action="strip" id="strip"></button><button type="button" data-action="whole" id="whole"></button></div><div id="systems"></div></footer>
+<dialog id="help"><div class="row"><strong>操作指南</strong><button data-action="helpClose" title="关闭">×</button></div><div id="bindings"></div></dialog>
+<div id="loading"><div class="brand"><strong>APEX</strong><span>V12 GT</span></div><div class="load-line"></div><small>正在装配三维模型</small></div>
+<script>STUDIO_JS</script></body></html>

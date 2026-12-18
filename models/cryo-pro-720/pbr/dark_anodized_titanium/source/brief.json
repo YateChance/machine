@@ -1,0 +1,18 @@
+{
+  "input": "text",
+  "prompt": "dark_anodized_titanium",
+  "sizeM": [
+    0.08,
+    0.08
+  ],
+  "seed": 72020,
+  "params": {
+    "family": 3,
+    "rough": 0.308427787325345,
+    "grain": 0.14719002084165114,
+    "gain": 0.869574740959797,
+    "red": 0.095,
+    "green": 0.108,
+    "blue": 0.121
+  }
+}

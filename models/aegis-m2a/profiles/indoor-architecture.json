@@ -1,0 +1,63 @@
+{
+  "id": "indoor-architecture",
+  "version": "4.0",
+  "displayName": "室内空间与建筑工位",
+  "unit": "m",
+  "unitToMm": 1000,
+  "typicalScaleMm": [1000, 150000],
+  "partCountRange": {
+    "compact": [10, 80],
+    "standard": [80, 400],
+    "flagship": [400, 3000]
+  },
+  "stagedSculpting": {
+    "autoTwoStageAboveParts": 400,
+    "defaultStages": 1
+  },
+  "spatialAudit": {
+    "insetMm": 0.6,
+    "adaptiveInsetThicknessRatio": 0.25,
+    "minInsetMm": 0.02,
+    "contactToleranceMm": 2,
+    "terminalGapMm": 5,
+    "groundToleranceMm": 2,
+    "coaxialGapRangeMm": [0.05, 1],
+    "supportMode": "multi_root",
+    "rootAnchors": [
+      {
+        "type": "ground_y",
+        "y": 0,
+        "tolMm": 2
+      },
+      {
+        "type": "wall_tag",
+        "tag": "wall"
+      },
+      {
+        "type": "ceiling_tag",
+        "tag": "ceiling"
+      }
+    ],
+    "sweepStepsDev": 100,
+    "sweepStepsRL": 10,
+    "maxGapSearchMm": 60
+  },
+  "explodeMode": "architectural_cutaway",
+  "motionPrimitives": ["revolute_1dof", "prismatic", "four_bar", "piecewise_latch", "com_tipping", "beam_deflection", "rigid_body"],
+  "uvPolicy": {
+    "defaultMode": "principal_axis",
+    "directionalCategories": ["wood", "tile", "brushed"],
+    "defaultTileMm": 600
+  },
+  "visualPolicy": {
+    "defaultTheme": "light_study",
+    "foregroundMaskMode": "id_mask_or_none",
+    "requireClearcoat": false,
+    "clearcoatMin": 0,
+    "pbrFamiliesMin": 4,
+    "drawCallWarn": 2800
+  },
+  "defaultTraits": ["room-topology", "joinery-fastener", "electronics-harness"],
+  "requiredSubsystems": ["floor", "walls", "openings", "circulation", "service-zones", "anchors", "lighting"],
+  "requiredFaultInjections": ["floating-part", "fake-opening", "blocked-clearance", "plan-drift", "unanchored-load"]
+}

@@ -1,0 +1,18 @@
+{
+  "input": "text",
+  "prompt": "galvanized_chassis_steel",
+  "sizeM": [
+    0.08,
+    0.08
+  ],
+  "seed": 72021,
+  "params": {
+    "family": 4,
+    "rough": 0.38850129829113567,
+    "grain": 0.17659909436895008,
+    "gain": 1.0452249813247463,
+    "red": 0.52,
+    "green": 0.57,
+    "blue": 0.61
+  }
+}

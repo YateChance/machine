@@ -1,0 +1,26 @@
+{
+  "name": "apex-v12-supercar-cad",
+  "private": true,
+  "type": "module",
+  "version": "3.0.0",
+  "scripts": {
+    "pbr": "node scripts/materials.mjs",
+    "build": "node scripts/build.mjs",
+    "pretest": "npm run build",
+    "test": "node --max-old-space-size=16384 --test tests/*.test.mjs",
+    "audit:spatial": "node --max-old-space-size=16384 scripts/audit.mjs",
+    "audit:film": "node --max-old-space-size=16384 scripts/audit-film.mjs",
+    "preverify:gpu": "npm run build",
+    "verify:gpu": "node scripts/verify-gpu.mjs",
+    "preverify:phase1": "npm run build",
+    "verify:phase1": "node scripts/verify-phase1-gpu.mjs"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "playwright": "1.65.1",
+    "sharp": "0.35.6"
+  }
+}

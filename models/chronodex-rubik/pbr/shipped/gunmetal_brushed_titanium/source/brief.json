@@ -1,0 +1,22 @@
+{
+  "input": "text",
+  "prompt": "枪灰钛 PVD 纵向拉丝",
+  "sizeM": [
+    0.024,
+    0.024
+  ],
+  "seed": 474,
+  "params": {
+    "kind": 1,
+    "red": 109,
+    "green": 113,
+    "blue": 119,
+    "metal": 0.91,
+    "grain": 1.1,
+    "exposure": 1.06,
+    "gloss": 0.39599999999999996
+  },
+  "assumptions": [
+    "24 mm square swatch; roughness and metalness constrained by engineering specification"
+  ]
+}
