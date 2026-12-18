@@ -1,4 +1,4 @@
-# Precision Mechanical CAD, Skills & Harbor RL Environments (`mechine`)
+# Precision Mechanical CAD, Skills & Harbor RL Environments (`machine`)
 
 本仓库归档了围绕 **Three.js 精密机械与硬表面 CAD 装配** 的全套资产，包括：
 
@@ -11,7 +11,7 @@
 ## 目录结构
 
 ```text
-mechine/
+machine/
 ├── README.md                              # 本说明文档
 ├── .gitignore                             # 忽略 node_modules/.runtime/重复打包的 .tar.gz 等
 ├── skills/                                # 精密机械建模与 RL 环境构建 Skill 集合
