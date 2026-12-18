@@ -1,0 +1,8 @@
+{
+  "input": "text",
+  "prompt": "Safety orange baked enamel over a dark conversion primer on blasted aluminium, polished handling patches and chipped lips.",
+  "sizeM": [0.08, 0.08],
+  "seed": 12034,
+  "params": {"green": 0.11, "wear": 1.0729945243918337, "peelUm": 37, "gloss": 0.15111139392887707},
+  "assumptions": ["The outer land is centred on V=0.5 and ends 16 mm either side. Loss penetrates 49 um enamel and 18 um primer."]
+}

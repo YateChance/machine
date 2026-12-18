@@ -1,0 +1,8 @@
+[
+  {"id":"titanium","seed":1307,"color":"696968","rough":0.415,"metal":0.84,"reliefUm":4.4,"crop":[384,285,72,12]},
+  {"id":"anodized","seed":3127,"color":"393a3c","rough":0.435,"metal":0.73,"reliefUm":5.5,"crop":[390,192,28,25]},
+  {"id":"copper","seed":4591,"color":"b16b50","rough":0.31,"metal":0.94,"reliefUm":2.85,"crop":[759,354,15,5]},
+  {"id":"nylon","seed":2393,"color":"39393b","rough":0.595,"metal":0.055,"reliefUm":68,"crop":[368,466,26,31]},
+  {"id":"steel","seed":8911,"color":"515357","rough":0.34,"metal":0.89,"reliefUm":3.25,"crop":[1084,392,46,6]},
+  {"id":"ceramic","seed":7877,"color":"535351","rough":0.49,"metal":0.18,"reliefUm":4.8,"crop":[788,370,12,5]}
+]

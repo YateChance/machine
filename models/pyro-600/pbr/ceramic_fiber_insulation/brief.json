@@ -1,0 +1,22 @@
+{
+  "input": "text",
+  "prompt": "ceramic_fiber_insulation",
+  "seed": 6026,
+  "sizeM": [
+    0.096,
+    0.096
+  ],
+  "params": {
+    "family": 9,
+    "red": 0.84,
+    "green": 0.79,
+    "blue": 0.69,
+    "rough": 0.92,
+    "metal": 0,
+    "grain": 0.5076695287998766,
+    "gain": 0.9211842434294522
+  },
+  "assumptions": [
+    "Estimated metric tile; studio crop includes lighting."
+  ]
+}

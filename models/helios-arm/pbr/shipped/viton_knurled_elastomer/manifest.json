@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "buildId": "f72873c1a16ff57f",
+  "width": 512,
+  "height": 512,
+  "sizeM": [
+    0.018,
+    0.018
+  ],
+  "seed": 719,
+  "params": {
+    "kind": 5,
+    "red": 0.023,
+    "green": 0.025,
+    "blue": 0.029,
+    "finish": 0.754,
+    "metal": 0.01,
+    "relief": 58,
+    "value": 1
+  },
+  "debug": false,
+  "sourceHashes": {
+    "brief.json": "c785b8efc2e58854b1bf03d0bcd9961722fbd0e151b878968c84df31b56b5b1e",
+    "cells.ts": "934364752f00ed150eb6e79cc0845d308d2b1935c76b91259de6be3bff88ddae",
+    "channels.ts": "e18f229fdc4451ddacdb33f4bfc223f7dff035eba4ec474d39175126e95447b4",
+    "craft.ts": "840209742be47fcf8aa47f69d25d2e742eeb2071e54c79129b20b4bec2f8710b",
+    "exposure.ts": "0e05d713da64ac891f39364be777bc2d943e50fe7aa2b868d11631529ae4297e",
+    "fields.ts": "91f8d4df96ff12b4019d303b14cbd49a189b997cbdb0985b45ad2199d633e4b4",
+    "footprint.ts": "04de9a025ca8f468349cae594551d2bb7d7bb13bc57d6cd7891488a19708b982",
+    "generate.ts": "f02d203534d23cab028b5bee65945d7ecb2a3abea9db38df3820bcdd60c03e8c",
+    "impact.ts": "9f021a220abdd9f72c4ce2a392206018f401811060b4a70e57b002de651e1f5a",
+    "kit.ts": "73fe1db39b96f5fff67eac0cdb86f66639b2920949d1add59514af8d5769fdbd",
+    "paths.ts": "5eeccaa9a4f136101623dd0ef74ef65c3c0ee1c25bef3d1320968e85050b6178",
+    "patterns.ts": "437482720d87cc17473239a3c6447f7b3b8b522e98356af8a9ce770e2e9487b4",
+    "period.ts": "bc8edc89ea23bb60186124f1b2c23302ec741003a977eba0b27592fb4dc3aa45",
+    "scales.ts": "98148e1b6f22abd44dd5ed63970433baca232d70f3f585a0354fea78ed2f305e",
+    "signals.ts": "af635ba38a50347ffac1e43beeb24274d03c013046e7110ed7181c9570d603fa",
+    "surface.ts": "618678715bf4672a53ed151c8fdf51f767f28f5aa9d11f93e0c4f9c53ea8aa0b",
+    "bake.ts": "89b124d180ebe16c4a90d7b92f6ec3c65ae3c67de8e98483393f0fcb5b65deb4"
+  },
+  "files": {
+    "game/basecolor.png": "36d861d9c4f0695fbd46a6812fbf541c64920a301df2272dd9111f917816825f",
+    "master/basecolor.png": "36d861d9c4f0695fbd46a6812fbf541c64920a301df2272dd9111f917816825f",
+    "game/normal.png": "4f3a46bfbdada45d043f00c8da6db9648ea98e88a9a9fb1969e3e4efba9f214f",
+    "master/normal.png": "4f3a46bfbdada45d043f00c8da6db9648ea98e88a9a9fb1969e3e4efba9f214f",
+    "master/height.png": "27a3fe06387d348a1cfc5b6f7980e0e37c1c67eee786ddff81cec5ed4a5c6443",
+    "master/ao.png": "55f9e36447df2a7884f5e86dbac6b48354a0617376518331f9f9466849e005a9",
+    "master/roughness.png": "1fb88f858a4d16a4747c3e2d92b90cb25b011743dfbde50e198037649e91d53f",
+    "master/metallic.png": "f537125e336f9cae32e46c53344db37b6fda8881e813d0028ad0107c127dddf3",
+    "game/orm.png": "723d7cc54bae18b43452232fbd092436bbe24f3b6640c7ddd12a598024720dc9"
+  },
+  "heightEncoding": {
+    "offsetM": -0.000058625075325835496,
+    "spanM": 0.00006036461161329498,
+    "depth": 16
+  },
+  "normal": "height",
+  "ao": "horizon, 8 directions, 0.035 m",
+  "generatedSeconds": 0.059,
+  "node": "v24.24.0",
+  "input": "text",
+  "coordinates": "pixel centres; row 0 at top, v=1; tangent +Y; tile both axes",
+  "channels": {
+    "basecolor": "RGB8 sRGB",
+    "normal": "RGB8 data",
+    "height": "gray16 unsigned normalized",
+    "roughness": "gray8 perceptual",
+    "metallic": "gray8",
+    "ao": "gray8 1=open",
+    "orm": "RGB8 AO / roughness / metallic"
+  }
+}

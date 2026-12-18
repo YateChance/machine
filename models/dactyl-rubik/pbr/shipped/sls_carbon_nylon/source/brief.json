@@ -1,0 +1,8 @@
+{
+  "input": "text",
+  "prompt": "Charcoal SLS nylon with sintered powder, pressure burnishing, fine workshop dust and oily handling traces.",
+  "sizeM": [0.06, 0.06],
+  "seed": 49013,
+  "params": {"carbon": 0.016, "grainUm": 48, "roughness": 0.5986554888117825, "burnish": 0.22},
+  "assumptions": ["The resolved granules are powder agglomerates. Unresolved grains contribute to diffuse roughness."]
+}

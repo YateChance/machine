@@ -1,0 +1,9 @@
+{
+  "profile": "mech-weapon-gear",
+  "version": "4.5",
+  "unitToMm": 1,
+  "traits": ["manifold-boolean", "picatinny-optics", "hero-prop-showcase", "joinery-fastener"],
+  "scope": "Inert visual prop. Rail only for picatinny-optics; no optical assembly until Phase 2. No hydraulic cylinders or conduits.",
+  "excludedFaults": {"floating-optic":"no optic fitted; test a detached accessory rail instead", "bend-collapse":"no fluid circuit"},
+  "spatialAuditOverrides": {}
+}

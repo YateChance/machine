@@ -1,0 +1,19 @@
+{
+  "input": "text",
+  "prompt": "lapped_cast_iron_plate",
+  "seed": 719,
+  "sizeM": [
+    0.114,
+    0.114
+  ],
+  "params": {
+    "kind": 4,
+    "red": 0.2,
+    "green": 0.194,
+    "blue": 0.181,
+    "finish": 0.4978589115482204,
+    "metal": 0.69,
+    "relief": 20.77441675642078,
+    "value": 1.1017515057637595
+  }
+}

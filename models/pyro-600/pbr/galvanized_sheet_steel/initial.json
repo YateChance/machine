@@ -1,0 +1,22 @@
+{
+  "input": "text",
+  "prompt": "galvanized_sheet_steel",
+  "seed": 6020,
+  "sizeM": [
+    0.112,
+    0.112
+  ],
+  "params": {
+    "family": 3,
+    "red": 0.446,
+    "green": 0.476,
+    "blue": 0.506,
+    "rough": 0.42,
+    "metal": 0.78,
+    "grain": 0.36,
+    "gain": 1
+  },
+  "assumptions": [
+    "Estimated metric tile; studio crop includes lighting."
+  ]
+}

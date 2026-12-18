@@ -1,0 +1,19 @@
+{
+  "input": "text",
+  "prompt": "twill_carbon_fiber",
+  "seed": 719,
+  "sizeM": [
+    0.042,
+    0.042
+  ],
+  "params": {
+    "kind": 2,
+    "red": 0.033,
+    "green": 0.036,
+    "blue": 0.042,
+    "finish": 0.3635804770107753,
+    "metal": 0.28,
+    "relief": 80.5,
+    "value": 1.0907175454383922
+  }
+}

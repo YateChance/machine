@@ -1,0 +1,8 @@
+{
+  "input": "text",
+  "prompt": "Warm ivory thermoset powder coat on the cast lab mount. Fused orange peel, dust in recesses and wiping streaks.",
+  "sizeM": [0.16, 0.16],
+  "seed": 100154,
+  "params": {"peelUm": 74, "dust": 0.15, "roughness": 0.516},
+  "assumptions": ["The mount crop is partly clipped. Use its warm hue, not its luminance, to infer pigment."]
+}

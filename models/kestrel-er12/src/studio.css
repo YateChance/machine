@@ -1,0 +1,18 @@
+*{box-sizing:border-box}
+body{margin:0;overflow:hidden;background:#232326;color:#e7e9eb;font:13px/1.4 Studio,system-ui,sans-serif;-webkit-user-select:none;user-select:none;--surface:rgba(25,26,29,.84);--edge:#ffffff1f;--accent:#9edbe7;--hover:#ffffff10;--selected:#87dbea21;--muted:#b2b5b9}
+body.light{--surface:#f6f7f9e8;--edge:#303a4222;--accent:#146883;--hover:#1315190c;--selected:#54adcb22;--muted:#465259;color:#24282e}
+canvas{display:block;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+nav,aside{position:fixed;left:50%;transform:translateX(-50%);border:1px solid var(--edge);border-radius:17px;background:var(--surface);backdrop-filter:blur(18px);box-shadow:0 5px 20px #0002,0 1px 4px #0001}
+nav{display:flex;align-items:center;gap:3px;padding:6px;bottom:max(22px,env(safe-area-inset-bottom));opacity:0;transition:opacity .25s}
+body.ready nav{opacity:1}nav i{width:1px;height:16px;background:var(--edge);margin:0 5px}
+button{font:inherit;display:grid;place-items:center;background:none;border:none;color:inherit;cursor:pointer;transition:background .15s;border-radius:10px;height:36px;min-width:38px;padding:0}
+button:hover{background:var(--hover)}button:active{transform:scale(.95)}button.chosen{background:var(--selected);color:var(--accent)}
+button:focus-visible{outline:1px solid var(--accent)}svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+aside{bottom:82px;width:min(310px,94vw);max-height:calc(100dvh - 95px);overflow:auto;padding:11px 15px 15px}
+header{display:flex;align-items:center;padding:0 0 10px 3px;font-weight:500;letter-spacing:.05em}header span{flex:1}header button{min-width:29px;height:29px}header svg{width:16px;height:16px}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:5px}.choices button{font-size:12px;background:var(--hover);border:1px solid transparent}.choices button:hover{border-color:var(--edge)}
+label{display:block;font-size:12px;padding:5px 4px;color:var(--muted)}output{float:right;font-variant-numeric:tabular-nums;color:var(--accent)}
+input{display:block;appearance:none;width:100%;margin:11px 0 7px;height:4px;border-radius:9px;cursor:pointer;background:linear-gradient(90deg,var(--accent) var(--value),var(--edge) var(--value))}
+input::-webkit-slider-thumb{appearance:none;width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 1px 5px #0003}
+.clean nav,.clean aside{display:none}
+@media(max-width:430px){nav{gap:1px;padding:5px}nav button{min-width:9.3vw;height:34px}nav i{margin:0 2px}nav svg{width:17px;height:17px}}

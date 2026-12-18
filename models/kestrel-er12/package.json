@@ -1,0 +1,20 @@
+{
+  "name": "kestrel-er12-exhibit",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test templates/verify-mechanics.test.mjs && node scripts/trace.mjs && node scripts/audit.mjs",
+    "pbr": "bash scripts/gpu.sh pbr --rebuild-check",
+    "verify:gpu": "bash scripts/gpu.sh"
+  },
+  "dependencies": {
+    "three": "0.187.0",
+    "three-mesh-bvh": "0.9.18",
+    "manifold-3d": "3.5.5",
+    "esbuild": "0.25.12",
+    "sharp": "0.35.6",
+    "playwright": "1.65.1",
+    "fflate": "0.8.4"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "input": "text",
+  "prompt": "turned_champagne_brass",
+  "seed": 719,
+  "sizeM": [
+    0.028,
+    0.028
+  ],
+  "params": {
+    "kind": 3,
+    "red": 0.72,
+    "green": 0.435,
+    "blue": 0.184,
+    "finish": 0.270683385127414,
+    "metal": 0.96,
+    "relief": 4.6,
+    "value": 1.0573752992994803
+  }
+}

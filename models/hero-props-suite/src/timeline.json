@@ -1,0 +1,11 @@
+{
+  "fps": 20,
+  "frames": 120,
+  "beats": [
+    { "start": 0, "id": "lineup" },
+    { "start": 1.15, "id": "pipe_manifold" },
+    { "start": 2.45, "id": "treasure_chest" },
+    { "start": 4.35, "id": "vending_machine" },
+    { "start": 5.15, "id": "lineup" }
+  ]
+}

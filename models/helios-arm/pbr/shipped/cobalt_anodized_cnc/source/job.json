@@ -1,0 +1,40 @@
+{
+  "buildId": "37544375224eeb08",
+  "width": 512,
+  "height": 512,
+  "sizeM": [
+    0.026,
+    0.026
+  ],
+  "seed": 719,
+  "params": {
+    "kind": 1,
+    "red": 0.021,
+    "green": 0.161,
+    "blue": 0.436,
+    "finish": 0.31604950841283425,
+    "metal": 0.82,
+    "relief": 4.57156129265204,
+    "value": 1.074892881709384
+  },
+  "debug": false,
+  "sourceHashes": {
+    "brief.json": "1f2d5daf772ede00df07ca7eb3b81840b4c51c57856487c16c060567ead80900",
+    "cells.ts": "934364752f00ed150eb6e79cc0845d308d2b1935c76b91259de6be3bff88ddae",
+    "channels.ts": "e18f229fdc4451ddacdb33f4bfc223f7dff035eba4ec474d39175126e95447b4",
+    "craft.ts": "840209742be47fcf8aa47f69d25d2e742eeb2071e54c79129b20b4bec2f8710b",
+    "exposure.ts": "0e05d713da64ac891f39364be777bc2d943e50fe7aa2b868d11631529ae4297e",
+    "fields.ts": "91f8d4df96ff12b4019d303b14cbd49a189b997cbdb0985b45ad2199d633e4b4",
+    "footprint.ts": "04de9a025ca8f468349cae594551d2bb7d7bb13bc57d6cd7891488a19708b982",
+    "generate.ts": "f02d203534d23cab028b5bee65945d7ecb2a3abea9db38df3820bcdd60c03e8c",
+    "impact.ts": "9f021a220abdd9f72c4ce2a392206018f401811060b4a70e57b002de651e1f5a",
+    "kit.ts": "73fe1db39b96f5fff67eac0cdb86f66639b2920949d1add59514af8d5769fdbd",
+    "paths.ts": "5eeccaa9a4f136101623dd0ef74ef65c3c0ee1c25bef3d1320968e85050b6178",
+    "patterns.ts": "437482720d87cc17473239a3c6447f7b3b8b522e98356af8a9ce770e2e9487b4",
+    "period.ts": "bc8edc89ea23bb60186124f1b2c23302ec741003a977eba0b27592fb4dc3aa45",
+    "scales.ts": "98148e1b6f22abd44dd5ed63970433baca232d70f3f585a0354fea78ed2f305e",
+    "signals.ts": "af635ba38a50347ffac1e43beeb24274d03c013046e7110ed7181c9570d603fa",
+    "surface.ts": "618678715bf4672a53ed151c8fdf51f767f28f5aa9d11f93e0c4f9c53ea8aa0b",
+    "bake.ts": "89b124d180ebe16c4a90d7b92f6ec3c65ae3c67de8e98483393f0fcb5b65deb4"
+  }
+}

@@ -1,0 +1,278 @@
+[
+  {
+    "id": "brushed_stainless_fascia",
+    "channels": [
+      "basecolor",
+      "normal",
+      "roughness",
+      "metallic",
+      "height",
+      "ao"
+    ],
+    "version": "2.1.0",
+    "hash": {
+      "basecolor": "29e852dca339fc95cebb49e64c989978624e477c123cadf0809dbb6e1e14b6ac",
+      "normal": "9da9c9d433990b64b807ed1bff273fb645113b91a165a6df9494e000b00be585",
+      "roughness": "574cac58c3e3cdf4cf682d06ccee73bcc5522cfafa9e3352da610e4b7974caa1",
+      "metallic": "aee764697ca89b18a4ea5d043f3821b3b18bce7964fa544af9edb4e18e39e560",
+      "height": "89b8186409da771d602796025e7869292360980efc28432f83efcfe2b63948a7",
+      "ao": "a7adffa4060084bab76d6d8a073ded568175a87ae7bcb4c923210413e1cda51f"
+    },
+    "ctx": {
+      "width": 192,
+      "height": 192,
+      "sizeM": [
+        0.096,
+        0.096
+      ],
+      "seed": 6019,
+      "params": {
+        "family": 2,
+        "red": 0.69,
+        "green": 0.695,
+        "blue": 0.71,
+        "rough": 0.29,
+        "metal": 0.92,
+        "grain": 0.26740134750260036,
+        "gain": 1.093128745186453
+      }
+    },
+    "crop": [
+      413,
+      132,
+      65,
+      61
+    ],
+    "ref": "hero"
+  },
+  {
+    "id": "cobalt_speckled_enamel",
+    "channels": [
+      "basecolor",
+      "normal",
+      "roughness",
+      "metallic",
+      "height",
+      "ao"
+    ],
+    "version": "2.1.0",
+    "hash": {
+      "basecolor": "12fe57212c4581f6457e3cb67f7ef08702477f19b8e7e025f63b964f0cf79d21",
+      "normal": "ca6a12972a3e94b002fa50e2e6cd65f1f4b96fde2671eb3a621ad8d75712baac",
+      "roughness": "5446d8b42bab9a9edc25d53aa6f2d84068556d8166ba14eda5a864add5111514",
+      "metallic": "657d5a6067495db847ce060fd89278c7cb27f94154ead29bb0499b9c98ffdf6f",
+      "height": "e0326a9445c7d61792dd55d22368ea986df4a9cdd38bee8885971b194de20a06",
+      "ao": "511c4825f3722f68975be9a2d63156ffd815ba347e2272f87cfa4a95c1c0147c"
+    },
+    "ctx": {
+      "width": 192,
+      "height": 192,
+      "sizeM": [
+        0.08,
+        0.08
+      ],
+      "seed": 6025,
+      "params": {
+        "family": 8,
+        "red": 0.017,
+        "green": 0.029,
+        "blue": 0.058,
+        "rough": 0.26,
+        "metal": 0.24,
+        "grain": 0.629068763947673,
+        "gain": 0.9211842434294522
+      }
+    },
+    "crop": [
+      18,
+      168,
+      137,
+      142
+    ],
+    "ref": "macro"
+  },
+  {
+    "id": "ceramic_fiber_insulation",
+    "channels": [
+      "basecolor",
+      "normal",
+      "roughness",
+      "metallic",
+      "height",
+      "ao"
+    ],
+    "version": "2.1.0",
+    "hash": {
+      "basecolor": "ad2f05daf83e05a6455529044987f238cca292e7226010c144189238d251d5c9",
+      "normal": "51a286e5f9fd9f2aade8d85ca45b68ef2c0b84c3a805a7ed65a09328ed6cb51b",
+      "roughness": "453c0b3a760a24ade10e1fb43f7fc2874bec808641295f5c5c55ebae3eae2990",
+      "metallic": "5e9c182892dccd64b653cb0604a3a55f8ff2ae80fafab430484d04c832ed7c55",
+      "height": "5ce6d0b17b1b7f0c8e9ced4f19d8466974844cd33b7363a9f2daab86324dc550",
+      "ao": "866bd92ce9c7caed6c24dc2faa07fac51055140d9dd5fa0b8c1f906c6a456062"
+    },
+    "ctx": {
+      "width": 192,
+      "height": 192,
+      "sizeM": [
+        0.096,
+        0.096
+      ],
+      "seed": 6026,
+      "params": {
+        "family": 9,
+        "red": 0.84,
+        "green": 0.79,
+        "blue": 0.69,
+        "rough": 0.92,
+        "metal": 0,
+        "grain": 0.5076695287998766,
+        "gain": 0.9211842434294522
+      }
+    },
+    "crop": [
+      913,
+      329,
+      41,
+      46
+    ],
+    "ref": "hero"
+  },
+  {
+    "id": "galvanized_sheet_steel",
+    "channels": [
+      "basecolor",
+      "normal",
+      "roughness",
+      "metallic",
+      "height",
+      "ao"
+    ],
+    "version": "2.1.0",
+    "hash": {
+      "basecolor": "571cc14309072cd549bf43ca8f28591ee324eea9bffa1a5285df65b023621518",
+      "normal": "65489906db23c27349cbaba8d597cbb12e0a19ce7ecbdeef4d1e06bdae659066",
+      "roughness": "dde4507386a22fda8dd6b0e8fb051bdb06cae1970e844247eb6c37f80ba9a319",
+      "metallic": "97501f829a082e850f4daa39118030e6d46f714005fdd901075db349b2a723f8",
+      "height": "0e043853b1d6b9f026c7e45b3a77169aa8eb3db46ca323e9c01fc682af0da824",
+      "ao": "d1ed82066af522786ad9b78577f45d933401e93ac3bd51e1d662e306ea7e861a"
+    },
+    "ctx": {
+      "width": 192,
+      "height": 192,
+      "sizeM": [
+        0.112,
+        0.112
+      ],
+      "seed": 6020,
+      "params": {
+        "family": 3,
+        "red": 0.446,
+        "green": 0.476,
+        "blue": 0.506,
+        "rough": 0.42,
+        "metal": 0.78,
+        "grain": 0.39730658775642513,
+        "gain": 0.9211842434294522
+      }
+    },
+    "crop": [
+      958,
+      458,
+      49,
+      45
+    ],
+    "ref": "hero"
+  },
+  {
+    "id": "heat_tinted_inconel",
+    "channels": [
+      "basecolor",
+      "normal",
+      "roughness",
+      "metallic",
+      "height",
+      "ao"
+    ],
+    "version": "2.1.0",
+    "hash": {
+      "basecolor": "ed675c28210b715433ae3b60febc568fd6a77f689d314dad4f42d89ab63a509b",
+      "normal": "0a1f22b3be412a153ec8b42727c186afbb23180f391f1829447f427f273478fd",
+      "roughness": "6998e51b4fb6a6f4b3c452eb4a139285bd1a7d73ae97efe007b3d2d716fc90aa",
+      "metallic": "41ced92ebc151b46fa6411cd679e94d07cd7cf1280b3886afdbfc1c5445a4abd",
+      "height": "61b39eb6bc538bd01b6e4a1d9f89299a65446bfa030c4bacfccacd9ed27995e1",
+      "ao": "e290c5924e841d12f73afb5e3fe20ff64617992f534bc4b93fc08e73552426e3"
+    },
+    "ctx": {
+      "width": 192,
+      "height": 192,
+      "sizeM": [
+        0.08,
+        0.08
+      ],
+      "seed": 6021,
+      "params": {
+        "family": 4,
+        "red": 0.51,
+        "green": 0.393,
+        "blue": 0.304,
+        "rough": 0.34,
+        "metal": 0.83,
+        "grain": 0.5,
+        "gain": 1
+      }
+    },
+    "crop": [
+      638,
+      239,
+      18,
+      78
+    ],
+    "ref": "macro"
+  },
+  {
+    "id": "obsidian_ceramic_brass",
+    "channels": [
+      "basecolor",
+      "normal",
+      "roughness",
+      "metallic",
+      "height",
+      "ao"
+    ],
+    "version": "2.1.0",
+    "hash": {
+      "basecolor": "284d7fe1fd29509290a788f0626ce8d2f88609f9b6c3d35031ed704c132ed506",
+      "normal": "077b0c2f89a9d70f409cf63724502d2273cf3d6f0d9fa3b5f6c387e5f40f8ed8",
+      "roughness": "32dc7e4900f7cc52654e4ba272463e211dced2eaca105ea2f50c2a9340fa751b",
+      "metallic": "a9bdcccfb0640f5de8c414da33f59a08f00da07cafa3c188cd07721e2c0657b9",
+      "height": "e1809b4abcd6b41722a2ec7507cb6e57000773056eef9bb7b922f0550d407337",
+      "ao": "511c4825f3722f68975be9a2d63156ffd815ba347e2272f87cfa4a95c1c0147c"
+    },
+    "ctx": {
+      "width": 192,
+      "height": 192,
+      "sizeM": [
+        0.064,
+        0.064
+      ],
+      "seed": 6017,
+      "params": {
+        "family": 0,
+        "red": 0.012,
+        "green": 0.014,
+        "blue": 0.019,
+        "rough": 0.18,
+        "metal": 0.31,
+        "grain": 0.06685033687565009,
+        "gain": 1.093128745186453
+      }
+    },
+    "crop": [
+      622,
+      162,
+      24,
+      37
+    ],
+    "ref": "hero"
+  }
+]

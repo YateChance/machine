@@ -1,0 +1,62 @@
+{
+  "id": "generic-fallback",
+  "version": "4.0",
+  "displayName": "未分类装配",
+  "unit": "mm",
+  "unitToMm": 1,
+  "typicalScaleMm": [1, 50000],
+  "partCountRange": {
+    "compact": [1, 40],
+    "standard": [40, 200],
+    "flagship": [200, 2000]
+  },
+  "stagedSculpting": {
+    "autoTwoStageAboveParts": 250,
+    "defaultStages": 1
+  },
+  "spatialAudit": {
+    "insetMm": 0.35,
+    "adaptiveInsetThicknessRatio": 0.25,
+    "minInsetMm": 0.01,
+    "contactToleranceMm": 1,
+    "terminalGapMm": 2,
+    "groundToleranceMm": 1,
+    "coaxialGapRangeMm": [0.02, 0.6],
+    "supportMode": "single_component",
+    "rootAnchors": [
+      {
+        "type": "part_ids",
+        "ids": ["base", "fixture"]
+      },
+      {
+        "type": "ground_y",
+        "y": 0,
+        "tolMm": 1
+      }
+    ],
+    "sweepStepsDev": 100,
+    "sweepStepsRL": 15,
+    "maxGapSearchMm": 20
+  },
+  "explodeMode": "axial_5stage",
+  "motionPrimitives": ["revolute_1dof", "prismatic", "screw", "spherical"],
+  "uvPolicy": {
+    "defaultMode": "triplanar",
+    "directionalCategories": ["brushed", "woven"],
+    "defaultTileMm": 100
+  },
+  "visualPolicy": {
+    "requireClayDualState": false,
+    "closeupDistanceMm": [100, 300],
+    "flatPanelDistortionMaxDeg": 2,
+    "defaultTheme": "light_study",
+    "foregroundMaskMode": "border_median",
+    "requireClearcoat": false,
+    "clearcoatMin": 0,
+    "pbrFamiliesMin": 3,
+    "drawCallWarn": 800
+  },
+  "defaultTraits": ["joinery-fastener"],
+  "requiredSubsystems": ["datum", "load-path", "interfaces", "retention"],
+  "requiredFaultInjections": ["floating-part", "penetration", "reverse-withdrawal", "broken-link"]
+}

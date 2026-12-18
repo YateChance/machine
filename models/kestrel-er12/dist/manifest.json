@@ -1,0 +1,21 @@
+{
+  "offlineBytes": 7739391,
+  "sha256": "47689e6abd5d753a5dbdff04827248bd4d532def62d8fd2cee6f826a9fdc1922",
+  "sourceHash": "2993855b983f2a1e7eebdb6fa22b3cddb567d11f7af56e8a409d2f7e7e2fc01f",
+  "partCount": 384,
+  "triangles": 435832,
+  "coverage": {
+    "ok": true,
+    "requiredCount": 112,
+    "missingCodePoints": [],
+    "missingChars": []
+  },
+  "bytes": {
+    "geometryBase64": 6272192,
+    "fontCss": 51652,
+    "textures": 558540,
+    "script": 584954,
+    "records": 267859
+  },
+  "pbrHash": "a35c1c0dbb6fcd42e7babb6c6bdd224ddd915957877e15d8450f754552177459"
+}

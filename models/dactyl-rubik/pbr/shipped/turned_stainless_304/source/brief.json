@@ -1,0 +1,8 @@
+{
+  "input": "text",
+  "prompt": "Bright 304 stainless, fine directional finish turning, scattered crossing assembly hairlines and faint buffing variation.",
+  "sizeM": [0.04, 0.04],
+  "seed": 30452,
+  "params": {"toolUm": 8.8, "roughness": 0.187, "hairlines": 42000},
+  "assumptions": ["The long axis of the cut follows U, wrapped around races. The directional finish is linear on planar yokes."]
+}

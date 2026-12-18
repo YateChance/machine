@@ -1,0 +1,328 @@
+{
+  "version": "2.1.0",
+  "records": {
+    "enamel": {
+      "context": {
+        "width": 512,
+        "height": 512,
+        "sizeM": [
+          0.15,
+          0.15
+        ],
+        "seed": 4161,
+        "params": {
+          "family": 8,
+          "red": 0.48,
+          "green": 0.48,
+          "blue": 0.48,
+          "grain": 0.89,
+          "rough": 0.48,
+          "metal": 0.48
+        }
+      },
+      "reference": "refs/hero_props_industrial_ref.jpg",
+      "crop": [
+        862,
+        549,
+        80,
+        47
+      ],
+      "contrast": 0.2718633985011781,
+      "files": {
+        "game/basecolor.png": "4abed43f8ac882cce1ab200ed72fa2905bdb54233d035c59c8618944bb82aa1e",
+        "master/basecolor.png": "4abed43f8ac882cce1ab200ed72fa2905bdb54233d035c59c8618944bb82aa1e",
+        "game/normal.png": "df68ea1d9d5084d3ca14d71dd5be5c2d3cfaaa530d65eade998694679f02dbc1",
+        "master/normal.png": "df68ea1d9d5084d3ca14d71dd5be5c2d3cfaaa530d65eade998694679f02dbc1",
+        "master/height.png": "d351a9fa6fd998a3f8f0d8c21a4da3befbe8d45a0e7c4973b5d947e28379d663",
+        "master/ao.png": "ede809e65ca829dd11a19b6b5690b8152671531528047d1ed28371186a6cbe8d",
+        "master/roughness.png": "d2e1f936af539b9716b783068f2ceb79fce899ac203c81881c8c3abce91f1161",
+        "master/metallic.png": "f786532d0cb6235a9ef28ee0a4686890d2b7fae1ef12ab0a04bb4587a75ff293",
+        "game/orm.png": "c78da86202b55306fee910fd83f847adc37b880d34110eea664f838485e8573f"
+      },
+      "heightEncoding": {
+        "offsetM": -0.000001771810957507114,
+        "spanM": 0.0000035461090419630636,
+        "depth": 16
+      },
+      "normal": "height",
+      "ao": "horizon, 8 directions, 0.035 m"
+    },
+    "steel": {
+      "context": {
+        "width": 512,
+        "height": 512,
+        "sizeM": [
+          0.15,
+          0.15
+        ],
+        "seed": 4155,
+        "params": {
+          "family": 2,
+          "red": 0.48,
+          "green": 0.48,
+          "blue": 0.48,
+          "grain": 0.26539139037872894,
+          "rough": 0.38,
+          "metal": 0.82
+        }
+      },
+      "reference": "refs/hero_props_industrial_ref.jpg",
+      "crop": [
+        1004,
+        386,
+        31,
+        42
+      ],
+      "contrast": 0.06983983957334973,
+      "files": {
+        "game/basecolor.png": "b1f0c419aa7cfc5d7d6c8722ec04d85efd13dc11499e01c88782c5ae3d98a0a0",
+        "master/basecolor.png": "b1f0c419aa7cfc5d7d6c8722ec04d85efd13dc11499e01c88782c5ae3d98a0a0",
+        "game/normal.png": "416d989b7df4ae13afbfaadd392b2837c5db0ff28bd9ac0f3b0025d58f3875b6",
+        "master/normal.png": "416d989b7df4ae13afbfaadd392b2837c5db0ff28bd9ac0f3b0025d58f3875b6",
+        "master/height.png": "af64bb573d2c10abb93567c6ed770a4c190e7fa3ece1ceaf1a3565acceb873ab",
+        "master/ao.png": "89ffb1dc3943d9d6d4e6361b6f322082f2b18345ab9ba00c13be7deabfcf8dc2",
+        "master/roughness.png": "cff5f7c596adcc3e678d5249dc4626ff3f9c8e8ea6b29dc4367f10c5a050288c",
+        "master/metallic.png": "470de33e7d4e17970a172ab2cc805fe855b12909be9bd07f9a997183cb4e4796",
+        "game/orm.png": "1f94354b79bb230deb294e348523b585ab5a179c2827e640f51694eb4558ad18"
+      },
+      "heightEncoding": {
+        "offsetM": -0.000005515207703865599,
+        "spanM": 0.000011131487553939223,
+        "depth": 16
+      },
+      "normal": "height",
+      "ao": "horizon, 8 directions, 0.035 m"
+    },
+    "cast": {
+      "context": {
+        "width": 512,
+        "height": 512,
+        "sizeM": [
+          0.08,
+          0.08
+        ],
+        "seed": 4157,
+        "params": {
+          "family": 4,
+          "red": 0.48,
+          "green": 0.48,
+          "blue": 0.48,
+          "grain": 0.6399579601714238,
+          "rough": 0.53,
+          "metal": 0.7
+        }
+      },
+      "reference": "refs/hero_props_industrial_ref.jpg",
+      "crop": [
+        113,
+        312,
+        14,
+        106
+      ],
+      "contrast": 0.16840998951879574,
+      "files": {
+        "game/basecolor.png": "c362d25513cf282487041cbf415febc856de9f775808f738d1281e0dd340862b",
+        "master/basecolor.png": "c362d25513cf282487041cbf415febc856de9f775808f738d1281e0dd340862b",
+        "game/normal.png": "a75b8a86a8c76fcf328abd3f699b54e651c96020fc8fea1c97097f22323cd684",
+        "master/normal.png": "a75b8a86a8c76fcf328abd3f699b54e651c96020fc8fea1c97097f22323cd684",
+        "master/height.png": "3c5587b1770d14dd5dd258266af76839ed3a513c68446c4a0a9f62eaaca9341e",
+        "master/ao.png": "7b71b751366cefa1e66bfd5cc957ece3a9d9b78301d3c26ebdf23e51e06b36e4",
+        "master/roughness.png": "2a1f0093bb275eb5f753d64a31fe7c4426287593a97a0112086e7ded4b2f3bd0",
+        "master/metallic.png": "9d61408c2431280b5791c580989a4453025c2965e46b2e5d97f6d3960ca25399",
+        "game/orm.png": "ffd68dec1e60450385ecdde0c9df7a111338832eda9f65c96a5888fec02ad132"
+      },
+      "heightEncoding": {
+        "offsetM": -0.000016097787010949105,
+        "spanM": 0.000032258305509458296,
+        "depth": 16
+      },
+      "normal": "height",
+      "ao": "horizon, 8 directions, 0.035 m"
+    },
+    "braid": {
+      "context": {
+        "width": 512,
+        "height": 512,
+        "sizeM": [
+          0.035,
+          0.035
+        ],
+        "seed": 4154,
+        "params": {
+          "family": 1,
+          "red": 0.48,
+          "green": 0.48,
+          "blue": 0.48,
+          "grain": 0.89,
+          "rough": 0.56,
+          "metal": 0.68
+        }
+      },
+      "reference": "refs/hero_props_industrial_ref.jpg",
+      "crop": [
+        82,
+        502,
+        12,
+        54
+      ],
+      "contrast": 0.5786595958616824,
+      "files": {
+        "game/basecolor.png": "a72b5a911cf2e1e671b3cac55d9b57ec74680ee8cbadd501fb8200cf9d5e9853",
+        "master/basecolor.png": "a72b5a911cf2e1e671b3cac55d9b57ec74680ee8cbadd501fb8200cf9d5e9853",
+        "game/normal.png": "f7a2c93156cd2ad4def24193ba2b509767010696bec98a9801aa8423185fd554",
+        "master/normal.png": "f7a2c93156cd2ad4def24193ba2b509767010696bec98a9801aa8423185fd554",
+        "master/height.png": "0b403cd461cb1d759f32b4a067a4a873a190ce8cc67127f11f31d580c50dc67f",
+        "master/ao.png": "99cbba0cd27fc9b45eb27d0e212fe32658835283e2b166b3b5e7d7e9e7f4aa72",
+        "master/roughness.png": "9f912bc49579bfd08556279add4d8dbcfffbfa700e0469df1a621cf9e0dc1e46",
+        "master/metallic.png": "c58af1f3229aea7aff9e6788220ff00d4b99d765c6f678522d51574559eb3f9a",
+        "game/orm.png": "128879da8f088345ad81e5a9bdc93dff273877c2f4b388a6f2f8f05a16002ada"
+      },
+      "heightEncoding": {
+        "offsetM": -0.0000019778876776399557,
+        "spanM": 0.000059096399581903825,
+        "depth": 16
+      },
+      "normal": "height",
+      "ao": "horizon, 8 directions, 0.035 m"
+    },
+    "oak": {
+      "context": {
+        "width": 1024,
+        "height": 1024,
+        "sizeM": [
+          0.52,
+          0.52
+        ],
+        "seed": 4163,
+        "params": {
+          "family": 10,
+          "red": 0.48,
+          "green": 0.48,
+          "blue": 0.48,
+          "grain": 0.96,
+          "rough": 0.59,
+          "metal": 0
+        }
+      },
+      "reference": "refs/hero_props_fantasy_ref.jpg",
+      "crop": [
+        483,
+        356,
+        47,
+        23
+      ],
+      "contrast": 0.12756886960865513,
+      "files": {
+        "game/basecolor.png": "4010cbba6fe24288181d9ce07f54d2e0c116d6a93a7db7624fe8cc09564c7e8f",
+        "master/basecolor.png": "4010cbba6fe24288181d9ce07f54d2e0c116d6a93a7db7624fe8cc09564c7e8f",
+        "game/normal.png": "443dd23c72701694ebb283e2fe33541123c72dc0377fe61cb6ebefbe7aa92ee3",
+        "master/normal.png": "443dd23c72701694ebb283e2fe33541123c72dc0377fe61cb6ebefbe7aa92ee3",
+        "master/height.png": "f5991a31df113950817ab8ee687902121cf9c5cfe64086bd18b990ba2a87951b",
+        "master/ao.png": "d5ea369017ac29485363c453e52e6a03344ddf0469a4288340c53bc2ee28bbd6",
+        "master/roughness.png": "76d9d33823833708a53c584a12888f3c2503b1c3fe66df273dcecd7bfc76fb70",
+        "master/metallic.png": "114608b54fc82bedfa02f03d8b7ee9938233a50098370e1b51f8c860f9f9a2c9",
+        "game/orm.png": "6f44c98db3da84e6d75cace2f6d68f90d02d7617bad21ebf106bf29a9c923ee4"
+      },
+      "heightEncoding": {
+        "offsetM": -0.0002106276951963082,
+        "spanM": 0.00036058961995877326,
+        "depth": 16
+      },
+      "normal": "height",
+      "ao": "horizon, 8 directions, 0.035 m"
+    },
+    "brass": {
+      "context": {
+        "width": 512,
+        "height": 512,
+        "sizeM": [
+          0.15,
+          0.15
+        ],
+        "seed": 4160,
+        "params": {
+          "family": 7,
+          "red": 0.48,
+          "green": 0.48,
+          "blue": 0.48,
+          "grain": 0.89,
+          "rough": 0.4,
+          "metal": 0.81
+        }
+      },
+      "reference": "refs/hero_props_fantasy_ref.jpg",
+      "crop": [
+        514,
+        476,
+        23,
+        27
+      ],
+      "contrast": 0.449498473656049,
+      "files": {
+        "game/basecolor.png": "7bffad48a58ec30fc9104dd67ae659f099c17f5610c79aac4f86583c33b68f9a",
+        "master/basecolor.png": "7bffad48a58ec30fc9104dd67ae659f099c17f5610c79aac4f86583c33b68f9a",
+        "game/normal.png": "ac1d74b66a585dc8280ccf09ef8c5cd3bf027e2c4daf7c930252614755a6ee23",
+        "master/normal.png": "ac1d74b66a585dc8280ccf09ef8c5cd3bf027e2c4daf7c930252614755a6ee23",
+        "master/height.png": "13c5b21de10ef64e3144ffc26ce367f4ec6057b88acec9d0341446b144a464f6",
+        "master/ao.png": "a1a0bffb2216204ab939e8a9f5a8754561ce9f05d084a5487cd9f85d01f7ab11",
+        "master/roughness.png": "1d3cf16252376978fdb091249dbe0adb1d0da6a374ab3fcd71c096ce8afaa2d9",
+        "master/metallic.png": "e2a9070835046c3ae0bb9b42784371c157b852b516e5e6f9bb0c6fe445ef38f8",
+        "game/orm.png": "6f548b8f17fe74630df241aea5e5b9fc263ebeea2c189d4f28ec71b591a81ddc"
+      },
+      "heightEncoding": {
+        "offsetM": -0.000005570400389842689,
+        "spanM": 0.000011105984413006809,
+        "depth": 16
+      },
+      "normal": "height",
+      "ao": "horizon, 8 directions, 0.035 m"
+    },
+    "linen": {
+      "context": {
+        "width": 512,
+        "height": 512,
+        "sizeM": [
+          0.13,
+          0.13
+        ],
+        "seed": 4162,
+        "params": {
+          "family": 9,
+          "red": 0.48,
+          "green": 0.48,
+          "blue": 0.48,
+          "grain": 0.26,
+          "rough": 0.85,
+          "metal": 0
+        }
+      },
+      "reference": "refs/hero_props_fantasy_ref.jpg",
+      "crop": [
+        911,
+        306,
+        48,
+        64
+      ],
+      "contrast": 0.038065842604746596,
+      "files": {
+        "game/basecolor.png": "6fc685ec3ac7ab9da84041273bee8dcd306dbb5a4c14b53eacc2b664ae9ed73c",
+        "master/basecolor.png": "6fc685ec3ac7ab9da84041273bee8dcd306dbb5a4c14b53eacc2b664ae9ed73c",
+        "game/normal.png": "72d96e6cf5b3052a4e43fda6cca828fe549bee6ba17309ebeaeabc1a0aaa256e",
+        "master/normal.png": "72d96e6cf5b3052a4e43fda6cca828fe549bee6ba17309ebeaeabc1a0aaa256e",
+        "master/height.png": "d6ca1076aaed29523fb212f3725c683407004d84be4b5fb9576125e2b057633c",
+        "master/ao.png": "beb36f12b7cd246255f55622251fbb21810c448594870bb80a12f5a2d845f147",
+        "master/roughness.png": "b26162ecbb90ca45678b1b43cc09ae31cdfe7db1bd59fb6abd42f36c1bbc2d6c",
+        "master/metallic.png": "61a807199908150aa2f085fdeeeb1da4d87e7d095112341a0e91f7708b4f386a",
+        "game/orm.png": "c4dfc4611750eb87ba439b5c7f7a6543f1c05d2a753f8e7aa813b207988a1bd2"
+      },
+      "heightEncoding": {
+        "offsetM": -0.0000428452440246474,
+        "spanM": 0.0004024503105028998,
+        "depth": 16
+      },
+      "normal": "height",
+      "ao": "horizon, 8 directions, 0.035 m"
+    }
+  },
+  "rebuildDeterministic": true
+}

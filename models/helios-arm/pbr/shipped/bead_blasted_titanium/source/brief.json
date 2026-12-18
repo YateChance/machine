@@ -1,0 +1,19 @@
+{
+  "input": "text",
+  "prompt": "bead_blasted_titanium",
+  "seed": 719,
+  "sizeM": [
+    0.032,
+    0.032
+  ],
+  "params": {
+    "kind": 0,
+    "red": 0.51,
+    "green": 0.48,
+    "blue": 0.43,
+    "finish": 0.37,
+    "metal": 0.92,
+    "relief": 6.8999999999999995,
+    "value": 1.008364262230671
+  }
+}

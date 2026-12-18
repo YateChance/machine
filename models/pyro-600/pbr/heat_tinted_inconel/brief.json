@@ -1,0 +1,22 @@
+{
+  "input": "text",
+  "prompt": "heat_tinted_inconel",
+  "seed": 6021,
+  "sizeM": [
+    0.08,
+    0.08
+  ],
+  "params": {
+    "family": 4,
+    "red": 0.51,
+    "green": 0.393,
+    "blue": 0.304,
+    "rough": 0.34,
+    "metal": 0.83,
+    "grain": 0.5,
+    "gain": 1
+  },
+  "assumptions": [
+    "Estimated metric tile; studio crop includes lighting."
+  ]
+}

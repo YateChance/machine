@@ -1,0 +1,412 @@
+{
+  "version": "2.1.0",
+  "node": "24.22.1",
+  "reference": "refs/kestrel_er12_hero_ref.jpg",
+  "referenceHash": "776e383f36dd82c4b4c5005d8891a9715f7e9706fa12a5d1d4e02209b28430d0",
+  "generatorHash": "e039aac1c03cb343d6fa354bcaa435f544ac8ee3e30c28525cadec55a857f882",
+  "families": [
+    {
+      "id": "titanium",
+      "context": {
+        "width": 512,
+        "height": 512,
+        "seed": 1307,
+        "sizeM": [
+          0.032,
+          0.032
+        ],
+        "params": {
+          "family": 0,
+          "red": 0.14126329114027164,
+          "green": 0.14126329114027164,
+          "blue": 0.13843161503245183,
+          "rough": 0.415,
+          "metal": 0.84,
+          "grain": 0.20901701299981484,
+          "reliefUm": 4.4
+        }
+      },
+      "crop": [
+        384,
+        285,
+        72,
+        12
+      ],
+      "luminance": {
+        "mean": 130.78125,
+        "deviation": 24.406701992305386
+      },
+      "files": {
+        "game/basecolor.png": "695376b35e5c0cc776af5d913e563c83d87f43e0b72077227aa3f1b41b5ab9ad",
+        "master/basecolor.png": "695376b35e5c0cc776af5d913e563c83d87f43e0b72077227aa3f1b41b5ab9ad",
+        "game/normal.png": "67be9d49e429a39bd2f4f68aca2cc2947f192a5e477a591822a532a62e516e56",
+        "master/normal.png": "67be9d49e429a39bd2f4f68aca2cc2947f192a5e477a591822a532a62e516e56",
+        "master/height.png": "6c6e2bd6f0c9a7e65106f4f6b4288f7f9bf3be0c9b6e4ab5171ae7c12bd78a31",
+        "master/ao.png": "605952071ddb476a79379ed38b63de9a47089883f4ce1d1b5b10d89ea9f24334",
+        "master/roughness.png": "2f92bb795a4ca45b4cbd3de319fd0435e565abd6d4066ca632dd40bb6aa2f04f",
+        "master/metallic.png": "14650775ea4954b389eab141246a9956c8cd00e23ffb542fca49f4f388786e09",
+        "game/orm.png": "29401221a258958903dc50ed1cf2eb4a711fae00eeb9d394b3e360fb6b304f5c"
+      },
+      "heightEncoding": {
+        "offsetM": -0.000002510128979338333,
+        "spanM": 0.000004963806759405998,
+        "depth": 16
+      },
+      "normal": "height",
+      "ao": "horizon, 8 directions, 0.035 m",
+      "maps": {
+        "basecolor": {
+          "path": "pbr/titanium/basecolor.webp",
+          "bytes": 4658,
+          "sha256": "83062ab152694401cc7dbd0bc08b2423ef1ae9fc130a79ad2c66e51ca235cea1"
+        },
+        "normal": {
+          "path": "pbr/titanium/normal.webp",
+          "bytes": 7096,
+          "sha256": "527a1f651ae2276d69d94f0ed2e1c3f31019f573f2bc91ac6405839a31fd15fa"
+        },
+        "orm": {
+          "path": "pbr/titanium/orm.webp",
+          "bytes": 10036,
+          "sha256": "30801f398ef94de8bc6231ae27fc9ae430fa49aecd7cb00fe1a526b52942f67e"
+        }
+      }
+    },
+    {
+      "id": "anodized",
+      "context": {
+        "width": 512,
+        "height": 512,
+        "seed": 3127,
+        "sizeM": [
+          0.032,
+          0.032
+        ],
+        "params": {
+          "family": 1,
+          "red": 0.04091519690685319,
+          "green": 0.042311410620809675,
+          "blue": 0.04518620438567554,
+          "rough": 0.435,
+          "metal": 0.73,
+          "grain": 0.27,
+          "reliefUm": 5.5
+        }
+      },
+      "crop": [
+        390,
+        192,
+        28,
+        25
+      ],
+      "luminance": {
+        "mean": 99.19857142857143,
+        "deviation": 27.657068292402442
+      },
+      "files": {
+        "game/basecolor.png": "2c83fb228ecc76c23db0a4f38f0adc76aaf4be788e3371d5c5cb5a847702193c",
+        "master/basecolor.png": "2c83fb228ecc76c23db0a4f38f0adc76aaf4be788e3371d5c5cb5a847702193c",
+        "game/normal.png": "8732afd8e168faab558319d2392348a0e3a616967ee9610a77a822a5f4e5a1a7",
+        "master/normal.png": "8732afd8e168faab558319d2392348a0e3a616967ee9610a77a822a5f4e5a1a7",
+        "master/height.png": "848df4dd849158d02f250981bb8ed184b0514e42e9a4ebdebe2b397b16fb6d94",
+        "master/ao.png": "e9142ee1f194d4279274e10d55b2aaa50d5634d75567c5d79123642a09be58b7",
+        "master/roughness.png": "f036cbb53df43b16a96c8d11bf0ec36fc1868d1ec1a95943eab6708bd33e2ead",
+        "master/metallic.png": "0f1b0f00ba456e93dd939a92eccbbc6914a62959c674877a2b01fd259896628f",
+        "game/orm.png": "d622a2f8e336c889c0b5fd253daaee9845202b9fb66ac3279e86313855b6c0fd"
+      },
+      "heightEncoding": {
+        "offsetM": -0.000002740331183304079,
+        "spanM": 0.000005489050408868934,
+        "depth": 16
+      },
+      "normal": "height",
+      "ao": "horizon, 8 directions, 0.035 m",
+      "maps": {
+        "basecolor": {
+          "path": "pbr/anodized/basecolor.webp",
+          "bytes": 3326,
+          "sha256": "a7835551934145ffe095f52f9ec6e7597bb505e74989d42bd700285e6ad942ab"
+        },
+        "normal": {
+          "path": "pbr/anodized/normal.webp",
+          "bytes": 19210,
+          "sha256": "a1a77a4d02d9a53f4abf251e1fb9e507d51460368541d49f96a91c8bf5ac8ee7"
+        },
+        "orm": {
+          "path": "pbr/anodized/orm.webp",
+          "bytes": 51780,
+          "sha256": "8f28db1580be26b38c524c60ebbf7ecaf2f0ff8c1c1b9ff2f14a627d4a5b8739"
+        }
+      }
+    },
+    {
+      "id": "copper",
+      "context": {
+        "width": 512,
+        "height": 512,
+        "seed": 4591,
+        "sizeM": [
+          0.032,
+          0.032
+        ],
+        "params": {
+          "family": 2,
+          "red": 0.4396571738409188,
+          "green": 0.14702726649759498,
+          "blue": 0.08021982031446832,
+          "rough": 0.31,
+          "metal": 0.94,
+          "grain": 0.10893296883062918,
+          "reliefUm": 2.85
+        }
+      },
+      "crop": [
+        759,
+        354,
+        15,
+        5
+      ],
+      "luminance": {
+        "mean": 93.44,
+        "deviation": 21.63838564526784
+      },
+      "files": {
+        "game/basecolor.png": "f61a57d4a5b997dec2b073e715ae34e3b21b4f4a4fbad693949bfb692cfee63c",
+        "master/basecolor.png": "f61a57d4a5b997dec2b073e715ae34e3b21b4f4a4fbad693949bfb692cfee63c",
+        "game/normal.png": "6e044ccdc5a19e5b29ffbff7ab3650650b41af477699af432cc1f620f369931b",
+        "master/normal.png": "6e044ccdc5a19e5b29ffbff7ab3650650b41af477699af432cc1f620f369931b",
+        "master/height.png": "631b264666bc5151fd4489f16310489eee475958ae4f9e6b8784a9554522ae2e",
+        "master/ao.png": "c8d8de8d6da90a849a0b57ff571909d8ed0ae5a6bb5177e5f9323e1e45a3b798",
+        "master/roughness.png": "c9f6532ef990166d66ed3a67345dca0f44174d453c514e408bbd1ed51b6da6ed",
+        "master/metallic.png": "3c8fb88b7bf7035771c01a0d888ee9397ebd2e67692f5a731dccfa7a39721995",
+        "game/orm.png": "34cbab6acf91998428de1843e5ff55dbc4794ab84080d3044cfb1dd0ca0a22c8"
+      },
+      "heightEncoding": {
+        "offsetM": -0.0000016301290770570631,
+        "spanM": 0.0000032976746524582268,
+        "depth": 16
+      },
+      "normal": "height",
+      "ao": "horizon, 8 directions, 0.035 m",
+      "maps": {
+        "basecolor": {
+          "path": "pbr/copper/basecolor.webp",
+          "bytes": 1638,
+          "sha256": "1fca587a142716f5738f5c4dd5ed4d98309407fe29bda5b55b275c43a8e2f135"
+        },
+        "normal": {
+          "path": "pbr/copper/normal.webp",
+          "bytes": 3394,
+          "sha256": "5116a21fd6fb3b24bf500b4b6704c1a66fc7e636c70e63e857a9f444b8d4a5a7"
+        },
+        "orm": {
+          "path": "pbr/copper/orm.webp",
+          "bytes": 9160,
+          "sha256": "07ffdf330448b8af9451764cf656f382f0c631d7918fa40b6c6b8f3f65ae14c7"
+        }
+      }
+    },
+    {
+      "id": "nylon",
+      "context": {
+        "width": 512,
+        "height": 512,
+        "seed": 2393,
+        "sizeM": [
+          0.032,
+          0.032
+        ],
+        "params": {
+          "family": 3,
+          "red": 0.04091519690685319,
+          "green": 0.04091519690685319,
+          "blue": 0.043735029256973465,
+          "rough": 0.595,
+          "metal": 0.055,
+          "grain": 0.17488206351337052,
+          "reliefUm": 68
+        }
+      },
+      "crop": [
+        368,
+        466,
+        26,
+        31
+      ],
+      "luminance": {
+        "mean": 51.044665012406945,
+        "deviation": 7.970353882784351
+      },
+      "files": {
+        "game/basecolor.png": "185fcc72cac0c302499851eb9ecdd0663c8208b2dc17dc2a20bff7047eae7adf",
+        "master/basecolor.png": "185fcc72cac0c302499851eb9ecdd0663c8208b2dc17dc2a20bff7047eae7adf",
+        "game/normal.png": "547e670f8cfc7bb0cdfb0227ee2067741fcc008ff26e13e3362e9931ec3ce102",
+        "master/normal.png": "547e670f8cfc7bb0cdfb0227ee2067741fcc008ff26e13e3362e9931ec3ce102",
+        "master/height.png": "20d151469eac2606a6dede0a870ddc1adf96826a761d97b07a7ba827010159f5",
+        "master/ao.png": "49b0b14bc276f9abaa23b3f7443109acf8dc9fce0dcdc8b122f37142a1de6762",
+        "master/roughness.png": "9a7155da4e98eb1237e270e8c8ccf5fef7b485a3866169bae5cc516b15649833",
+        "master/metallic.png": "0584c6bf8437b28d5b2d1c0175d12f1bd2916c0c4205effd7fcd545bbf5aa522",
+        "game/orm.png": "01536c48a1d875090da1a08f74c078e700f19600947f7fef4c43b7d2a691b3b7"
+      },
+      "heightEncoding": {
+        "offsetM": -0.000020655403204727918,
+        "spanM": 0.0000743776690796949,
+        "depth": 16
+      },
+      "normal": "height",
+      "ao": "horizon, 8 directions, 0.035 m",
+      "maps": {
+        "basecolor": {
+          "path": "pbr/nylon/basecolor.webp",
+          "bytes": 2420,
+          "sha256": "3638699c7245da31fb5202be029b18fa0c2c4c0529bca25ae20da5a3e35bd090"
+        },
+        "normal": {
+          "path": "pbr/nylon/normal.webp",
+          "bytes": 135832,
+          "sha256": "1df336e7ad969c9ca0aa707a9a1d27f5c4dde42185f06664dae0e06feddfacb7"
+        },
+        "orm": {
+          "path": "pbr/nylon/orm.webp",
+          "bytes": 71408,
+          "sha256": "098084bda9044f53d070dbaa70839f6c4fdf77bad55a3ccb11c09fcedf76c75f"
+        }
+      }
+    },
+    {
+      "id": "steel",
+      "context": {
+        "width": 512,
+        "height": 512,
+        "seed": 8911,
+        "sizeM": [
+          0.032,
+          0.032
+        ],
+        "params": {
+          "family": 4,
+          "red": 0.0822827071298148,
+          "green": 0.08650046203654976,
+          "blue": 0.0953074666309647,
+          "rough": 0.34,
+          "metal": 0.89,
+          "grain": 0.27,
+          "reliefUm": 3.25
+        }
+      },
+      "crop": [
+        1084,
+        392,
+        46,
+        6
+      ],
+      "luminance": {
+        "mean": 103.1123188405797,
+        "deviation": 50.44230159573565
+      },
+      "files": {
+        "game/basecolor.png": "24b4491a647405bb07c391b8d87e2dc3345cae71e710a8e180e796434fe1c9d7",
+        "master/basecolor.png": "24b4491a647405bb07c391b8d87e2dc3345cae71e710a8e180e796434fe1c9d7",
+        "game/normal.png": "7df4f91568b8c5bc2fa4cdd4cbc22c047c2443636d15c5ef1987c2b153f2179c",
+        "master/normal.png": "7df4f91568b8c5bc2fa4cdd4cbc22c047c2443636d15c5ef1987c2b153f2179c",
+        "master/height.png": "47375ab35ec8a8d8c53801b9806f176716a5fe837ad3f5978746286a28ca069f",
+        "master/ao.png": "31aa3cb88a82eb720b643569e65c0987e51f8732faca5a03e3161be2a6887251",
+        "master/roughness.png": "88931a6f6ef749b06bc446a2c60c728f843882e17615e8f2843c2e075bb0b201",
+        "master/metallic.png": "eef853246db20ae2a9af9adde2eb2f5183ddaf87a4eba235e9dc3d19f2916cac",
+        "game/orm.png": "6f3c2dbaa5613f8da0e27ab2cc02a3f47109b0d9b88c35ff168c1ce4c7e1b4fa"
+      },
+      "heightEncoding": {
+        "offsetM": -0.000001813665903682704,
+        "spanM": 0.000003661624532469432,
+        "depth": 16
+      },
+      "normal": "height",
+      "ao": "horizon, 8 directions, 0.035 m",
+      "maps": {
+        "basecolor": {
+          "path": "pbr/steel/basecolor.webp",
+          "bytes": 4638,
+          "sha256": "d26a89e347b2aa0760503fe6c56dd305950907e9e4f1b94b3523f47106335dad"
+        },
+        "normal": {
+          "path": "pbr/steel/normal.webp",
+          "bytes": 4124,
+          "sha256": "179c21dc45ef332a801ff5af8af020e173568093b0a96f666df68625bfe8a385"
+        },
+        "orm": {
+          "path": "pbr/steel/orm.webp",
+          "bytes": 9438,
+          "sha256": "794121a043f2a400ff8add5a6e21e71553b35b02ce5456bbe7e2abb21f7a108c"
+        }
+      }
+    },
+    {
+      "id": "ceramic",
+      "context": {
+        "width": 512,
+        "height": 512,
+        "seed": 7877,
+        "sizeM": [
+          0.032,
+          0.032
+        ],
+        "params": {
+          "family": 5,
+          "red": 0.08650046203654976,
+          "green": 0.08650046203654976,
+          "blue": 0.0822827071298148,
+          "rough": 0.49,
+          "metal": 0.18,
+          "grain": 0.27,
+          "reliefUm": 4.8
+        }
+      },
+      "crop": [
+        788,
+        370,
+        12,
+        5
+      ],
+      "luminance": {
+        "mean": 98.56666666666666,
+        "deviation": 35.613371396460366
+      },
+      "files": {
+        "game/basecolor.png": "3ebc7124531f0225685c1251e6232223a79521b99bd6a4b9b3f5663f981b1d24",
+        "master/basecolor.png": "3ebc7124531f0225685c1251e6232223a79521b99bd6a4b9b3f5663f981b1d24",
+        "game/normal.png": "6ef66e4f3ebe55128b9791bd28d08b5280ae31173e1fd5c4cab7798f504d0b24",
+        "master/normal.png": "6ef66e4f3ebe55128b9791bd28d08b5280ae31173e1fd5c4cab7798f504d0b24",
+        "master/height.png": "2abf0600a7f23ed715547e4967fcf47e5cd7546f1f905043646a50e75bc864ce",
+        "master/ao.png": "46013fff7f62b90601831b2496dedd2c4015ea19a7963dfe5d1731db9496fed8",
+        "master/roughness.png": "24755d107e3e78588393e7bef9fa9b432244de51c348eb25358b685687c9e787",
+        "master/metallic.png": "9ea43373e9c6cb49f984aaabb9859b57cd12b281b2fcbef124d698b846660894",
+        "game/orm.png": "9dfa906844b54bebbc97a434e0b7ee762c18a85b97f4e46b2fbe32aab33a92fa"
+      },
+      "heightEncoding": {
+        "offsetM": -0.000002392961505393032,
+        "spanM": 0.000004787327952726628,
+        "depth": 16
+      },
+      "normal": "height",
+      "ao": "horizon, 8 directions, 0.035 m",
+      "maps": {
+        "basecolor": {
+          "path": "pbr/ceramic/basecolor.webp",
+          "bytes": 10866,
+          "sha256": "b6a9fd60bbd99a45c3eeb47230cf8e0bfe079343b72a2eae33fd4ba64efc3d51"
+        },
+        "normal": {
+          "path": "pbr/ceramic/normal.webp",
+          "bytes": 13292,
+          "sha256": "29c05e0bf810ce3443218f1e3d52b8878c6fac045c22066f322866b2d88d8aea"
+        },
+        "orm": {
+          "path": "pbr/ceramic/orm.webp",
+          "bytes": 55612,
+          "sha256": "a8c48da854ca9a6b8444ddee2b82cd05195c4895e21f574d9ec2b72a63ab972f"
+        }
+      }
+    }
+  ],
+  "pbrRebuildDeterministic": true
+}

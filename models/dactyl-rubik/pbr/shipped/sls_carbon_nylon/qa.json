@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "buildId": "0a3a4587be0f8d6f",
+  "technical": "pass",
+  "rendering": "game",
+  "visual": "Requires inspection of this build by the author",
+  "issues": [],
+  "stats": {
+    "basecolor": [
+      {
+        "min": 0.06275,
+        "max": 0.27059,
+        "mean": 0.12725,
+        "borderX": 0.01124,
+        "borderY": 0.01113,
+        "ratioX": 0.86749,
+        "ratioY": 0.855
+      },
+      {
+        "min": 0.06667,
+        "max": 0.27843,
+        "mean": 0.13201,
+        "borderX": 0.01163,
+        "borderY": 0.01145,
+        "ratioX": 0.87487,
+        "ratioY": 0.85755
+      },
+      {
+        "min": 0.07059,
+        "max": 0.2902,
+        "mean": 0.13773,
+        "borderX": 0.01185,
+        "borderY": 0.01173,
+        "ratioX": 0.86499,
+        "ratioY": 0.85235
+      }
+    ],
+    "height": [
+      {
+        "min": 0,
+        "max": 1,
+        "mean": 0.42781,
+        "borderX": 0.10621,
+        "borderY": 0.11111,
+        "ratioX": 0.9027,
+        "ratioY": 0.94316
+      }
+    ],
+    "roughness": [
+      {
+        "min": 0.30588,
+        "max": 0.78039,
+        "mean": 0.56113,
+        "borderX": 0.04048,
+        "borderY": 0.05146,
+        "ratioX": 0.88696,
+        "ratioY": 1.08969
+      }
+    ],
+    "metallic": [
+      {
+        "min": 0,
+        "max": 0,
+        "mean": 0,
+        "borderX": 0,
+        "borderY": 0,
+        "ratioX": 0,
+        "ratioY": 0
+      }
+    ],
+    "ao": [
+      {
+        "min": 0.76863,
+        "max": 1,
+        "mean": 0.95983,
+        "borderX": 0.0253,
+        "borderY": 0.02419,
+        "ratioX": 0.88131,
+        "ratioY": 0.84225
+      }
+    ],
+    "normal": [
+      {
+        "min": 0.37647,
+        "max": 0.62745,
+        "mean": 0.5,
+        "borderX": 0.0265,
+        "borderY": 0.02095,
+        "ratioX": 0.80783,
+        "ratioY": 0.78417
+      },
+      {
+        "min": 0.37647,
+        "max": 0.63137,
+        "mean": 0.5,
+        "borderX": 0.02283,
+        "borderY": 0.02724,
+        "ratioX": 0.85677,
+        "ratioY": 0.8285
+      },
+      {
+        "min": 0.98039,
+        "max": 1,
+        "mean": 0.99808,
+        "borderX": 0.00168,
+        "borderY": 0.00199,
+        "ratioX": 0.74193,
+        "ratioY": 0.87261
+      }
+    ],
+    "orm": [
+      {
+        "min": 0.76863,
+        "max": 1,
+        "mean": 0.95983,
+        "borderX": 0.0253,
+        "borderY": 0.02419,
+        "ratioX": 0.88131,
+        "ratioY": 0.84225
+      },
+      {
+        "min": 0.30588,
+        "max": 0.78039,
+        "mean": 0.56113,
+        "borderX": 0.04048,
+        "borderY": 0.05146,
+        "ratioX": 0.88696,
+        "ratioY": 1.08969
+      },
+      {
+        "min": 0,
+        "max": 0,
+        "mean": 0,
+        "borderX": 0,
+        "borderY": 0,
+        "ratioX": 0,
+        "ratioY": 0
+      }
+    ],
+    "ormMismatches": 0,
+    "normalAudit": {
+      "bad": 0,
+      "off": 0,
+      "maxDegrees": 0.34049,
+      "tolerance": 0.55082,
+      "basis": "height"
+    }
+  }
+}

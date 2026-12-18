@@ -1,0 +1,14 @@
+{
+  "name": "hero-props-10",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bash -c 'source templates/env.sh && node scripts/build.mjs'",
+    "pbr": "bash scripts/locked.sh pbr",
+    "test": "bash -c 'source templates/env.sh && node --test templates/verify-mechanics.test.mjs && node scripts/test.mjs'",
+    "verify:gpu": "bash scripts/locked.sh verify"
+  },
+  "dependencies": {"three":"0.187.0","manifold-3d":"3.5.5"},
+  "devDependencies": {"esbuild":"0.25.12","sharp":"0.35.6","playwright":"1.65.1","three-mesh-bvh":"0.9.18"}
+}

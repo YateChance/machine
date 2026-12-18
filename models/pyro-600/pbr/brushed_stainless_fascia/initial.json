@@ -1,0 +1,22 @@
+{
+  "input": "text",
+  "prompt": "brushed_stainless_fascia",
+  "seed": 6019,
+  "sizeM": [
+    0.096,
+    0.096
+  ],
+  "params": {
+    "family": 2,
+    "red": 0.69,
+    "green": 0.695,
+    "blue": 0.71,
+    "rough": 0.29,
+    "metal": 0.92,
+    "grain": 0.36,
+    "gain": 1
+  },
+  "assumptions": [
+    "Estimated metric tile; studio crop includes lighting."
+  ]
+}

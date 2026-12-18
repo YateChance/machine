@@ -1,0 +1,8 @@
+{
+  "input": "text",
+  "prompt": "Turned aluminium sleeve, violet, amber and steel-blue interference oxides with scattered fixture abrasions.",
+  "sizeM": [0.071, 0.371],
+  "seed": 11071,
+  "params": {"cloud": 0.16, "roughness": 0.4105480835371418, "grooveUm": 29, "abrasion": 1.0602475420641715},
+  "assumptions": ["U is axial, V follows the developed circumference. Colour zones are inferred from the lit frame, not a measurement of film thickness."]
+}

@@ -1,0 +1,9 @@
+{
+  "profile": "mech-weapon-gear",
+  "version": "4.5",
+  "unitToMm": 1,
+  "traits": ["manifold-boolean", "picatinny-optics", "hero-prop-showcase", "joinery-fastener"],
+  "scope": "Fictional display prop; optical appearance and motion only. No live action or hydraulic circuit.",
+  "excludedFaults": {"bend-collapse": "no fluid circuit"},
+  "spatialAuditOverrides": {}
+}

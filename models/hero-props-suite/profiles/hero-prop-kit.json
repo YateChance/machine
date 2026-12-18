@@ -1,0 +1,28 @@
+{
+  "id": "hero-prop-kit",
+  "version": "4.5",
+  "displayName": "叙事道具多件转台套件",
+  "unit": "mm",
+  "unitToMm": 1,
+  "typicalScaleMm": [100, 6000],
+  "partCountRange": { "compact": [8, 50], "standard": [50, 250], "flagship": [250, 900] },
+  "stagedSculpting": { "autoTwoStageAboveParts": 200, "defaultStages": 2 },
+  "spatialAudit": {
+    "insetMm": 0.15, "adaptiveInsetThicknessRatio": 0.25, "minInsetMm": 0.01,
+    "contactToleranceMm": 0.6, "terminalGapMm": 2, "groundToleranceMm": 0.5,
+    "coaxialGapRangeMm": [0.05, 0.4], "supportMode": "multi_root",
+    "rootAnchors": [{ "type": "ground_y", "y": 0 }, { "type": "anchor_tag", "tag": "display-mount" }],
+    "sweepStepsDev": 100, "sweepStepsRL": 15, "maxGapSearchMm": 60
+  },
+  "explodeMode": "interlock_flatpack",
+  "motionPrimitives": ["revolute_1dof", "prismatic", "piecewise_latch", "screw", "rigid_body"],
+  "uvPolicy": { "defaultMode": "principal_axis", "directionalCategories": ["wood", "woven", "brushed"], "defaultTileMm": 150 },
+  "visualPolicy": {
+    "defaultTheme": "light_study", "foregroundMaskMode": "id_mask_or_none",
+    "requireClearcoat": false, "clearcoatMin": 0, "pbrFamiliesMin": 3, "drawCallWarn": 1000,
+    "requireClayDualState": true, "closeupDistanceMm": [100, 300], "flatPanelDistortionMaxDeg": 1
+  },
+  "defaultTraits": ["hero-prop-showcase", "joinery-fastener", "electronics-harness"],
+  "requiredSubsystems": ["prop-registry", "display-support", "interfaces", "per-prop-explode", "material-states"],
+  "requiredFaultInjections": ["unknown-prop", "cross-prop-motion", "missing-hinge-pin", "detached-cable", "style-leak"]
+}

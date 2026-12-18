@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#141718">
+  <link rel="icon" href="data:,">
+  <title>材质检查 · PBR</title>
+  <style>
+    * {box-sizing:border-box}
+    body {margin:0;background:#161819;color:#f1efe9;font:14px/1.4 system-ui,"Microsoft YaHei",sans-serif;display:flex;flex-direction:column;height:100dvh}
+    header,footer {display:flex;align-items:center;justify-content:space-between;padding:16px 24px;gap:14px;flex-wrap:wrap}
+    header b {font-size:15px;letter-spacing:.05em}
+    header span {font:12px ui-monospace,monospace;color:#c3c3bd}
+    main {flex:1;position:relative;min-height:200px;background:#202224}
+    canvas {position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+    canvas:active {cursor:grabbing}
+    #notice {position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);max-width:88%;text-align:center;color:#ffe5ba}
+    #notice:empty {display:none}
+    nav {display:flex;gap:4px;flex-wrap:wrap}
+    button {font:inherit;border:1px solid transparent;border-radius:6px;background:transparent;color:#c1c3c1;cursor:pointer;padding:7px 13px}
+    button:hover {background:#2c3132;color:#fff}
+    button[aria-pressed=true] {background:#e6e2d7;color:#1a1c1e}
+    label {display:inline-flex;gap:12px;align-items:center;color:#dddfdf}
+    input {accent-color:#e8b476;width:clamp(120px,16vw,260px)}
+    output {font:12px/1 ui-monospace,monospace;text-align:right;width:42px}
+    @media(max-width:650px) {header,footer{padding:12px;gap:10px}button{padding:6px 10px;font-size:13px}header span{font-size:11px}input{width:50vw}}
+  </style>
+</head>
+<body>
+  <header><b>材质检查</b><span id="spec"></span></header>
+  <main><canvas aria-label="Three.js 材质预览，左右拖动改变光线方向"></canvas><div id="notice" role="status">正在加载本地贴图…</div></main>
+  <footer>
+    <nav aria-label="预览视角">
+      <button data-view="hero" aria-pressed="true">主视图</button>
+      <button data-view="close">近景</button>
+      <button data-view="far">远景</button>
+      <button data-view="tile">平铺</button>
+      <button data-view="grazing">掠射</button>
+      <button data-view="sphere">材质球</button>
+    </nav>
+    <label>主光方向<input id="light" type="range" min="-82" max="82" step="1" value="-58"><output for="light"></output></label>
+  </footer>
+  <script type="module">
+    import { createViewer } from './viewer.js'
+    const canvas = document.querySelector('canvas')
+    const slider = document.querySelector('#light')
+    const status = document.querySelector('#notice')
+    window.previewReady = (async () => {
+      const config = await fetch('./material.json').then(res => res.json())
+      const viewer = await createViewer(canvas, config)
+      document.querySelector('#spec').textContent =
+        config.width + ' × ' + config.height + ' px   /   ' + config.sizeM.join(' × ') + ' m   /   ORM · GL +Y'
+      status.textContent = ''
+      if (new URLSearchParams(location.search).has('capture')) {
+        window.capture = viewer
+        return true
+      }
+      let view = 'hero', request = null
+      function repaint() {
+        if (request !== null) return
+        request = requestAnimationFrame(() => {
+          request = null
+          const scale = Math.min(devicePixelRatio, 2)
+          viewer.draw(view, Math.round(canvas.clientWidth * scale), Math.round(canvas.clientHeight * scale), Number(slider.value))
+          document.querySelector('output').value = slider.value + '°'
+        })
+      }
+      for (const button of document.querySelectorAll('button')) button.onclick = () => {
+        view = button.dataset.view
+        for (const item of document.querySelectorAll('button')) item.setAttribute('aria-pressed', String(item === button))
+        repaint()
+      }
+      canvas.onpointerdown = e => canvas.setPointerCapture(e.pointerId)
+      canvas.onpointermove = e => {
+        if (!canvas.hasPointerCapture(e.pointerId)) return
+        slider.value = String((e.clientX / canvas.clientWidth - 0.5) * 164)
+        repaint()
+      }
+      slider.oninput = repaint
+      new ResizeObserver(repaint).observe(canvas)
+      repaint()
+      return true
+    })().catch(error => {status.textContent = String(error); return String(error)})
+  </script>
+</body>
+</html>

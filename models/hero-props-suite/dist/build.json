@@ -1,0 +1,12 @@
+{
+  "offlineBytes": 3092356,
+  "sha256": "09b08dae00c4d1e96d8a83756cbd6101f9119210ccce0fe3fecc0a95a75cf9b9",
+  "coverage": {
+    "ok": true,
+    "requiredCount": 233,
+    "missingCodePoints": [],
+    "missingChars": []
+  },
+  "geometryHash": "058fbe3448d3ffac02fa93edfea39c7e1a6462676e3058993c530f7e37bed25d",
+  "materialHash": "ab8c846713b48f14adfd76a61119cb4b2f3f24e6717ae533eb71f629981d5496"
+}

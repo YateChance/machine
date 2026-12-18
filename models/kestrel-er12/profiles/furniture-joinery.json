@@ -1,0 +1,58 @@
+{
+  "id": "furniture-joinery",
+  "version": "4.0",
+  "displayName": "榫卯与板式家具",
+  "unit": "mm",
+  "unitToMm": 1,
+  "typicalScaleMm": [150, 5000],
+  "partCountRange": {
+    "compact": [25, 50],
+    "standard": [50, 120],
+    "flagship": [120, 450]
+  },
+  "stagedSculpting": {
+    "autoTwoStageAboveParts": 180,
+    "defaultStages": 1
+  },
+  "spatialAudit": {
+    "insetMm": 0.12,
+    "adaptiveInsetThicknessRatio": 0.25,
+    "minInsetMm": 0.005,
+    "contactToleranceMm": 0.5,
+    "terminalGapMm": 2,
+    "groundToleranceMm": 1,
+    "coaxialGapRangeMm": [0.03, 0.35],
+    "supportMode": "single_component",
+    "rootAnchors": [
+      {
+        "type": "ground_y",
+        "y": 0,
+        "tolMm": 1
+      }
+    ],
+    "sweepStepsDev": 100,
+    "sweepStepsRL": 12,
+    "maxGapSearchMm": 15
+  },
+  "explodeMode": "interlock_flatpack",
+  "motionPrimitives": ["revolute_1dof", "prismatic", "screw", "four_bar", "piecewise_latch", "com_tipping", "beam_deflection", "rigid_body"],
+  "uvPolicy": {
+    "defaultMode": "principal_axis",
+    "directionalCategories": ["wood", "veneer", "brushed"],
+    "defaultTileMm": 300
+  },
+  "visualPolicy": {
+    "requireClayDualState": false,
+    "closeupDistanceMm": [100, 300],
+    "flatPanelDistortionMaxDeg": 2,
+    "defaultTheme": "light_study",
+    "foregroundMaskMode": "border_median",
+    "requireClearcoat": false,
+    "clearcoatMin": 0,
+    "pbrFamiliesMin": 3,
+    "drawCallWarn": 800
+  },
+  "defaultTraits": ["joinery-fastener"],
+  "requiredSubsystems": ["load-path", "panels", "joints", "retention", "support"],
+  "requiredFaultInjections": ["unseated-tenon", "deep-bore", "early-slide", "tipping", "floating-part"]
+}

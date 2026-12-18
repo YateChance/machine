@@ -1,0 +1,5 @@
+.runtime/
+node_modules
+pbr/work/
+pbr/fits/
+captures/frames/

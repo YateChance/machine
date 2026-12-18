@@ -1,0 +1,19 @@
+{
+  "input": "text",
+  "prompt": "viton_knurled_elastomer",
+  "seed": 719,
+  "sizeM": [
+    0.018,
+    0.018
+  ],
+  "params": {
+    "kind": 5,
+    "red": 0.023,
+    "green": 0.025,
+    "blue": 0.029,
+    "finish": 0.754,
+    "metal": 0.01,
+    "relief": 58,
+    "value": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "input": "text",
+  "prompt": "cobalt_anodized_cnc",
+  "seed": 719,
+  "sizeM": [
+    0.026,
+    0.026
+  ],
+  "params": {
+    "kind": 1,
+    "red": 0.021,
+    "green": 0.161,
+    "blue": 0.436,
+    "finish": 0.31604950841283425,
+    "metal": 0.82,
+    "relief": 4.57156129265204,
+    "value": 1.074892881709384
+  }
+}

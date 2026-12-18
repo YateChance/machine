@@ -1,0 +1,55 @@
+#!/usr/bin/env bash
+set -uo pipefail
+PROJ=/root/autodl-tmp/dactyl-rubik-cad-codex
+source "$PROJ/scripts/env.sh"
+cd "$PROJ"
+LOG="$PROJ/.runtime/logs/codex-pbr.jsonl"
+EXIT_FILE="$PROJ/.runtime/logs/PBR_EXIT"
+STATUS_FILE="$PROJ/.runtime/logs/PBR_STATUS.json"
+rm -f "$EXIT_FILE"
+: > "$LOG"
+
+printf '{"state":"running_pbr","started":"%s"}\n' "$(date -u +%FT%TZ)" > "$STATUS_FILE"
+
+RELAY_LINE="$(node - "/root/autodl-tmp/claude code中转.txt" << 'NEOF'
+const fs = require("fs");
+const txt = fs.readFileSync(process.argv[2], "utf8");
+const m = txt.match(/^url:\s*(https?:\/\/[^\s]*8082[^\s]*)\s*\nkey:\s*(\S+)/m);
+if (!m) process.exit(2);
+process.stdout.write(m[1].replace(/\/$/, "") + "/v1\t" + m[2]);
+NEOF
+)"
+RELAY_8082_URL="${RELAY_LINE%%$'\t'*}"
+export RELAY_8082_KEY="${RELAY_LINE#*$'\t'}"
+export CI=1 DEBIAN_FRONTEND=noninteractive IS_SANDBOX=1
+
+timeout --kill-after=30s 90m \
+  codex exec \
+    --skip-git-repo-check --ephemeral --dangerously-bypass-approvals-and-sandbox --json \
+    -C "$PROJ" \
+    -c 'model_provider="relay8082"' \
+    -c 'model_providers.relay8082.name="relay8082"' \
+    -c "model_providers.relay8082.base_url=\"$RELAY_8082_URL\"" \
+    -c 'model_providers.relay8082.env_key="RELAY_8082_KEY"' \
+    -c 'model_providers.relay8082.wire_api="responses"' \
+    -c 'model="gpt-6.3-astra"' \
+    -c 'model_reasoning_effort="persistent"' \
+    -c 'service_tier="default"' \
+    -i "$PROJ/refs/f_001.png" \
+    -i "$PROJ/.runtime/v2_0_before_pbr_01.png" \
+    - < "$PROJ/.runtime/prompt-pbr.md" > "$LOG" 2>&1
+CODEX_RC=$?
+
+VERIFY_RC=0
+npm test >> "$PROJ/.runtime/logs/pbr-post-verify.log" 2>&1 || VERIFY_RC=$?
+npm run build >> "$PROJ/.runtime/logs/pbr-post-verify.log" 2>&1 || VERIFY_RC=$?
+npm run verify:gpu >> "$PROJ/.runtime/logs/pbr-post-verify.log" 2>&1 || VERIFY_RC=$?
+
+git add -A >> "$PROJ/.runtime/logs/pbr-post-verify.log" 2>&1 || true
+git commit -m "feat: procedural-pbr v2.1.0 6-channel material upgrade & macro grazing verification" >> "$PROJ/.runtime/logs/pbr-post-verify.log" 2>&1 || true
+
+FINAL_STATE="done"
+[ "$VERIFY_RC" -ne 0 ] && FINAL_STATE="verify_warn"
+printf '{"state":"%s","codex_rc":%d,"verify_rc":%d,"finished":"%s"}\n' "$FINAL_STATE" "$CODEX_RC" "$VERIFY_RC" "$(date -u +%FT%TZ)" > "$STATUS_FILE"
+echo "$CODEX_RC" > "$EXIT_FILE"
+exit "$CODEX_RC"

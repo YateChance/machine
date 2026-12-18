@@ -1,0 +1,18 @@
+{
+  "buildId": "0a3a4587be0f8d6f",
+  "pass": true,
+  "node": "v24.11.1",
+  "compared": [
+    "game/basecolor.png",
+    "master/basecolor.png",
+    "game/normal.png",
+    "master/normal.png",
+    "master/height.png",
+    "master/ao.png",
+    "master/roughness.png",
+    "master/metallic.png",
+    "game/orm.png"
+  ],
+  "trace": [],
+  "dependencies": "Node built-ins only for the included example"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "helios-arm-cad-codex",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "verify:gpu": "bash -c 'source scripts/env.sh && flock .runtime/gpu.lock node scripts/verify-gpu.mjs'",
+    "materials": "bash -c 'source scripts/env.sh && node scripts/materials.mjs'"
+  },
+  "dependencies": {
+    "three": "0.187.0",
+    "lucide": "0.468.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "playwright": "1.65.1",
+    "sharp": "0.35.6",
+    "three-mesh-bvh": "0.9.18"
+  }
+}

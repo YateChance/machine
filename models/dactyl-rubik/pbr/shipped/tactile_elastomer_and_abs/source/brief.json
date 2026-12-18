@@ -1,0 +1,8 @@
+{
+  "input": "text",
+  "prompt": "Tintable, stippled high-friction elastomer with shallow mould pits and short rub marks. Low-relief gloss variant for ABS and puzzle facelets.",
+  "sizeM": [0.05, 0.05],
+  "seed": 12350,
+  "params": {"pitUm": 39, "particlesUm": 31, "scuffs": 29500},
+  "assumptions": ["Neutral master takes the polymer pigment in linear light. Reduce normal strength and roughness for the hard, glossy variants."]
+}

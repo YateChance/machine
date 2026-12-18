@@ -1,0 +1,23 @@
+{
+  "buildId": "e3fd0c2dc13e2bd9",
+  "width": 512,
+  "height": 512,
+  "sizeM": [
+    0.05,
+    0.05
+  ],
+  "seed": 12350,
+  "params": {
+    "pitUm": 39,
+    "particlesUm": 31,
+    "scuffs": 29500
+  },
+  "debug": false,
+  "sourceHashes": {
+    "brief.json": "8948a949bb40420d39a0d9617ea31d422478af7a8dd68f7b3e143348ffa3b9bf",
+    "generate.ts": "caa103a0f43be6d88a1d09e02939b847bd1bdf1df85431adfe4f266b46e04ebb",
+    "kit.ts": "73fe1db39b96f5fff67eac0cdb86f66639b2920949d1add59514af8d5769fdbd",
+    "signals.ts": "af635ba38a50347ffac1e43beeb24274d03c013046e7110ed7181c9570d603fa",
+    "bake.ts": "89b124d180ebe16c4a90d7b92f6ec3c65ae3c67de8e98483393f0fcb5b65deb4"
+  }
+}
