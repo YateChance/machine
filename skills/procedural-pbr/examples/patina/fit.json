@@ -1,0 +1,6 @@
+{
+  "parameters": {
+    "aging": {"min": 0.32, "max": 0.8},
+    "polish": {"min": 0, "max": 0.65}
+  }
+}

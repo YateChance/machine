@@ -1,0 +1,5 @@
+{
+  "parameters": {
+    "mortarWetness": {"min": 0.15, "max": 0.95}
+  }
+}

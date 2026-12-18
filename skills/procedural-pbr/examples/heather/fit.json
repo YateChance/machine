@@ -1,0 +1,18 @@
+{
+  "profile": "heather",
+  "recipes": {"0":"叠束梳绒","1":"细簇混纺剪绒"},
+  "periodAxes": ["axisU","axisV"],
+  "calibrateColor": true,
+  "parameters": {
+    "axisU": {"min": -8, "max": 8, "integer": true},
+    "axisV": {"min": 1, "max": 8, "integer": true},
+    "creamFraction": {"min": 0.12, "max": 0.84, "step": 0.02},
+    "bandContrast": {"min": 0.4, "max": 1.2, "step": 0.05},
+    "warmShare": {"min": 0, "max": 1, "step": 0.05},
+    "spotMm": {"min": 2, "max": 10, "step": 0.5},
+    "lockMm": {"min": 2, "max": 7, "step": 0.5},
+    "napDegrees": {"min": -90, "max": 90, "step": 5},
+    "marling": {"min": 0.4, "max": 1.6, "step": 0.1}
+  },
+  "weights": {"color": 1, "contrast": 1, "scale": 1.1, "direction": 1.4, "structure": 1.2}
+}

@@ -1,0 +1,5 @@
+{
+  "parameters": {
+    "erosion": {"min": 0.12, "max": 0.94}
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "input": "text",
+  "prompt": "海风侵蚀的青蓝色涂漆钢板，压制矩形凹面，两侧铆钉，边缘掉漆露出底漆与钢，锈迹沿竖直方向流挂，近看有划痕。",
+  "sizeM": [
+    1.44,
+    1.44
+  ],
+  "seed": 37,
+  "params": {
+    "aging": 0.58,
+    "polish": 0.1
+  },
+  "assumptions": [
+    "竖直安装，2 列 × 3 排，每块 72 × 48 cm",
+    "不透明涂漆和锈层均为电介质，露钢金属度才为 1",
+    "观察距离 0.5–6 m"
+  ],
+  "edit": "仅让完好漆面更亮滑，保留颜色和掉漆边界",
+  "invariants": [
+    "height",
+    "normal",
+    "ao",
+    "metallic",
+    "basecolor",
+    "paint",
+    "rust",
+    "lip",
+    "scuff",
+    "drip",
+    "joint",
+    "panel"
+  ]
+}

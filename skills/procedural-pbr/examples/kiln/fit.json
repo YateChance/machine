@@ -1,0 +1,9 @@
+{
+  "parameters": {
+    "jointM": {"min": 0.008, "max": 0.014},
+    "depthM": {"min": 0.003, "max": 0.007},
+    "wear": {"min": 0.25, "max": 0.85},
+    "moisture": {"min": 0.35, "max": 0.95},
+    "efflorescence": {"min": 0.16, "max": 0.75}
+  }
+}

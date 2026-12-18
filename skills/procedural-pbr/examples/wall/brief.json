@@ -1,0 +1,10 @@
+{
+  "input": "text",
+  "prompt": "雨后旧红砖墙，错缝，灰缝吸水，砖面只有局部残余水膜，玩家走近能看清砖块缺角与陶土质感。",
+  "sizeM": [2,2],
+  "seed": 17,
+  "params": {"mortarWetness":0.38},
+  "assumptions": ["2 m square repeating vertical wall", "dielectric", "viewed at 0.6 to 8 m"],
+  "edit": "只让灰缝再潮一点，别动砖的排列和缺角",
+  "invariants": ["brickId","chips","height","normal","film","metallic","ao"]
+}

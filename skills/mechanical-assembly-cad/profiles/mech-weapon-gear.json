@@ -1,0 +1,28 @@
+{
+  "id": "mech-weapon-gear",
+  "version": "4.5",
+  "displayName": "机甲、英雄武器与精密装备",
+  "unit": "mm",
+  "unitToMm": 1,
+  "typicalScaleMm": [100, 20000],
+  "partCountRange": { "compact": [8, 60], "standard": [60, 300], "flagship": [300, 1200] },
+  "stagedSculpting": { "autoTwoStageAboveParts": 150, "defaultStages": 2 },
+  "spatialAudit": {
+    "insetMm": 0.02, "adaptiveInsetThicknessRatio": 0.25, "minInsetMm": 0.002,
+    "contactToleranceMm": 0.15, "terminalGapMm": 1, "groundToleranceMm": 0.15,
+    "coaxialGapRangeMm": [0.02, 0.15], "supportMode": "single_component",
+    "rootAnchors": [{ "type": "ground_y", "y": 0 }, { "type": "anchor_tag", "tag": "fixture" }],
+    "sweepStepsDev": 120, "sweepStepsRL": 20, "maxGapSearchMm": 30
+  },
+  "explodeMode": "axial_5stage",
+  "motionPrimitives": ["revolute_1dof", "prismatic", "spherical", "four_bar", "piecewise_latch", "rigid_body"],
+  "uvPolicy": { "defaultMode": "triplanar", "directionalCategories": ["brushed", "webbing", "wood"], "defaultTileMm": 40 },
+  "visualPolicy": {
+    "defaultTheme": "dark_lab", "foregroundMaskMode": "border_median",
+    "requireClearcoat": false, "clearcoatMin": 0, "pbrFamiliesMin": 3, "drawCallWarn": 650,
+    "requireClayDualState": true, "closeupDistanceMm": [100, 300], "flatPanelDistortionMaxDeg": 1
+  },
+  "defaultTraits": ["manifold-boolean", "picatinny-optics", "fluid-hydraulic"],
+  "requiredSubsystems": ["load-path", "mounts", "retention", "motion-stops", "finish-transitions"],
+  "requiredFaultInjections": ["inverted-shell", "blocked-slot", "floating-optic", "stroke-overrun", "bend-collapse"]
+}

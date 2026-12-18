@@ -1,0 +1,27 @@
+{
+  "input": "text",
+  "prompt": "象牙色与蓝灰色相间的斜条短绒织物，深色带中夹着小簇驼色纤维，绒毛沿梳理方向略微伏倒。",
+  "sizeM": [0.2, 0.2],
+  "seed": 281,
+  "params": {
+    "recipe": 0,
+    "tintR": 1, "tintG": 1, "tintB": 1, "tintS": 1,
+    "axisU": 2,
+    "axisV": 4,
+    "creamFraction": 0.44,
+    "bandContrast": 1,
+    "warmShare": 0.4,
+    "spotMm": 5,
+    "lockMm": 4,
+    "napDegrees": -65,
+    "marling": 1
+  },
+  "assumptions": [
+    "一幅为 200 毫米见方。表面是遮住底布的短绒层，按不透明非金属材质处理。",
+    "染色在绒束之间略有渗透。贴图描述纤维的颜色与形貌，实际绒光随渲染器和视角变化。"
+  ],
+  "invariants": [
+    "更改条纹周期、宽度、对比度或暖斑分布时，绒层高度和粗糙度保持不变。",
+    "绒毛方向与条纹方向可以分别修改。"
+  ]
+}

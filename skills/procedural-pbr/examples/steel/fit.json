@@ -1,0 +1,5 @@
+{
+  "parameters": {
+    "chipping": {"min": 0.22, "max": 0.88}
+  }
+}

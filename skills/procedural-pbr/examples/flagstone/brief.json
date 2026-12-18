@@ -1,0 +1,25 @@
+{
+  "input": "text",
+  "prompt": "庭院步道上的劈裂石板，灰砂色与淡赭色相间，接缝露出细土和成片的短苔。",
+  "sizeM": [1.4, 1.4],
+  "seed": 193,
+  "params": {
+    "recipe": 0,
+    "tintR": 1, "tintG": 1, "tintB": 1, "tintS": 1,
+    "stoneCount": 24,
+    "jointMm": 18,
+    "deposition": 1,
+    "mossCoverage": 0.4,
+    "bedding": 1,
+    "warmMix": 0.5,
+    "variation": 0.8
+  },
+  "assumptions": [
+    "一幅覆盖 1.4 米见方的地面。石板厚度不一，土面到石面的典型高差为 9 至 19 毫米。",
+    "以干燥的非金属石材、泥土和低矮苔藓建模，苔丛集中在容易保水的缝隙。"
+  ],
+  "invariants": [
+    "改变 warmMix 和 variation 时，石板轮廓、高度与粗糙度保持不变。",
+    "改变 deposition、mossCoverage 或 bedding 时，paving 遮罩保持不变。"
+  ]
+}

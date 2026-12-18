@@ -1,0 +1,5 @@
+{
+  "parameters": {
+    "wax": {"min": 0.25, "max": 0.9}
+  }
+}

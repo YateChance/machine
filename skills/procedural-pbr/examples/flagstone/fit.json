@@ -1,0 +1,15 @@
+{
+  "profile": "flagstone",
+  "recipes": {"0":"多边形劈裂石板","1":"三角网拼合磨石"},
+  "calibrateColor": true,
+  "parameters": {
+    "stoneCount": {"min": 10, "max": 50, "integer": true},
+    "jointMm": {"min": 6, "max": 36, "step": 2},
+    "deposition": {"min": 0, "max": 2, "step": 0.1},
+    "mossCoverage": {"min": 0, "max": 1, "step": 0.05},
+    "bedding": {"min": 0.2, "max": 1.8, "step": 0.1},
+    "warmMix": {"min": 0, "max": 1, "step": 0.05},
+    "variation": {"min": 0.2, "max": 1.6, "step": 0.1}
+  },
+  "weights": {"color": 1, "contrast": 1, "scale": 1.2, "direction": 0.5, "structure": 1.3}
+}

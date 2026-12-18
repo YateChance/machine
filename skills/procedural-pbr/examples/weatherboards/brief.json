@@ -1,0 +1,24 @@
+{
+  "input": "text",
+  "prompt": "朝海的灰蓝漆木板。水平拼接，剥漆沿着木纹绕开木节，露出的木材已经褪色。",
+  "sizeM": [
+    1.4,
+    1.12
+  ],
+  "seed": 63,
+  "params": {
+    "rows": 7,
+    "wear": 0.56,
+    "bleach": 0.22,
+    "relief": 0.55,
+    "paintR": 0.044,
+    "paintG": 0.132,
+    "paintB": 0.183
+  },
+  "assumptions": [
+    "约 16 cm 板宽，非金属面漆。"
+  ],
+  "invariants": [
+    "bleach 仅改变露木的底色与粗糙度，保留漆层分布、木节、板缝与高度。"
+  ]
+}

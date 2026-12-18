@@ -1,0 +1,28 @@
+{
+  "input": "text",
+  "prompt": "暖赭色层状砂岩崖壁，倾斜的沉积薄层和浅色硬岩脊，软层风蚀退缩。局部带铁质斑、浅色矿物颗粒和少量不规则节理。",
+  "sizeM": [
+    1.6,
+    1.6
+  ],
+  "seed": 47,
+  "params": {
+    "erosion": 0.66,
+    "banding": 0,
+    "seepage": 0
+  },
+  "assumptions": [
+    "1.6 米见方的竖直节理面，干燥环境，观察距离约 0.35–6 米。",
+    "砂岩、矿物与铁质氧化斑均为电介质。侵蚀深度是可调整的视觉假设。"
+  ],
+  "edit": "加深软层和节理周围的风蚀，保留主层走向、裂隙位置和矿物分布。",
+  "invariants": [
+    "bedding",
+    "hardness",
+    "joint",
+    "mineral",
+    "susceptibility",
+    "editZone",
+    "metallic"
+  ]
+}
